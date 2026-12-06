@@ -2,7 +2,7 @@
 
 > Decompose work across multiple specialized agents with a visible delegation log.
 
-> **Not available for agent-spec yet.** The code on this page comes from the showcase's `subagents` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/react-native/multi-agent/subagents), [LangGraph (Python)](/react-native/langgraph-python/multi-agent/subagents), [LangGraph (TypeScript)](/react-native/langgraph-typescript/multi-agent/subagents).
+> **Not available for agent-spec yet.** The code on this page comes from the showcase's `subagents` demo, and agent-spec doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/react-native/multi-agent/subagents), [LangChain (Python)](/react-native/langgraph-python/multi-agent/subagents), [LangChain (JavaScript)](/react-native/langgraph-typescript/multi-agent/subagents).
 
 ## What is this? [#what-is-this]
 

@@ -33,7 +33,6 @@
    "/react-native/agent-spec/multimodal-attachments",
    "/react-native/agent-spec/quickstart"
   ],
-  "/react-native/agent-spec/multimodal-attachments": [],
   "/react-native/agent-spec/custom-look-and-feel/markdown": [
    "/react-native/agent-spec/generative-ui/tool-rendering",
    "/react-native/agent-spec/quickstart"
@@ -46,6 +45,7 @@
    "/react-native/agent-spec/programmatic-control",
    "/react-native/agent-spec/quickstart"
   ],
+  "/react-native/agent-spec/multimodal-attachments": [],
   "/react-native/agent-spec/generative-ui/tool-based": [
    "/react-native/agent-spec/custom-look-and-feel/headless-ui",
    "/react-native/agent-spec/generative-ui/tool-rendering",
@@ -126,8 +126,8 @@
   "/react-native/agent-spec/runtime-server-adapter": [
    "/react-native/agent-spec/intelligence/quickstart"
   ],
-  "/react-native/agent-spec/build-with-agents": [],
   "/react-native/agent-spec/telemetry": [],
-  "/react-native/agent-spec/community-frameworks": []
+  "/react-native/agent-spec/community-frameworks": [],
+  "/react-native/agent-spec/build-with-agents": []
  }
 }

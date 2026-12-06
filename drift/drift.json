@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-01T08:11:48.900Z",
+  "checkedAt": "2026-12-06T19:38:55.238Z",
   "root": "react-native/agent-spec",
-  "state": "clean",
+  "state": "drift",
   "unknown": [],
   "pages": [
     {
@@ -107,7 +107,14 @@
       "url": "https://docs.copilotkit.ai/react-native/agent-spec/multi-agent/subagents",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "structure",
+        "banner"
+      ],
+      "severity": "MEDIUM",
+      "added": 1,
+      "removed": 1
     },
     {
       "docPath": "multimodal-attachments",
@@ -156,7 +163,13 @@
       "url": "https://docs.copilotkit.ai/react-native/agent-spec/shared-state/streaming",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "prose"
+      ],
+      "severity": "LOW",
+      "added": 2,
+      "removed": 2
     },
     {
       "docPath": "vs-code-extension",
@@ -177,7 +190,14 @@
       "url": "https://docs.copilotkit.ai/react-native/agent-spec/webmcp",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "code",
+        "structure"
+      ],
+      "severity": "HIGH",
+      "added": 104,
+      "removed": 27
     }
   ],
   "sidebar": {
@@ -188,5 +208,26 @@
   "reach": [],
   "newPages": [],
   "deadLinks": [],
-  "held": []
+  "held": [
+    {
+      "docPath": "multi-agent/subagents",
+      "ids": [],
+      "reasons": [
+        "MEDIUM structure, banner (+1 / -1)"
+      ],
+      "labels": [
+        "Sub-agents"
+      ]
+    },
+    {
+      "docPath": "webmcp",
+      "ids": [],
+      "reasons": [
+        "HIGH code, structure (+104 / -27)"
+      ],
+      "labels": [
+        "WebMCP"
+      ]
+    }
+  ]
 }
