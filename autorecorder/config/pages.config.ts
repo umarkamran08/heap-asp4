@@ -160,6 +160,8 @@ export const PAGES = definePages([
     id: 'tool-rendering',
     name: "Tool Call Rendering",
     videoName: 'ToolCallRendering',
+    // AUTORECORDER §2c: v2 finding flow (2026-12-07 rollout).
+    findingFlow: 'v2',
     docPath: 'generative-ui/tool-rendering',
     route: '?page=tool-rendering',
     ideFile: 'MyCopilotApp/pages/tool-rendering/App.tsx',
@@ -261,6 +263,8 @@ export const PAGES = definePages([
     id: 'hitl',
     name: "HITL Overview",
     videoName: 'HitlOverview',
+    // AUTORECORDER §2c: v2 finding flow (2026-12-07 rollout).
+    findingFlow: 'v2',
     docPath: 'human-in-the-loop',
     route: '?page=hitl',
     ideFile: 'MyCopilotApp/pages/hitl/App.tsx',
