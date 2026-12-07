@@ -4,35 +4,59 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the tool call rendering page, Agent Spec on React Native, and I've got a problem to report here."
+   "text": "Alright, this is the tool call rendering page, Agent Spec on React Native, and umm, I've got a problem to report here."
   },
   {
    "at": "evidence",
-   "text": "So the agent's model config is just this, a model name and the OpenAI URL, umm, nothing else you can set."
+   "text": "So this is the agent's model config from the page, just a model name and the OpenAI URL, and uh, nothing else you can set, like the reasoning effort."
+  },
+  {
+   "at": "+",
+   "text": "Yeah, keep that one in mind."
   },
   {
    "at": "ide",
-   "text": "Here's my project, the agent and the weather card are copied straight from the page."
+   "text": "Here's my project, the app and the tool call card are copied straight from the page."
+  },
+  {
+   "at": "+",
+   "text": "Then the weather card, umm, the agent with that same config, and the runtime file from the quickstart."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
    "text": "Ok, let's run it."
   },
   {
+   "at": "action",
+   "text": "So the app's open on the tool rendering screen, umm, with the chat from the page, where the weather card should show up."
+  },
+  {
    "at": "action#2",
-   "text": "I'm asking for the weather in San Francisco."
+   "text": "I'm asking for the weather in San Francisco, so, uh, the agent should call the weather tool and the card should render."
   },
   {
    "at": "sent",
    "text": "Hm, ok, waiting on it."
   },
   {
+   "at": "waiting",
+   "text": "Still nothing, umm, give it a sec."
+  },
+  {
    "at": "result",
    "text": "And, uh, nothing. No weather card and no reply at all, the chat just sits there."
   },
   {
+   "at": "server-error",
+   "text": "And here's the server, umm, OpenAI sends back a 400 on the call, it says function tools with reasoning effort aren't supported for this model."
+  },
+  {
    "at": "notepad",
-   "text": "So the card should show the weather, but OpenAI rejects every request that has a tool with this model, and the server just logs an error. The config on the page gives you no way around it."
+   "text": "So the card should show the weather, but OpenAI rejects every request that has a tool with this model, and the config on the page gives you no way to set the reasoning effort, so the agent can't run any tool as written."
   },
   {
    "at": "+",

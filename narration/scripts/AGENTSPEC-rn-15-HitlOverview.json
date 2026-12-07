@@ -4,35 +4,59 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so I'm on the human in the loop overview, Agent Spec on React Native, and this one's broken."
+   "text": "Ok so I'm on the human in the loop overview, Agent Spec on React Native, and umm, this one's broken."
   },
   {
    "at": "evidence",
-   "text": "It says add the tool to your agent, but, umm, the page never shows an agent, so you're left with the one from the tool rendering page."
+   "text": "It says add the tool to your agent, but, umm, the page never shows an agent, so you're left with the one from the tool rendering page, same model config."
+  },
+  {
+   "at": "+",
+   "text": "So, uh, that's the part to remember."
   },
   {
    "at": "ide",
    "text": "So this is my app, the meeting card and the client tool are from the page."
   },
   {
+   "at": "+",
+   "text": "Plus the web version of the card, umm, and the runtime file from the quickstart."
+  },
+  {
    "at": "added",
    "text": "And this agent part I had to put in myself, it's the same setup as the tool rendering page."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
    "text": "Alright, let's try it."
   },
   {
+   "at": "action",
+   "text": "So the app's open on the human in the loop screen, umm, the chat where the meeting card should pop up."
+  },
+  {
    "at": "action#2",
-   "text": "Asking it to book a meeting with Alex."
+   "text": "I'm asking it to book a meeting with Alex, so, uh, the card should come up and let me pick a slot."
   },
   {
    "at": "sent",
    "text": "Ok, it's thinking."
   },
   {
+   "at": "waiting",
+   "text": "Hmm, taking a while."
+  },
+  {
    "at": "result",
    "text": "Yeah, no meeting card shows up, and the agent never answers."
+  },
+  {
+   "at": "server-error",
+   "text": "And the server shows why, umm, a 400 from OpenAI, function tools with reasoning effort aren't supported for this model."
   },
   {
    "at": "notepad",

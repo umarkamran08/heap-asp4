@@ -1,0 +1,9 @@
+{
+ "text": "I'm asking for the weather in San Francisco, so, uh, the agent should call the weather tool and the card should render.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.591,
+ "file": "8f498c5dd1c1cc8dead1840b541f6821.mp3",
+ "clip": "AGENTSPEC-rn-09-ToolCallRendering",
+ "at": "action#2"
+}

@@ -1,17 +1,46 @@
 {
  "clip": "AGENTSPEC-rn-14-AgentReadOnlyContext",
+ "page": "agent-readonly",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the agent read only context page for Agent Spec on React Native, and I'm reporting a problem on this page."
+   "text": "Ok so this is the agent read only context page for Agent Spec on React Native, and umm, I'm reporting a problem on this one."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my project, the app and the profile screen are the exact code from the doc."
+  },
+  {
+   "at": "+",
+   "text": "And the runtime file, umm, that's the quickstart one."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked what my name is, the agent should know it from the context, but uh, it says it doesn't know."
+   "text": "Moving on to the demo."
+  },
+  {
+   "at": "action",
+   "text": "So the app's open on the profile screen, umm, with the user's details from the page that the agent should get as context."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm asking what my name is, so, uh, the agent should know it from the context."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, waiting on it."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, just a sec."
+  },
+  {
+   "at": "result",
+   "text": "And yeah, it says it doesn't know my name, so the context never reached the agent."
   },
   {
    "at": "+",

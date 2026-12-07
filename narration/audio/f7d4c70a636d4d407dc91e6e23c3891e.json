@@ -1,0 +1,9 @@
+{
+ "text": "So the card should show the weather, but OpenAI rejects every request that has a tool with this model, and the config on the page gives you no way to set the reasoning effort, so the agent can't run any tool as written.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 13.56,
+ "file": "f7d4c70a636d4d407dc91e6e23c3891e.mp3",
+ "clip": "AGENTSPEC-rn-09-ToolCallRendering",
+ "at": "notepad"
+}

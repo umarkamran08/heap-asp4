@@ -1,0 +1,9 @@
+{
+ "text": "So the app's open on the tool rendering screen, umm, with the chat from the page, where the weather card should show up.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.452,
+ "file": "707c6b241eb7bcfee396fdbd512b6e67.mp3",
+ "clip": "AGENTSPEC-rn-09-ToolCallRendering",
+ "at": "action"
+}

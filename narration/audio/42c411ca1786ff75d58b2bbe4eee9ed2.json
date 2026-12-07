@@ -1,0 +1,9 @@
+{
+ "text": "And the server shows why, umm, a 400 from OpenAI, function tools with reasoning effort aren't supported for this model.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.613,
+ "file": "42c411ca1786ff75d58b2bbe4eee9ed2.mp3",
+ "clip": "AGENTSPEC-rn-15-HitlOverview",
+ "at": "server-error"
+}

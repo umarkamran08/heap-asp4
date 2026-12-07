@@ -1,0 +1,9 @@
+{
+ "text": "Then the weather card, umm, the agent with that same config, and the runtime file from the quickstart.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.384,
+ "file": "49cd8e3e7515941ef39fbd1fc087a841.mp3",
+ "clip": "AGENTSPEC-rn-09-ToolCallRendering",
+ "at": "+"
+}

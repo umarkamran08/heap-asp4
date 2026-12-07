@@ -1,0 +1,9 @@
+{
+ "text": "And yeah, it says it doesn't know my name, so the context never reached the agent.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.062,
+ "file": "3ec008f449f7bcf387764cc11b29cebd.mp3",
+ "clip": "AGENTSPEC-rn-14-AgentReadOnlyContext",
+ "at": "result"
+}
