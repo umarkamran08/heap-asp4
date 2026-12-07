@@ -2,12 +2,21 @@
 
 Open doc defects on the React Native section of the Agent Spec docs (Android emulator; iOS not testable on Windows). Built 2026-12-01 without a local probe: every entry is from the doc and the published adapter source, to be confirmed by the first CI run.
 
-Stack: @copilotkit/react-native 1.89.0, @copilotkit/runtime 1.89.0, react-native 0.88.1, zod 3.25.76, expo-file-system 58.0.14 · ag-ui-agent-spec 0.2.0, pyagentspec 26.3.1, langgraph 1.2.24, wayflowcore 26.1.2 (backend/uv.lock, 2026-12-01) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/agent-spec, snapshot 2026-12-01
+Stack: @copilotkit/react-native 1.91.0, @copilotkit/runtime 1.91.0, react-native 0.88.1, react-native-reanimated 4.8.1, react-native-worklets 0.14.1, react-native-streamdown 0.3.0, @gorhom/bottom-sheet 5.2.14, react-native-gesture-handler 3.5.1, zod 4.6.7, expo-file-system 58.0.16 · ag-ui-agent-spec 0.2.0, pyagentspec 26.3.1, langgraph 1.2.25, wayflowcore 26.1.2 (resolved in CI run 47788277536, 2026-12-07; clips filmed 2026-12-04 ran on CopilotKit 1.89.0) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/agent-spec, snapshot 2026-12-01
 
 ### [React Native (Quickstart)](https://docs.copilotkit.ai/react-native/agent-spec)
 
 **Minor notes**
 - #1 The quickstart only registers a `BuiltInAgent` (`model: "openai:gpt-6-luna"`); the Agent Spec agent server is on the LangGraph / WayFlow pages, which the quickstart never links.
+
+### [Frontend Tools](https://docs.copilotkit.ai/react-native/agent-spec/frontend-tools) · [Components as Tools](https://docs.copilotkit.ai/react-native/agent-spec/generative-ui/tool-based) · [Render agent state in your app](https://docs.copilotkit.ai/react-native/agent-spec/shared-state/rendering-in-app): CopilotKit 1.91
+
+**Dev blockers**
+
+**#12 Following the page today installs CopilotKit 1.91.0; every agent reply in the prebuilt chat from `@copilotkit/react-native/components` crashes (Worklets).**
+- **Doc:** the pages use the chat from `@copilotkit/react-native/components`, whose peers (`@gorhom/bottom-sheet`, `react-native-gesture-handler`, `react-native-reanimated`, `react-native-streamdown`) are listed with no versions.
+- **Result (2026-12-07, CI run 47788277536):** with `@copilotkit/react-native` / `runtime` 1.91.0, `react-native-reanimated` 4.8.1 and `react-native-worklets` 0.14.1, the reply shows a red box: "Uncaught Error [Worklets] Tried to synchronously call a Remote Function. Called "vn" on the remend-processor Runtime" (`no-redbox` check failed on all three pages; rn-06, rn-08, rn-12). The 2026-12-04 and 2026-12-06 clips ran on CopilotKit 1.89.0 (worklets 0.13.1, reanimated 4.7.2) without the crash and show each page's own finding. The same crash is reported on Google Antigravity React Native (heap-ntg4 #17), where CopilotKit 1.89.0 with the same reanimated 4.8.1 / worklets 0.14.1 works.
+- Multimodal Attachments (rn-05) and Agent Read-Only Context (rn-14) did not crash in the same run.
 
 ### [Multimodal Attachments](https://docs.copilotkit.ai/react-native/agent-spec/multimodal-attachments)
 
@@ -23,7 +32,7 @@ Stack: @copilotkit/react-native 1.89.0, @copilotkit/runtime 1.89.0, react-native
 
 **#3 Tools registered in the app never reach the Agent Spec agent.**
 - **Doc:** "The agent can then call it like any other tool, and your app runs it on the device." / "When the agent calls the tool, CopilotKit renders your component in the chat ..."
-- **Result (expected):** the agent replies in text; `filter_tasks` / `render_bar_chart` are never called. The HITL Overview page says an Agent Spec frontend tool must be declared as a `ClientTool` in the Agent Spec config; these pages give no Agent Spec agent or `ClientTool` for their tools.
+- **Result (expected):** the agent replies in text; `filter_tasks` / `render_bar_chart` are never called. These pages give no Agent Spec agent or `ClientTool` for their tools. The `ClientTool` pattern is only on the HITL Overview, which both pages link ("Human-in-the-loop" / "useHumanInTheLoop"), and following it hits the gpt-6-luna 400 (#10, #11): the only `Agent` the docs give is the Tool Call Rendering page's. On CopilotKit 1.91 both pages crash first (#12).
 
 ### [Tool Call Rendering](https://docs.copilotkit.ai/react-native/agent-spec/generative-ui/tool-rendering)
 
@@ -38,7 +47,7 @@ Stack: @copilotkit/react-native 1.89.0, @copilotkit/runtime 1.89.0, react-native
 
 **Dev blockers**
 
-**#4 Render agent state in your app: the agent does not act on the state the app writes.** State Rendering, Shared State and State Streaming are N/A: those pages say shared state is not available for Agent Spec (not tested, no clip).
+**#4 Render agent state in your app: the agent does not act on the state the app writes (shown on CopilotKit 1.89, clip 2026-12-06; on 1.91 the page crashes, #12).** State Rendering, Shared State and State Streaming are N/A: those pages say shared state is not available for Agent Spec (not tested, no clip).
 - **Doc:** "It has no shared-state sync, so the useAgent state patterns on this page are not available for Agent Spec." (State Rendering, Shared State); "Not available for agent-spec yet" (State Streaming). Render agent state in your app has no such note: "the agent reads it on its next turn".
 - **Result (expected):** the UI renders, but agent state never updates (progress stays "Idle", notes card and document stay empty), and the agent does not act on state the app writes. State Rendering also needs a `researcher` agent the page never shows.
 
@@ -74,7 +83,7 @@ Stack: @copilotkit/react-native 1.89.0, @copilotkit/runtime 1.89.0, react-native
 **Dev blockers**
 
 **#8 Only LangChain Python backend code for the approval.**
-- **Doc:** "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:" (said "LangGraph" until the 2026-12-04 doc rename) followed by a `langchain_core.tools` agent. No Agent Spec agent and no `ClientTool` for `approve_governed_action`.
+- **Doc:** "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:" (said "LangGraph" until the 2026-12-04 doc rename) followed by a `langchain_core.tools` agent. No Agent Spec agent and no `ClientTool` for `approve_governed_action`. The page's tool-call path ("Tool-call approval with useHumanInTheLoop") needs the `ClientTool` pattern from the linked HITL Overview, and following it hits the gpt-6-luna 400 (#10, #11).
 - **Result (expected):** no approval card shows on Agent Spec.
 
 ### [Agent Spec LangGraph Integration with AG-UI](https://docs.copilotkit.ai/react-native/agent-spec/langgraph) · [Agent Spec WayFlow Integration with AG-UI](https://docs.copilotkit.ai/react-native/agent-spec/wayflow)

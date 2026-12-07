@@ -4,13 +4,13 @@
  "repo": "heap-asp4",
  "docBase": "https://docs.copilotkit.ai/react-native/agent-spec/",
  "versions": {
-  "@copilotkit/react-native": "1.89.0",
-  "@copilotkit/runtime": "1.89.0",
+  "@copilotkit/react-native": "1.91.0",
+  "@copilotkit/runtime": "1.91.0",
   "react-native": "0.88.1",
   "zod": "3.25.76",
   "ag-ui-agent-spec": "0.2.0",
   "pyagentspec": "26.3.1",
-  "langgraph": "1.2.24",
+  "langgraph": "1.2.25",
   "wayflowcore": "26.1.2"
  },
  "testedContext": {
@@ -131,8 +131,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-01-Quickstart",
-     "loom": "https://www.loom.com/share/1a5017493bf043078a5ab3d3c74b6291",
-     "filmed": "2026-12-04"
+     "loom": "https://www.loom.com/share/04656ae758084f88aff98cd49ad81c02",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -159,8 +159,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-02-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/cfb9480ff1b14c0db594f319f55e39c4",
-     "filmed": "2026-12-04"
+     "loom": "https://www.loom.com/share/8f148c741477465abd1d6a3279210b15",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -187,8 +187,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-03-MarkdownRendering",
-     "loom": "https://www.loom.com/share/55a5f8cbcec54ad2b9cd49fc425ee3cf",
-     "filmed": "2026-12-04"
+     "loom": "https://www.loom.com/share/2167f6657280460d8d8450491203e19c",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -215,8 +215,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-04-HeadlessUi",
-     "loom": "https://www.loom.com/share/07ea58c6a55740b78901c2087c36e90f",
-     "filmed": "2026-12-04"
+     "loom": "https://www.loom.com/share/2b91efaf59734c0eb94255af43bdee57",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -241,15 +241,16 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: the attached image never reaches the Agent Spec agent; it answers without seeing it."
+    "Issue: the attached image never reaches the Agent Spec agent; it answers without seeing it.",
+    "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06)."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-rn-05-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/bccb65ff18b04552a9993901fdac8834",
+     "loom": "https://www.loom.com/share/bee4c743ed614bfe917bae1cc901e395",
      "narration": "narration/scripts/AGENTSPEC-rn-05-MultimodalAttachments.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -277,7 +278,8 @@
    "reachable": "sidebar",
    "status": "❌",
    "findings": [
-    3
+    3,
+    12
    ],
    "block": null,
    "review": {
@@ -288,15 +290,17 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: agent never calls filter_tasks; the page gives no Agent Spec side for the tool."
+    "Issue: agent never calls filter_tasks; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400.",
+    "Issue: on CopilotKit 1.91.0 every agent reply in the chat crashes with a Worklets red box (FINDINGS.md #12).",
+    "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06); on 1.91 the page crashes (#12)."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/7182526116494ee7af3561220ebd1ee6",
+     "loom": "https://www.loom.com/share/d8624327adf04e6596f3764867d3bfeb",
      "narration": "narration/scripts/AGENTSPEC-rn-06-FrontendTools.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -310,7 +314,8 @@
     "note": [
      "page says the agent can call the registered tool and the app runs it",
      "asked it to show only open tasks",
-     "filter stays on all, agent just replies in text"
+     "filter stays on all, agent just replies in text",
+     "the clienttool pattern is only on the linked hitl page, and that agent gets the gpt-6-luna 400"
     ]
    }
   },
@@ -347,7 +352,8 @@
    "reachable": "sidebar",
    "status": "❌",
    "findings": [
-    3
+    3,
+    12
    ],
    "block": null,
    "review": {
@@ -358,15 +364,17 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: bar chart never renders; the agent never calls render_bar_chart."
+    "Issue: bar chart never renders; the agent never calls render_bar_chart. The Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400.",
+    "Issue: on CopilotKit 1.91.0 every agent reply in the chat crashes with a Worklets red box (FINDINGS.md #12).",
+    "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06); on 1.91 the page crashes (#12)."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-rn-08-ComponentsAsTools",
-     "loom": "https://www.loom.com/share/78be9b94de494d00b5377e963c0c7577",
+     "loom": "https://www.loom.com/share/8f57e1f7067d4c4a831d43c5ca4c1d25",
      "narration": "narration/scripts/AGENTSPEC-rn-08-ComponentsAsTools.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -380,7 +388,8 @@
     "note": [
      "page says the agent calls the component tool and the chart renders in the chat",
      "asked for a bar chart of quarterly sales",
-     "no chart, only a text reply"
+     "no chart, only a text reply",
+     "the clienttool pattern is only on the linked hitl page, and that agent gets the gpt-6-luna 400"
     ]
    }
   },
@@ -411,9 +420,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-09-ToolCallRendering",
-     "loom": "https://www.loom.com/share/3c93cb7277ca4d18a3193fce4455fc88",
+     "loom": "https://www.loom.com/share/feb5c9bd56464ab5b483f213311d9959",
      "narration": "narration/scripts/AGENTSPEC-rn-09-ToolCallRendering.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "finding": {
@@ -487,9 +496,10 @@
    "child": true,
    "docPath": "shared-state/rendering-in-app",
    "reachable": "sidebar",
-   "status": "⚠️",
+   "status": "❌",
    "findings": [
-    4
+    4,
+    12
    ],
    "block": null,
    "review": {
@@ -500,15 +510,17 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: the task board renders, but the agent does not act on the app's state."
+    "Issue: the task board renders, but the agent does not act on the app's state.",
+    "Issue: on CopilotKit 1.91.0 every agent reply in the chat crashes with a Worklets red box (FINDINGS.md #12).",
+    "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06); on 1.91 the page crashes (#12)."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-rn-12-RenderAgentStateInYourApp",
-     "loom": "https://www.loom.com/share/250453b1ac0045aaa0f21a641621593b",
+     "loom": "https://www.loom.com/share/284c5085db6e402fa1cbff19ee3b850a",
      "narration": "narration/scripts/AGENTSPEC-rn-12-RenderAgentStateInYourApp.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -575,9 +587,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-14-AgentReadOnlyContext",
-     "loom": "https://www.loom.com/share/164b70cece5a44a0bd4da50d18db45ff",
+     "loom": "https://www.loom.com/share/5791fd62f43f46e2ae40bb2cdb2b4270",
      "narration": "narration/scripts/AGENTSPEC-rn-14-AgentReadOnlyContext.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "finding": {
@@ -623,9 +635,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-15-HitlOverview",
-     "loom": "https://www.loom.com/share/4c17bf791c674d23b826a5e3413c5f12",
+     "loom": "https://www.loom.com/share/c7d8e710279a4f3181c1b766abd7d290",
      "narration": "narration/scripts/AGENTSPEC-rn-15-HitlOverview.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "finding": {
@@ -672,9 +684,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-16-PausingTheAgentForInput",
-     "loom": "https://www.loom.com/share/e012fa5fb7a6456298fe028b8a12ab07",
+     "loom": "https://www.loom.com/share/fa0ea488b571437f9009a3bb06226d55",
      "narration": "narration/scripts/AGENTSPEC-rn-16-PausingTheAgentForInput.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "finding": {
@@ -687,8 +699,7 @@
     ],
     "note": [
      "page says the run pauses and shows the approval panel",
-     "asked to book a call",
-     "no panel ever shows, agent just replies"
+     "app.tsx imports src/meetingchat which the page never shows, and agent spec has no interrupts"
     ]
    }
   },
@@ -736,15 +747,15 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: backend code is LangChain Python only; no Agent Spec agent for the approval."
+    "Issue: backend code is LangChain Python only; the tool-call path needs the Agent Spec `ClientTool` pattern from the linked HITL Overview, and following it hits the gpt-6-luna 400."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-rn-18-GovernedActionApprovalUi",
-     "loom": "https://www.loom.com/share/2e7741997388425b9d7c5fae198ebd28",
+     "loom": "https://www.loom.com/share/dc1b3810e1a3413cb1b86c7a1fa633a7",
      "narration": "narration/scripts/AGENTSPEC-rn-18-GovernedActionApprovalUi.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ],
    "finding": {
@@ -757,8 +768,7 @@
     ],
     "note": [
      "page gives a langchain python agent for the approval",
-     "asked to send an email",
-     "no approval card shows on agent spec"
+     "for the tool-call path the clienttool pattern is only on the linked hitl page, and that agent gets the gpt-6-luna 400"
     ]
    }
   },
@@ -810,8 +820,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-20-AgentSpecLangGraph",
-     "loom": "https://www.loom.com/share/eaaeebc687344a09894efab28fc47918",
-     "filmed": "2026-12-04"
+     "loom": "https://www.loom.com/share/3aeea4f3a5344d4aa87521a4c4681dd6",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -840,8 +850,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-21-AgentSpecWayFlow",
-     "loom": "https://www.loom.com/share/af889450205d4a6da3810f5d2dfe78c6",
-     "filmed": "2026-12-04"
+     "loom": "https://www.loom.com/share/bb2e33d0b3d24053bf9dcc28a627ac40",
+     "filmed": "2026-12-06"
     }
    ]
   },

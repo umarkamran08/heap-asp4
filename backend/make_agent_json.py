@@ -10,7 +10,7 @@ from pyagentspec.serialization import AgentSpecSerializer
 
 llm = OpenAiCompatibleConfig(
     name="my_llm",
-    model_id="gpt-6-luna",  # CHANGED: harness model
+    model_id="gpt-6-luna",  # the docs' own model (Tool Call Rendering agent.py), unchanged
     url="https://api.openai.com/v1",
 )
 agent = Agent(
