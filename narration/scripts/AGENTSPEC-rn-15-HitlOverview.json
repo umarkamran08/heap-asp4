@@ -24,7 +24,7 @@
   },
   {
    "at": "added",
-   "text": "And this agent part I had to put in myself, it's the same setup as the tool rendering page."
+   "text": "And this agent part I had to put in myself, since the page doesn't give one, umm, so it's the same setup as the tool rendering page, same model and the same OpenAI URL."
   },
   {
    "at": "versions",

@@ -44,7 +44,11 @@
   },
   {
    "at": "+",
-   "text": "So umm, this one needs fixing, please look into it."
+   "text": "So umm, the profile is right there on the screen, signed in as Ada, but the agent just never gets it, the page doesn't show how to wire it into an Agent Spec agent."
+  },
+  {
+   "at": "+",
+   "text": "Yeah, so this one needs fixing, please look into it when you get a chance."
   }
  ]
 }
