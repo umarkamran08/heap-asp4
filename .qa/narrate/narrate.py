@@ -409,6 +409,9 @@ def v2_voice_sync(segs, starts, durs, marks, total, spec=None, checkpoints=(), s
     for i, t in enumerate(starts):
         if t is None and _base(owner[i] or "") not in optional:
             issues.append(f"dropped line '{name(i)}' (its mark is not in the take)")
+    if (shape or "full") == "build" and not any(m["label"] == "build-error" for m in marks):
+        issues.append("shape build but no build error in this take (the build passed?): re-check the finding, "
+                      "or set the page's shape to full and rewrite its script")
     # In v2 the `evidence` mark fires before the text is found, so a missed highlight would still have its
     # line: a failed `evidence` checkpoint means the line played over nothing selected.
     for c in checkpoints:
