@@ -263,8 +263,6 @@ export const PAGES = definePages([
     id: 'hitl',
     name: "HITL Overview",
     videoName: 'HitlOverview',
-    // AUTORECORDER §2c: v2 finding flow (2026-12-08 run 2).
-    findingFlow: 'v2',
     docPath: 'human-in-the-loop',
     route: '?page=hitl',
     ideFile: 'MyCopilotApp/pages/hitl/App.tsx',
