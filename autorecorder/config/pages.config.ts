@@ -263,6 +263,8 @@ export const PAGES = definePages([
     id: 'hitl',
     name: "HITL Overview",
     videoName: 'HitlOverview',
+    // AUTORECORDER §2c: v2 finding flow (2026-12-08 run 2).
+    findingFlow: 'v2',
     docPath: 'human-in-the-loop',
     route: '?page=hitl',
     ideFile: 'MyCopilotApp/pages/hitl/App.tsx',
@@ -282,6 +284,8 @@ export const PAGES = definePages([
     shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     name: "Pausing the Agent for Input",
     videoName: 'PausingTheAgentForInput',
+    // AUTORECORDER §2c: v2 finding flow (2026-12-08 run 2).
+    findingFlow: 'v2',
     docPath: 'human-in-the-loop/useInterrupt',
     route: '?page=use-interrupt',
     ideFile: 'MyCopilotApp/pages/use-interrupt/App.tsx',
@@ -314,6 +318,8 @@ export const PAGES = definePages([
     shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     name: "Governed Action Approval UI",
     videoName: 'GovernedActionApprovalUi',
+    // AUTORECORDER §2c: v2 finding flow (2026-12-08 run 2).
+    findingFlow: 'v2',
     docPath: 'human-in-the-loop/governed-actions',
     route: '?page=governed-actions',
     ideFile: 'MyCopilotApp/pages/governed-actions/App.tsx',
