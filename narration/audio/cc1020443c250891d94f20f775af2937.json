@@ -1,0 +1,9 @@
+{
+ "text": "And the server bit at the bottom, uh, the FastAPI app and the endpoint, that's mine as well, the page never shows how the agent gets served, so I copied it from the tool rendering page, umm, same as before.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 15.0,
+ "file": "cc1020443c250891d94f20f775af2937.mp3",
+ "clip": "AGENTSPEC-rn-15-HitlOverview",
+ "at": "added"
+}

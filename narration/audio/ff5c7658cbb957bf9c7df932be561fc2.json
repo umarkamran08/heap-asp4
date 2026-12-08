@@ -1,0 +1,9 @@
+{
+ "text": "And this agent part I had to put in myself, since the page doesn't give one, umm, same setup as the tool rendering page, plus the schedule meeting tool, because the React Native snippet registers it in the app and the agent needs it on its side too.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 16.858,
+ "file": "ff5c7658cbb957bf9c7df932be561fc2.mp3",
+ "clip": "AGENTSPEC-rn-15-HitlOverview",
+ "at": "added"
+}

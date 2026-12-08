@@ -24,11 +24,11 @@
   },
   {
    "at": "added",
-   "text": "And this agent part I had to put in myself, since the page doesn't give one, umm, so it's the same setup as the tool rendering page, same model and the same OpenAI URL."
+   "text": "And this agent part I had to put in myself, since the page doesn't give one, umm, same setup as the tool rendering page, plus the schedule meeting tool, because the React Native snippet registers it in the app and the agent needs it on its side too."
   },
   {
    "at": "added",
-   "text": "And this schedule meeting tool too, umm, the React Native snippet on the page registers it in the app, so the agent needs it on its side, and the page doesn't show that either."
+   "text": "And the server bit at the bottom, uh, the FastAPI app and the endpoint, that's mine as well, the page never shows how the agent gets served, so I copied it from the tool rendering page, umm, same as before."
   },
   {
    "at": "versions",
