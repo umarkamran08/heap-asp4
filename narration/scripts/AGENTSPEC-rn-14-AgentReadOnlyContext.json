@@ -4,7 +4,7 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the agent read only context page for Agent Spec on React Native, and umm, I'm reporting a problem on this one."
+   "text": "Ok so this is the agent read only context page for Agent Spec on React Native, the one where the app shares values the agent can read, and umm, I'm reporting a problem on this one."
   },
   {
    "at": "ide",

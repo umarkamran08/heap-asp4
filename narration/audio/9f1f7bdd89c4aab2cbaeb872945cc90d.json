@@ -1,0 +1,9 @@
+{
+ "text": "Ok so this is the agent read only context page for Agent Spec on React Native, the one where the app shares values the agent can read, and umm, I'm reporting a problem on this one.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.585,
+ "file": "9f1f7bdd89c4aab2cbaeb872945cc90d.mp3",
+ "clip": "AGENTSPEC-rn-14-AgentReadOnlyContext",
+ "at": "doc"
+}

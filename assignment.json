@@ -4,8 +4,8 @@
  "repo": "heap-asp4",
  "docBase": "https://docs.copilotkit.ai/react-native/agent-spec/",
  "versions": {
-  "@copilotkit/react-native": "1.91.0",
-  "@copilotkit/runtime": "1.91.0",
+  "@copilotkit/react-native": "1.92.0",
+  "@copilotkit/runtime": "1.92.0",
   "react-native": "0.88.1",
   "zod": "3.25.76",
   "ag-ui-agent-spec": "0.2.0",

@@ -2,7 +2,7 @@
 
 Open doc defects on the React Native section of the Agent Spec docs (Android emulator; iOS not testable on Windows). Built 2026-12-01 without a local probe: every entry is from the doc and the published adapter source, to be confirmed by the first CI run.
 
-Stack: @copilotkit/react-native 1.91.0, @copilotkit/runtime 1.91.0, react-native 0.88.1, react-native-reanimated 4.8.1, react-native-worklets 0.14.1, react-native-streamdown 0.3.0, @gorhom/bottom-sheet 5.2.14, react-native-gesture-handler 3.5.1, zod 4.6.7, expo-file-system 58.0.16 · ag-ui-agent-spec 0.2.0, pyagentspec 26.3.1, langgraph 1.2.25, wayflowcore 26.1.2 (resolved in CI run 47788277536, 2026-12-07; clips filmed 2026-12-04 ran on CopilotKit 1.89.0) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/agent-spec, snapshot 2026-12-01
+Stack: @copilotkit/react-native 1.92.0, @copilotkit/runtime 1.92.0, react-native 0.88.1, react-native-reanimated 4.8.1, react-native-worklets 0.14.1, react-native-streamdown 0.3.0, @gorhom/bottom-sheet 5.2.14, react-native-gesture-handler 3.5.1, zod 4.6.7, expo-file-system 58.0.17 · ag-ui-agent-spec 0.2.0, pyagentspec 26.3.1, langgraph 1.2.25, wayflowcore 26.1.2 (resolved in CI run 48254024346, 2026-12-09; clips filmed 2026-12-04 and 2026-12-06 ran on CopilotKit 1.89.0) · Node 26.7.0, npm 11 · Windows 11 Pro, Android emulator API 36 x86_64 · docs https://docs.copilotkit.ai/react-native/agent-spec, snapshot 2026-12-01
 
 ### [React Native (Quickstart)](https://docs.copilotkit.ai/react-native/agent-spec)
 

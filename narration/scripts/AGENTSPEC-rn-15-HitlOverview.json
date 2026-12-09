@@ -28,7 +28,7 @@
   },
   {
    "at": "added",
-   "text": "And the server bit at the bottom, uh, the FastAPI app and the endpoint, that's mine as well, the page never shows how the agent gets served, so I copied it from the tool rendering page, umm, same as before."
+   "text": "And the server bit at the bottom, uh, the FastAPI app and the endpoint, that's mine as well, the page never shows how the agent gets served, so I copied it from the tool rendering page, umm, same as before, and uh, nothing else changed in there, it's just the plain setup."
   },
   {
    "at": "versions",
