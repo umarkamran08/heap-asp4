@@ -4,7 +4,7 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the components as tools page, Agent Spec on React Native, and there's a problem here I want to show."
+   "text": "Alright, this is the components as tools page, Agent Spec on React Native, where a component is registered as a tool for the agent, and there's a problem here I want to show."
   },
   {
    "at": "ide",

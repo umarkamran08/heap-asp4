@@ -1,0 +1,9 @@
+{
+ "text": "And once the reply starts rendering, the app crashes with a red error box, uh, a worklets error, so no markdown shows up, and the app just stops there with the error on screen.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 13.235,
+ "file": "4abc5fd9795b9180f5ec7ddeb39d983d.mp3",
+ "clip": "AGENTSPEC-rn-03-MarkdownRendering",
+ "at": "result"
+}

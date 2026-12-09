@@ -4,7 +4,7 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the frontend tools page for Agent Spec on React Native, and umm, I've got a problem to report on this one."
+   "text": "Ok so this is the frontend tools page for Agent Spec on React Native, the one where the app registers a tool the agent can call, and umm, I've got a problem to report on this one."
   },
   {
    "at": "ide",

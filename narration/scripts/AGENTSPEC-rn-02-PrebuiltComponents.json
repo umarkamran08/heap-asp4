@@ -20,7 +20,7 @@
   },
   {
    "at": "+",
-   "text": "And the popup ones, uh, plus the runtime file, that's just the quickstart one with my port."
+   "text": "And the popup ones, the popup app and the assistant popup, uh, plus the runtime file, that's just the quickstart one with my port, nothing else changed."
   },
   {
    "at": "versions",
@@ -32,7 +32,7 @@
   },
   {
    "at": "action",
-   "text": "So the app's open on the drop in chat, umm, that's the full screen chat from the page."
+   "text": "So the app's open on the drop in chat, umm, that's the full screen chat from the page, with the buttons on top to switch between the four snippets."
   },
   {
    "at": "action#2",
@@ -48,7 +48,7 @@
   },
   {
    "at": "result",
-   "text": "And as soon as the reply comes in, the chat crashes with a red error box, uh, a worklets error from the chat component."
+   "text": "And as soon as the reply comes in, the chat crashes with a red error box, uh, a worklets error from the chat component, and the app just stops there with the error on screen."
   },
   {
    "at": "notepad",

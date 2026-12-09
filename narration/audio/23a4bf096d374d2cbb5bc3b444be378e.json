@@ -1,0 +1,9 @@
+{
+ "text": "So I'm tapping ask the assistant to open the chat, umm, it comes up as a sheet from the bottom, and uh, it takes a bit to load and show the composer, so I'm just waiting for it to slide up. Then it should say how can I help, and the text box shows up at the bottom, umm, so I can type the request for the agent in there. It's the same chat as the other pages, uh, just inside a sheet.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 24.308,
+ "file": "23a4bf096d374d2cbb5bc3b444be378e.mp3",
+ "clip": "AGENTSPEC-rn-12-RenderAgentStateInYourApp",
+ "at": "click"
+}

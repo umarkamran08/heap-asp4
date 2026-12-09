@@ -27,6 +27,10 @@
    "text": "So the task board renders fine, umm, and I'm opening the assistant from the button at the bottom so I can talk to the agent."
   },
   {
+   "at": "click",
+   "text": "So I'm tapping ask the assistant to open the chat, umm, it comes up as a sheet from the bottom, and uh, it takes a bit to load and show the composer, so I'm just waiting for it to slide up. Then it should say how can I help, and the text box shows up at the bottom, umm, so I can type the request for the agent in there. It's the same chat as the other pages, uh, just inside a sheet, so umm, it needs a moment before I can type, and then I'll paste the request."
+  },
+  {
    "at": "action#2",
    "text": "I'm asking it to add a task called write the launch post, so the agent should update the board's state, uh, and the new task should show up."
   },
