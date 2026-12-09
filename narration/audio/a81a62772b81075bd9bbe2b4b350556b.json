@@ -1,0 +1,9 @@
+{
+ "text": "And I'm asking it what's in the image, so, uh, the agent should look at the picture and describe it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.13,
+ "file": "a81a62772b81075bd9bbe2b4b350556b.mp3",
+ "clip": "AGENTSPEC-rn-05-MultimodalAttachments",
+ "at": "action#2"
+}

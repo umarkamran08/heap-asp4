@@ -1,0 +1,9 @@
+{
+ "text": "And yeah, the agent doesn't describe the picture at all, so the image never actually gets to the agent.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.78,
+ "file": "97969506c4c873197c7d2b3eb3715289.mp3",
+ "clip": "AGENTSPEC-rn-05-MultimodalAttachments",
+ "at": "result"
+}

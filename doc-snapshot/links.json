@@ -1,6 +1,6 @@
 {
  "root": "react-native/agent-spec",
- "savedAt": "2026-12-06",
+ "savedAt": "2026-12-09",
  "pages": {
   "/react-native/agent-spec/generative-ui": [
    "/react-native/agent-spec/custom-look-and-feel/headless-ui",
@@ -121,6 +121,7 @@
    "/react-native/agent-spec/backend/copilot-runtime",
    "/react-native/agent-spec/backend/runtime-endpoints",
    "/react-native/agent-spec/frontend-tools",
+   "/react-native/agent-spec/intelligence/learned-skills",
    "/react-native/agent-spec/intelligence/overview",
    "/react-native/agent-spec/intelligence/quickstart",
    "/react-native/agent-spec/learning",

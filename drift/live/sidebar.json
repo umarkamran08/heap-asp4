@@ -52,6 +52,11 @@
    "group": "Basics > Chat"
   },
   {
+   "url": "/react-native/agent-spec/multimodal-attachments",
+   "name": "Multimodal Attachments",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
    "url": "/react-native/agent-spec/custom-look-and-feel/markdown",
    "name": "Markdown Rendering",
    "group": "Basics > Custom Look and Feel"
@@ -60,26 +65,6 @@
    "url": "/react-native/agent-spec/custom-look-and-feel/headless-ui",
    "name": "Headless UI",
    "group": "Basics > Custom Look and Feel"
-  },
-  {
-   "url": "/react-native/agent-spec/multimodal-attachments",
-   "name": "Multimodal Attachments",
-   "group": "Basics > Custom Look and Feel"
-  },
-  {
-   "url": "/react-native/agent-spec/generative-ui/tool-based",
-   "name": "Components as Tools",
-   "group": "Generative UI > Controlled"
-  },
-  {
-   "url": "/react-native/agent-spec/generative-ui/tool-rendering",
-   "name": "Tool Call Rendering",
-   "group": "Generative UI > Controlled"
-  },
-  {
-   "url": "/react-native/agent-spec/generative-ui/state-rendering",
-   "name": "State Rendering",
-   "group": "Generative UI > Controlled"
   },
   {
    "url": "/react-native/agent-spec/shared-state",
@@ -100,6 +85,21 @@
    "url": "/react-native/agent-spec/shared-state/agent-readonly",
    "name": "Agent Read-Only Context",
    "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/react-native/agent-spec/generative-ui/tool-based",
+   "name": "Components as Tools",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/agent-spec/generative-ui/tool-rendering",
+   "name": "Tool Call Rendering",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/agent-spec/generative-ui/state-rendering",
+   "name": "State Rendering",
+   "group": "Generative UI > Controlled"
   },
   {
    "url": "/react-native/agent-spec/human-in-the-loop",

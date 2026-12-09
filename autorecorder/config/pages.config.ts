@@ -97,6 +97,8 @@ export const PAGES = definePages([
     id: 'multimodal-attachments',
     name: "Multimodal attachments",
     videoName: 'MultimodalAttachments',
+    // AUTORECORDER §2c: v2 finding flow (2026-12-09).
+    findingFlow: 'v2',
     docPath: 'multimodal-attachments',
     route: '?page=multimodal-attachments',
     ideFile: 'MyCopilotApp/pages/multimodal-attachments/App.tsx',

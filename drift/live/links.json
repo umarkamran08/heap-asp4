@@ -33,6 +33,7 @@
    "/react-native/agent-spec/multimodal-attachments",
    "/react-native/agent-spec/quickstart"
   ],
+  "/react-native/agent-spec/multimodal-attachments": [],
   "/react-native/agent-spec/custom-look-and-feel/markdown": [
    "/react-native/agent-spec/generative-ui/tool-rendering",
    "/react-native/agent-spec/quickstart"
@@ -44,21 +45,6 @@
    "/react-native/agent-spec/prebuilt-components",
    "/react-native/agent-spec/programmatic-control",
    "/react-native/agent-spec/quickstart"
-  ],
-  "/react-native/agent-spec/multimodal-attachments": [],
-  "/react-native/agent-spec/generative-ui/tool-based": [
-   "/react-native/agent-spec/custom-look-and-feel/headless-ui",
-   "/react-native/agent-spec/generative-ui/tool-rendering",
-   "/react-native/agent-spec/human-in-the-loop"
-  ],
-  "/react-native/agent-spec/generative-ui/tool-rendering": [
-   "/react-native/agent-spec/custom-look-and-feel/headless-ui",
-   "/react-native/agent-spec/frontend-tools"
-  ],
-  "/react-native/agent-spec/generative-ui/state-rendering": [
-   "/react-native/agent-spec/custom-look-and-feel/headless-ui",
-   "/react-native/agent-spec/shared-state",
-   "/react-native/agent-spec/shared-state/streaming"
   ],
   "/react-native/agent-spec/shared-state": [
    "/react-native/agent-spec/programmatic-control",
@@ -75,6 +61,20 @@
    "/react-native/agent-spec/shared-state"
   ],
   "/react-native/agent-spec/shared-state/agent-readonly": [
+   "/react-native/agent-spec/shared-state",
+   "/react-native/agent-spec/shared-state/streaming"
+  ],
+  "/react-native/agent-spec/generative-ui/tool-based": [
+   "/react-native/agent-spec/custom-look-and-feel/headless-ui",
+   "/react-native/agent-spec/generative-ui/tool-rendering",
+   "/react-native/agent-spec/human-in-the-loop"
+  ],
+  "/react-native/agent-spec/generative-ui/tool-rendering": [
+   "/react-native/agent-spec/custom-look-and-feel/headless-ui",
+   "/react-native/agent-spec/frontend-tools"
+  ],
+  "/react-native/agent-spec/generative-ui/state-rendering": [
+   "/react-native/agent-spec/custom-look-and-feel/headless-ui",
    "/react-native/agent-spec/shared-state",
    "/react-native/agent-spec/shared-state/streaming"
   ],
@@ -111,6 +111,7 @@
    "/react-native/agent-spec/backend/copilot-runtime",
    "/react-native/agent-spec/backend/runtime-endpoints",
    "/react-native/agent-spec/frontend-tools",
+   "/react-native/agent-spec/intelligence/learned-skills",
    "/react-native/agent-spec/intelligence/overview",
    "/react-native/agent-spec/intelligence/quickstart",
    "/react-native/agent-spec/learning",
@@ -126,8 +127,8 @@
   "/react-native/agent-spec/runtime-server-adapter": [
    "/react-native/agent-spec/intelligence/quickstart"
   ],
-  "/react-native/agent-spec/telemetry": [],
   "/react-native/agent-spec/community-frameworks": [],
+  "/react-native/agent-spec/telemetry": [],
   "/react-native/agent-spec/build-with-agents": []
  }
 }
