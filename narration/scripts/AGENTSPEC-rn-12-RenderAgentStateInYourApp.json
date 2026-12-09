@@ -1,21 +1,50 @@
 {
  "clip": "AGENTSPEC-rn-12-RenderAgentStateInYourApp",
+ "page": "shared-state-rendering",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the render agent state in your app page for Agent Spec on React Native, and I'm reporting a small issue on this page."
+   "text": "Ok so this is the render agent state in your app page, Agent Spec on React Native, and umm, I'm reporting a problem on this page."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
-  },
-  {
-   "at": "demo",
-   "text": "Moving on to the demo. The main part works, the task board renders and I can toggle tasks, but the agent doesn't respond according to that state."
+   "text": "So this is my project, the app file with the provider, uh, pointed at my local runtime."
   },
   {
    "at": "+",
-   "text": "So yeah, please take a look and fix this."
+   "text": "Then the task board from the page, umm, the state, the hooks and the list, copied as is, and the runtime file, that's the quickstart one."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
+  },
+  {
+   "at": "demo",
+   "text": "Ok, let's run it."
+  },
+  {
+   "at": "action",
+   "text": "So the task board renders fine, umm, and I'm opening the assistant from the button at the bottom so I can talk to the agent."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm asking it to add a task called write the launch post, so the agent should update the board's state, uh, and the new task should show up."
+  },
+  {
+   "at": "sent",
+   "text": "Alright, waiting on it."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, still going."
+  },
+  {
+   "at": "result",
+   "text": "And no new task on the board, and once the reply comes in the chat crashes with a red error box, uh, a worklets error from the chat component."
+  },
+  {
+   "at": "+",
+   "text": "So that's what's happening here, could you look into it?"
   }
  ]
 }

@@ -1,0 +1,9 @@
+{
+ "text": "I'm asking it to add a task called write the launch post, so the agent should update the board's state, uh, and the new task should show up.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.706,
+ "file": "8f32bf75e1ee650e7696324f4b1017f3.mp3",
+ "clip": "AGENTSPEC-rn-12-RenderAgentStateInYourApp",
+ "at": "action#2"
+}

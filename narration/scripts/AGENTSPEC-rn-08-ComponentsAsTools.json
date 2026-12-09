@@ -1,21 +1,50 @@
 {
  "clip": "AGENTSPEC-rn-08-ComponentsAsTools",
+ "page": "tool-based",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the components as tools page for Agent Spec on React Native, and I'm reporting a problem on this page."
+   "text": "Alright, this is the components as tools page, Agent Spec on React Native, and there's a problem here I want to show."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
-  },
-  {
-   "at": "demo",
-   "text": "Moving on to the demo. I asked for a bar chart of quarterly sales, it should render the chart in the chat, but uh, no chart shows up, just a plain text reply."
+   "text": "Here's my project, the app file is the quickstart provider with this page's chat, umm, since the page doesn't show one."
   },
   {
    "at": "+",
-   "text": "That's the problem here, please have a look."
+   "text": "Then the bar chart component and the chat screen that registers it as a tool, uh, both straight from the page, and the runtime file from the quickstart."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
+  },
+  {
+   "at": "demo",
+   "text": "Ok, let's try it."
+  },
+  {
+   "at": "action",
+   "text": "So the app's open on the chat screen, umm, the one from the page where the chart should render."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm asking for a bar chart of quarterly sales, so, uh, the agent should call the chart tool and the chart should show in the chat."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, sent."
+  },
+  {
+   "at": "waiting",
+   "text": "Uh, give it a sec."
+  },
+  {
+   "at": "result",
+   "text": "And no chart shows up, and once the reply comes in the chat crashes with a red error box, uh, a worklets error from the chat component."
+  },
+  {
+   "at": "+",
+   "text": "So yeah, that's the issue on this page, please have a look."
   }
  ]
 }

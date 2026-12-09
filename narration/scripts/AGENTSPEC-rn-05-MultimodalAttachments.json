@@ -4,27 +4,15 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the multimodal attachments page, Agent Spec on React Native, and umm, there's a problem here I want to show."
+   "text": "Alright, this is the multimodal attachments page, Agent Spec on React Native, and there's a problem here I want to show."
   },
   {
    "at": "ide",
-   "text": "So here's my project, the app file is just the quickstart provider, umm, wrapping the chat screen."
-  },
-  {
-   "at": "+",
-   "text": "Then the chat screen from the page, with the attach button and the image previews, uh, copied as is, and the runtime file, that's just the quickstart one."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "So here's my project, umm, the code's straight from the page."
   },
   {
    "at": "demo",
    "text": "Ok, let's try it out."
-  },
-  {
-   "at": "action",
-   "text": "So the app's open on the attachments screen, umm, with the chat from the page and a button to attach a file."
   },
   {
    "at": "click",
@@ -32,7 +20,7 @@
   },
   {
    "at": "action#2",
-   "text": "And I'm asking it what's in the image, so, uh, the agent should look at the picture and describe it."
+   "text": "And I'm asking it what's in the image."
   },
   {
    "at": "sent",
@@ -44,7 +32,7 @@
   },
   {
    "at": "result",
-   "text": "And yeah, the agent doesn't describe the picture at all, so the image never actually gets to the agent."
+   "text": "And yeah, it says it can't see any image, so the picture never actually gets to the agent."
   },
   {
    "at": "+",

@@ -1,0 +1,9 @@
+{
+ "text": "I'm asking it what it can do, so, uh, the agent should just answer in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.594,
+ "file": "1f5e3a0d0971884354f59d55e78d9add.mp3",
+ "clip": "AGENTSPEC-rn-02-PrebuiltComponents",
+ "at": "action#2"
+}

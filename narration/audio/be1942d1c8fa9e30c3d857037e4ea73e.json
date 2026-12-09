@@ -1,0 +1,9 @@
+{
+ "text": "So the reply should render as markdown, but with the libraries the page has you install, the markdown renderer crashes on every reply, and the page gives no versions or setup that avoid it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 13.003,
+ "file": "be1942d1c8fa9e30c3d857037e4ea73e.mp3",
+ "clip": "AGENTSPEC-rn-03-MarkdownRendering",
+ "at": "notepad"
+}

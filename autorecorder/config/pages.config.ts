@@ -44,6 +44,8 @@ export const PAGES = definePages([
     id: 'prebuilt-components',
     name: "Prebuilt Components",
     videoName: 'PrebuiltComponents',
+    // AUTORECORDER §2c: v2 finding flow (2026-12-09).
+    findingFlow: 'v2',
     docPath: 'prebuilt-components',
     route: '?page=prebuilt-components',
     ideFile: 'MyCopilotApp/pages/prebuilt-components/App.tsx',
@@ -64,6 +66,8 @@ export const PAGES = definePages([
     id: 'markdown',
     name: "Markdown Rendering",
     videoName: 'MarkdownRendering',
+    // AUTORECORDER §2c: v2 finding flow (2026-12-09).
+    findingFlow: 'v2',
     docPath: 'custom-look-and-feel/markdown',
     route: '?page=markdown',
     ideFile: 'MyCopilotApp/pages/markdown/App.tsx',
@@ -97,8 +101,6 @@ export const PAGES = definePages([
     id: 'multimodal-attachments',
     name: "Multimodal attachments",
     videoName: 'MultimodalAttachments',
-    // AUTORECORDER §2c: v2 finding flow (2026-12-09).
-    findingFlow: 'v2',
     docPath: 'multimodal-attachments',
     route: '?page=multimodal-attachments',
     ideFile: 'MyCopilotApp/pages/multimodal-attachments/App.tsx',
@@ -115,6 +117,8 @@ export const PAGES = definePages([
     id: 'frontend-tools',
     name: "Frontend Tools",
     videoName: 'FrontendTools',
+    // AUTORECORDER §2c: v2 finding flow (2026-12-09).
+    findingFlow: 'v2',
     docPath: 'frontend-tools',
     route: '?page=frontend-tools',
     ideFile: 'MyCopilotApp/pages/frontend-tools/App.tsx',
@@ -145,6 +149,8 @@ export const PAGES = definePages([
     id: 'tool-based',
     name: "Components as Tools",
     videoName: 'ComponentsAsTools',
+    // AUTORECORDER §2c: v2 finding flow (2026-12-09).
+    findingFlow: 'v2',
     docPath: 'generative-ui/tool-based',
     route: '?page=tool-based',
     ideFile: 'MyCopilotApp/pages/tool-based/App.tsx',
@@ -215,6 +221,8 @@ export const PAGES = definePages([
     id: 'shared-state-rendering',
     name: "Render agent state in your app",
     videoName: 'RenderAgentStateInYourApp',
+    // AUTORECORDER §2c: v2 finding flow (2026-12-09).
+    findingFlow: 'v2',
     docPath: 'shared-state/rendering-in-app',
     route: '?page=shared-state-rendering',
     ideFile: 'MyCopilotApp/pages/shared-state-rendering/App.tsx',

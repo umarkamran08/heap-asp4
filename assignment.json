@@ -144,8 +144,10 @@
    "child": true,
    "docPath": "prebuilt-components",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    12
+   ],
    "block": null,
    "review": {
     "verdict": null,
@@ -154,15 +156,34 @@
    },
    "added": "2026-12-01",
    "probed": false,
-   "notes": [],
+   "notes": [
+    "Issue: on CopilotKit 1.92.0 the prebuilt CopilotChat crashes with a Worklets red box on the first agent reply (FINDINGS.md #12; runs 48254024346, 48270669438)."
+   ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-rn-02-PrebuiltComponents",
      "loom": "https://www.loom.com/share/8f148c741477465abd1d6a3279210b15",
-     "filmed": "2026-12-06"
+     "filmed": "2026-12-06",
+     "narration": "narration/scripts/AGENTSPEC-rn-02-PrebuiltComponents.json"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "Follow each library's own setup guide.",
+      "caption": "Peers listed with no versions; the install crashes on the reply (FINDINGS.md #12)"
+     }
+    ],
+    "note": [
+     "page says the prebuilt chat works once the peers are installed",
+     "installed the peers it lists, latest versions",
+     "asked what it can do",
+     "red box: worklets error, chat crashes on the reply",
+     "the page gives no versions or setup that avoid it"
+    ]
+   }
   },
   {
    "id": "markdown",
@@ -172,8 +193,10 @@
    "child": true,
    "docPath": "custom-look-and-feel/markdown",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    12
+   ],
    "block": null,
    "review": {
     "verdict": null,
@@ -182,15 +205,33 @@
    },
    "added": "2026-12-01",
    "probed": false,
-   "notes": [],
+   "notes": [
+    "Issue: on CopilotKit 1.92.0 the chat crashes with a Worklets red box as soon as the markdown reply renders (FINDINGS.md #12; runs 48254024346, 48270669438)."
+   ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-rn-03-MarkdownRendering",
      "loom": "https://www.loom.com/share/2167f6657280460d8d8450491203e19c",
-     "filmed": "2026-12-06"
+     "filmed": "2026-12-06",
+     "narration": "narration/scripts/AGENTSPEC-rn-03-MarkdownRendering.json"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "render assistant replies as markdown for you",
+      "caption": "Markdown replies crash in react-native-streamdown (FINDINGS.md #12)"
+     }
+    ],
+    "note": [
+     "page says the chat renders replies as markdown for you",
+     "asked for a heading, a list, bold text and a link",
+     "red box: worklets error, the reply never renders",
+     "the page gives no versions or setup that avoid it"
+    ]
+   }
   },
   {
    "id": "headless-ui",
@@ -242,7 +283,8 @@
    "probed": false,
    "notes": [
     "Issue: the attached image never reaches the Agent Spec agent; it answers without seeing it.",
-    "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06)."
+    "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06).",
+    "Note: 2026-12-09 v2 takes (runs 48254024346, 48270669438): the harness sample photo never showed in the system picker, so the page stays on the old flow."
    ],
    "links": [
     {
@@ -291,7 +333,7 @@
    "probed": false,
    "notes": [
     "Issue: agent never calls filter_tasks; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400.",
-    "Issue: on CopilotKit 1.91.0 every agent reply in the chat crashes with a Worklets red box (FINDINGS.md #12).",
+    "Issue: on CopilotKit 1.91.0 and 1.92.0 every agent reply in the chat crashes with a Worklets red box (FINDINGS.md #12).",
     "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06); on 1.91 the page crashes (#12)."
    ],
    "links": [
@@ -365,7 +407,7 @@
    "probed": false,
    "notes": [
     "Issue: bar chart never renders; the agent never calls render_bar_chart. The Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400.",
-    "Issue: on CopilotKit 1.91.0 every agent reply in the chat crashes with a Worklets red box (FINDINGS.md #12).",
+    "Issue: on CopilotKit 1.91.0 and 1.92.0 every agent reply in the chat crashes with a Worklets red box (FINDINGS.md #12).",
     "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06); on 1.91 the page crashes (#12)."
    ],
    "links": [
@@ -511,7 +553,7 @@
    "probed": false,
    "notes": [
     "Issue: the task board renders, but the agent does not act on the app's state.",
-    "Issue: on CopilotKit 1.91.0 every agent reply in the chat crashes with a Worklets red box (FINDINGS.md #12).",
+    "Issue: on CopilotKit 1.91.0 and 1.92.0 every agent reply in the chat crashes with a Worklets red box (FINDINGS.md #12).",
     "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06); on 1.91 the page crashes (#12)."
    ],
    "links": [

@@ -1,0 +1,9 @@
+{
+ "text": "I'm asking it to show only open tasks, so, uh, the agent should call the filter tool and the filter should switch to open.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.056,
+ "file": "66b0518441be38600f29f7a4e3f24a32.mp3",
+ "clip": "AGENTSPEC-rn-06-FrontendTools",
+ "at": "action#2"
+}

@@ -1,0 +1,58 @@
+{
+ "clip": "AGENTSPEC-rn-03-MarkdownRendering",
+ "page": "markdown",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Alright, this is the markdown rendering page, Agent Spec on React Native, and umm, there's a problem here I want to show."
+  },
+  {
+   "at": "evidence",
+   "text": "So the page says the chat renders the assistant replies as markdown for you, umm, through the streamdown library."
+  },
+  {
+   "at": "ide",
+   "text": "Here's my project, the app file is the quickstart provider, since the page doesn't show one."
+  },
+  {
+   "at": "+",
+   "text": "Then the assistant bubble that renders the markdown, uh, and the chat screen, both straight from the page, and the runtime file from the quickstart."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
+  },
+  {
+   "at": "demo",
+   "text": "Ok, let's try it."
+  },
+  {
+   "at": "action",
+   "text": "So the app's open on the chat screen from the page, umm, where the reply should show up as markdown."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm asking for a heading, a list, bold text and a link, so, uh, the reply should render with all of that formatting."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, sent."
+  },
+  {
+   "at": "waiting",
+   "text": "Uh, give it a sec."
+  },
+  {
+   "at": "result",
+   "text": "And once the reply starts rendering, the app crashes with a red error box, uh, a worklets error, so no markdown shows up."
+  },
+  {
+   "at": "notepad",
+   "text": "So the reply should render as markdown, but with the libraries the page has you install, the markdown renderer crashes on every reply, and the page gives no versions or setup that avoid it."
+  },
+  {
+   "at": "+",
+   "text": "Anyway, that's what's happening here, please have a look."
+  }
+ ]
+}

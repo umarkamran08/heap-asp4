@@ -1,0 +1,9 @@
+{
+ "text": "So the page lists the peer libraries for the chat, the bottom sheet, gesture handler, reanimated and streamdown, but no versions, and uh, it just says follow each library's own setup guide.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 14.211,
+ "file": "23ec9e85f2e99acedd902bf5e4dd985d.mp3",
+ "clip": "AGENTSPEC-rn-02-PrebuiltComponents",
+ "at": "evidence"
+}

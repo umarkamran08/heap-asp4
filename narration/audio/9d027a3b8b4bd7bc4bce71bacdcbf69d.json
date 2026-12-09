@@ -1,0 +1,9 @@
+{
+ "text": "So the task board renders fine, umm, and I'm opening the assistant from the button at the bottom so I can talk to the agent.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.755,
+ "file": "9d027a3b8b4bd7bc4bce71bacdcbf69d.mp3",
+ "clip": "AGENTSPEC-rn-12-RenderAgentStateInYourApp",
+ "at": "action"
+}

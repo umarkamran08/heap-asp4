@@ -1,21 +1,50 @@
 {
  "clip": "AGENTSPEC-rn-06-FrontendTools",
+ "page": "frontend-tools",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the frontend tools page for Agent Spec on React Native, and I'm reporting a problem on this page."
+   "text": "Ok so this is the frontend tools page for Agent Spec on React Native, and umm, I've got a problem to report on this one."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
-  },
-  {
-   "at": "demo",
-   "text": "Moving on to the demo. I asked it to show only open tasks, the filter should change to open, but it stays on all and the agent just replies in text."
+   "text": "So here's my project, the app file with the provider and the prebuilt chat, umm, the code is from the page."
   },
   {
    "at": "+",
-   "text": "So yeah, this is the issue, kindly fix it."
+   "text": "Then the task screen with the filter tool, copied as is, and uh, the runtime file, that's just the quickstart one with my port."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
+  },
+  {
+   "at": "demo",
+   "text": "Ok, let's run it."
+  },
+  {
+   "at": "action",
+   "text": "So the app's open with the task list on top, umm, the filter says all, and the chat from the page underneath."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm asking it to show only open tasks, so, uh, the agent should call the filter tool and the filter should switch to open."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's thinking."
+  },
+  {
+   "at": "waiting",
+   "text": "Umm, still going."
+  },
+  {
+   "at": "result",
+   "text": "And yeah, the filter never changes, and once the reply comes in the chat crashes with a red error box, uh, a worklets error from the chat component."
+  },
+  {
+   "at": "+",
+   "text": "So that one's broken right now, could you take a look?"
   }
  ]
 }

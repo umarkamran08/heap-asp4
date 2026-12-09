@@ -1,0 +1,9 @@
+{
+ "text": "So the app's open on the chat screen from the page, umm, where the reply should show up as markdown.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.245,
+ "file": "0b25b63ffa5d143c7e39ae490fed5e1b.mp3",
+ "clip": "AGENTSPEC-rn-03-MarkdownRendering",
+ "at": "action"
+}

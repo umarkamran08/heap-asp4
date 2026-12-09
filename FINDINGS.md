@@ -9,13 +9,14 @@ Stack: @copilotkit/react-native 1.92.0, @copilotkit/runtime 1.92.0, react-native
 **Minor notes**
 - #1 The quickstart only registers a `BuiltInAgent` (`model: "openai:gpt-6-luna"`); the Agent Spec agent server is on the LangGraph / WayFlow pages, which the quickstart never links.
 
-### [Frontend Tools](https://docs.copilotkit.ai/react-native/agent-spec/frontend-tools) · [Components as Tools](https://docs.copilotkit.ai/react-native/agent-spec/generative-ui/tool-based) · [Render agent state in your app](https://docs.copilotkit.ai/react-native/agent-spec/shared-state/rendering-in-app): CopilotKit 1.91
+### [Prebuilt Components](https://docs.copilotkit.ai/react-native/agent-spec/prebuilt-components) · [Markdown Rendering](https://docs.copilotkit.ai/react-native/agent-spec/custom-look-and-feel/markdown) · [Frontend Tools](https://docs.copilotkit.ai/react-native/agent-spec/frontend-tools) · [Components as Tools](https://docs.copilotkit.ai/react-native/agent-spec/generative-ui/tool-based) · [Render agent state in your app](https://docs.copilotkit.ai/react-native/agent-spec/shared-state/rendering-in-app): CopilotKit 1.91 / 1.92
 
 **Dev blockers**
 
-**#12 Following the page today installs CopilotKit 1.91.0; every agent reply in the prebuilt chat from `@copilotkit/react-native/components` crashes (Worklets).**
+**#12 Following the page today installs CopilotKit 1.91.0 / 1.92.0; every agent reply in the prebuilt chat from `@copilotkit/react-native/components` crashes (Worklets).**
 - **Doc:** the pages use the chat from `@copilotkit/react-native/components`, whose peers (`@gorhom/bottom-sheet`, `react-native-gesture-handler`, `react-native-reanimated`, `react-native-streamdown`) are listed with no versions.
 - **Result (2026-12-07, CI run 47788277536):** with `@copilotkit/react-native` / `runtime` 1.91.0, `react-native-reanimated` 4.8.1 and `react-native-worklets` 0.14.1, the reply shows a red box: "Uncaught Error [Worklets] Tried to synchronously call a Remote Function. Called "vn" on the remend-processor Runtime" (`no-redbox` check failed on all three pages; rn-06, rn-08, rn-12). The 2026-12-04 and 2026-12-06 clips ran on CopilotKit 1.89.0 (worklets 0.13.1, reanimated 4.7.2) without the crash and show each page's own finding. The same crash is reported on Google Antigravity React Native (heap-ntg4 #17), where CopilotKit 1.89.0 with the same reanimated 4.8.1 / worklets 0.14.1 works.
+- **2026-12-09 (CopilotKit 1.92.0, runs 48254024346 and 48270669438):** the same red box on rn-06, rn-08 and rn-12, and now also on Prebuilt Components (rn-02) and Markdown Rendering (rn-03), 2 of 2 runs each. Those two had last been filmed on 1.89.0. Pages hit: rn-02, rn-03, rn-06, rn-08, rn-12.
 - Multimodal Attachments (rn-05) and Agent Read-Only Context (rn-14) did not crash in the same run.
 
 ### [Multimodal Attachments](https://docs.copilotkit.ai/react-native/agent-spec/multimodal-attachments)

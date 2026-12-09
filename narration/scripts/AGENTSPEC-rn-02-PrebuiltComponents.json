@@ -1,0 +1,62 @@
+{
+ "clip": "AGENTSPEC-rn-02-PrebuiltComponents",
+ "page": "prebuilt-components",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the prebuilt components page for Agent Spec on React Native, and umm, I've got a problem to report on this one."
+  },
+  {
+   "at": "evidence",
+   "text": "So the page lists the peer libraries for the chat, the bottom sheet, gesture handler, reanimated and streamdown, but no versions, and uh, it just says follow each library's own setup guide."
+  },
+  {
+   "at": "ide",
+   "text": "Here's my project, this first file is just a switcher I added so the four snippets from the page fit in one screen."
+  },
+  {
+   "at": "+",
+   "text": "Then the drop in chat, the one with props, umm, and the bottom sheet version, all copied straight from the page."
+  },
+  {
+   "at": "+",
+   "text": "And the popup ones, uh, plus the runtime file, that's just the quickstart one with my port."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
+  },
+  {
+   "at": "demo",
+   "text": "Ok, let's run it."
+  },
+  {
+   "at": "action",
+   "text": "So the app's open on the drop in chat, umm, that's the full screen chat from the page."
+  },
+  {
+   "at": "action#2",
+   "text": "I'm asking it what it can do, so, uh, the agent should just answer in the chat."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's working on it."
+  },
+  {
+   "at": "waiting",
+   "text": "Umm, still going."
+  },
+  {
+   "at": "result",
+   "text": "And as soon as the reply comes in, the chat crashes with a red error box, uh, a worklets error from the chat component."
+  },
+  {
+   "at": "notepad",
+   "text": "So the prebuilt chat should just answer, but with the libraries the page has you install, every reply crashes, and the page gives no versions or setup that avoid it."
+  },
+  {
+   "at": "+",
+   "text": "So yeah, that one's broken right now, could you take a look?"
+  }
+ ]
+}
