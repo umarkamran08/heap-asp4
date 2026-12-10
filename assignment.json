@@ -495,7 +495,7 @@
    "child": true,
    "docPath": "generative-ui/state-rendering",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -518,7 +518,7 @@
    "child": false,
    "docPath": "shared-state",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -590,7 +590,7 @@
    "child": true,
    "docPath": "shared-state/streaming",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -739,7 +739,7 @@
     "evidence": [
      {
       "text": "import { MeetingChat } from \"./src/MeetingChat\";",
-      "caption": "MeetingChat never given, Agent Spec has no interrupts (FINDINGS.md #7)"
+      "caption": "MeetingChat is never shown"
      }
     ],
     "note": [
@@ -756,7 +756,7 @@
    "child": true,
    "docPath": "human-in-the-loop/headless",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -767,7 +767,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Note: the page has no code for Agent Spec (and Agent Spec has no interrupts)."
+    "Note: not available, the page has no code for Agent Spec (it has no interrupts)."
    ],
    "links": []
   },
@@ -807,8 +807,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:",
-      "caption": "Only LangChain backend code (FINDINGS.md #8)"
+      "text": "from langchain_core.tools import tool\nfrom langgraph.types import interrupt",
+      "caption": "The only agent snippet is LangGraph Python, not Agent Spec"
      }
     ],
     "note": [
@@ -825,7 +825,7 @@
    "child": false,
    "docPath": "webmcp",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -836,7 +836,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Note: WebMCP is a browser feature; a no-op on React Native."
+    "Note: page says it's not available on React Native (a no-op there)."
    ],
    "links": []
   },
@@ -910,7 +910,7 @@
    "child": false,
    "docPath": "multi-agent/subagents",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {

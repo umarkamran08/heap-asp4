@@ -1,22 +1,20 @@
 {
  "clip": "AGENTSPEC-rn-18-GovernedActionApprovalUi",
  "page": "governed-actions",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, governed action approval UI page, Agent Spec on React Native, and I'm reporting a problem."
+   "text": "I'm on the Governed Action Approval page, Agent Spec on React Native, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "The backend part here is, uh, only for a LangChain Python agent."
+   "text": "The problem is this snippet, uh, it's a LangGraph Python agent, not an Agent Spec one."
   },
   {
    "at": "+",
-   "text": "There's no Agent Spec agent for the approval at all, so a reader has nothing to run it with."
-  },
-  {
-   "at": "+",
-   "text": "Anyway, worth a look."
+   "text": "So please add the Agent Spec agent for this approval. Thank you."
   }
  ]
 }

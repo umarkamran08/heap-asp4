@@ -1,0 +1,11 @@
+{
+ "text": "So please add the Agent Spec agent for this approval. Thank you.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 4.394,
+ "file": "dfbe5f72798e3b24c66556ae4ef39b8a.mp3",
+ "clip": "AGENTSPEC-rn-18-GovernedActionApprovalUi",
+ "at": "+",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

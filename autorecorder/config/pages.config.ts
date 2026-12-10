@@ -290,7 +290,7 @@ export const PAGES = definePages([
     prompt: "Book a meeting with Alex about the launch.",
   },
   {
-    id: 'use-interrupt',
+    id: 'use-interrupt', look: 'b',
     shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     name: "Pausing the Agent for Input",
     videoName: 'PausingTheAgentForInput',
@@ -324,7 +324,7 @@ export const PAGES = definePages([
     prompt: "Say hello in one short sentence",
   },
   {
-    id: 'governed-actions',
+    id: 'governed-actions', look: 'b',
     shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     name: "Governed Action Approval UI",
     videoName: 'GovernedActionApprovalUi',
