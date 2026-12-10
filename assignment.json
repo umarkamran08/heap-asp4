@@ -181,7 +181,8 @@
      "installed the peers it lists, latest versions",
      "asked what it can do",
      "red box: worklets error, chat crashes on the reply",
-     "the page gives no versions or setup that avoid it"
+     "the page gives no versions or setup that avoid it",
+     "also affects markdown rendering, same worklets crash on the reply"
     ]
    }
   },
@@ -231,7 +232,8 @@
      "red box: worklets error, the reply never renders",
      "the page gives no versions or setup that avoid it"
     ]
-   }
+   },
+   "sameAs": "prebuilt-components"
   },
   {
    "id": "headless-ui",
@@ -433,7 +435,8 @@
      "no chart, only a text reply",
      "the clienttool pattern is only on the linked hitl page, and that agent gets the gpt-6-luna 400"
     ]
-   }
+   },
+   "sameAs": "frontend-tools"
   },
   {
    "id": "tool-rendering",

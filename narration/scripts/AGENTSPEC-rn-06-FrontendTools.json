@@ -43,8 +43,12 @@
    "text": "And yeah, the filter never changes, and once the reply comes in the chat crashes with a red error box, uh, a worklets error from the chat component."
   },
   {
+   "at": "also",
+   "text": "And the components as tools page does the same thing, uh, same missing client tool setup and the same crash when the reply comes in."
+  },
+  {
    "at": "+",
-   "text": "So that one's broken right now, could you take a look?"
+   "text": "So those two are broken right now, could you take a look?"
   }
  ]
 }

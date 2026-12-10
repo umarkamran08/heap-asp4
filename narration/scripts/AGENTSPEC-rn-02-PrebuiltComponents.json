@@ -51,6 +51,10 @@
    "text": "And as soon as the reply comes in, the chat crashes with a red error box, uh, a worklets error from the chat component, and the app just stops there with the error on screen, umm, nothing else I can do in the chat."
   },
   {
+   "at": "also",
+   "text": "And the markdown rendering page is the same, umm, its chat crashes with that same worklets error once the reply comes in."
+  },
+  {
    "at": "notepad",
    "text": "So the prebuilt chat should just answer, but with the libraries the page has you install, every reply crashes, and the page gives no versions or setup that avoid it."
   },
