@@ -1,0 +1,11 @@
+{
+ "text": "So this says the agent finds your tool on its own, through the runtime.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.272,
+ "file": "86150b67fc157f2befd17cb001a789ca.mp3",
+ "clip": "AGENTSPEC-rn-06-FrontendTools",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

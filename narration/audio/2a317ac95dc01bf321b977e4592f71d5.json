@@ -1,10 +1,10 @@
 {
- "text": "So please add the Agent Spec code for that. Thank you.",
+ "text": "So please add the Agent Spec setup. Thank you.",
  "model": "s2.1-pro-free",
  "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
  "duration": 4.394,
- "file": "2029044f49b92947750815d5fc529eb7.mp3",
- "clip": "AGENTSPEC-rn-18-GovernedActionApprovalUi",
+ "file": "2a317ac95dc01bf321b977e4592f71d5.mp3",
+ "clip": "AGENTSPEC-rn-14-AgentReadOnlyContext",
  "at": "+",
  "speed": 0.9,
  "speedVia": "fish"

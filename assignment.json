@@ -351,7 +351,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "The agent can then call it like any other tool, and your app runs it on the device.",
+      "text": "Your agent discovers the name, description, and parameter schema through the runtime connection.",
+      "select": "Your agent discovers the name, description, and parameter schema through the runtime connection.",
       "caption": "No Agent Spec ClientTool for the frontend tool (FINDINGS.md #3)"
      }
     ],
@@ -425,7 +426,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "When the agent calls the tool, CopilotKit renders your component in the chat and passes the tool's arguments to it as props.",
+      "text": "useComponent({ name: \"render_bar_chart\", description: \"Show numeric data as a bar chart.\", parameters: barChartPropsSchema, render: BarChart, });",
+      "select": "useComponent({ name: \"render_bar_chart\", description: \"Show numeric data as a bar chart.\", parameters: barChartPropsSchema, render: BarChart, });",
       "caption": "Component tool never reaches the Agent Spec agent (FINDINGS.md #3)"
      }
     ],
@@ -435,8 +437,7 @@
      "no chart, only a text reply",
      "the clienttool pattern is only on the linked hitl page, and that agent gets the gpt-6-luna 400"
     ]
-   },
-   "sameAs": "frontend-tools"
+   }
   },
   {
    "id": "tool-rendering",
@@ -573,6 +574,7 @@
     "evidence": [
      {
       "text": "the agent reads it on its next turn",
+      "select": "the agent reads it on its next turn",
       "caption": "Agent Spec agent never sees the app state (FINDINGS.md #4)"
      }
     ],
@@ -641,7 +643,12 @@
     "level": 2,
     "evidence": [
      {
+      "text": "a one-way UI → agent channel for read-only context",
+      "select": "a one-way UI → agent channel for read-only context"
+     },
+     {
       "text": "The setup above shows the code for your framework.",
+      "select": "The setup above shows the code for your framework.",
       "caption": "No Agent Spec context wiring (FINDINGS.md #5)"
      }
     ],
@@ -738,13 +745,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "Some agent steps need a person's answer before the run can continue, such as approving a payment",
-      "select": "Some agent steps need a person's answer before the run can continue, such as approving a payment"
-     },
-     {
-      "text": "const element = useInterrupt({",
-      "caption": "MeetingChat is never shown",
-      "select": "const element = useInterrupt({"
+      "text": "import { MeetingChat } from \"./src/MeetingChat\";",
+      "caption": "MeetingChat is never shown"
      }
     ],
     "note": [
@@ -812,17 +814,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "paused for the user's approval, before they create side effects",
-      "select": "paused for the user's approval"
-     },
-     {
-      "text": "from langgraph.types import interrupt",
-      "select": "from langgraph.types import interrupt",
+      "text": "from langchain_core.tools import tool\nfrom langgraph.types import interrupt",
       "caption": "The only agent snippet is LangGraph Python, not Agent Spec"
-     },
-     {
-      "text": "name: \"approve_governed_action\"",
-      "select": "name: \"approve_governed_action\""
      }
     ],
     "note": [
@@ -1004,6 +997,63 @@
    "notes": [],
    "links": [],
    "excluded": "Backend section of the docs sidebar (owner 2026-11-23: Backend pages out of scope)"
+  },
+  {
+   "id": "film-only-shared-state-rendering",
+   "label": "Shared State",
+   "docPath": "shared-state",
+   "status": "❌",
+   "findings": [
+    4,
+    12
+   ],
+   "sameAs": "shared-state-rendering",
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "It has no shared-state sync, so the useAgent state patterns on this page are not available for Agent Spec."
+     }
+    ]
+   }
+  },
+  {
+   "id": "film-only-frontend-tools",
+   "label": "HITL Overview",
+   "docPath": "human-in-the-loop",
+   "status": "❌",
+   "findings": [
+    3,
+    12
+   ],
+   "sameAs": "frontend-tools",
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "A human-in-the-loop step in Agent Spec is a frontend tool: the agent declares it as a ClientTool"
+     }
+    ]
+   }
+  },
+  {
+   "id": "film-only-tool-based",
+   "label": "HITL Overview",
+   "docPath": "human-in-the-loop",
+   "status": "❌",
+   "findings": [
+    3,
+    12
+   ],
+   "sameAs": "tool-based",
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "A human-in-the-loop step in Agent Spec is a frontend tool: the agent declares it as a ClientTool"
+     }
+    ]
+   }
   }
  ]
 }

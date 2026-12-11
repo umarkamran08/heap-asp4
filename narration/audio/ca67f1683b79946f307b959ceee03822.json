@@ -1,0 +1,11 @@
+{
+ "text": "So registering a component like this is supposed to let the agent show it in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.942,
+ "file": "ca67f1683b79946f307b959ceee03822.mp3",
+ "clip": "AGENTSPEC-rn-08-ComponentsAsTools",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

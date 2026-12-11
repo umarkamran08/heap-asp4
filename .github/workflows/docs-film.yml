@@ -33,7 +33,8 @@ jobs:
       fail-fast: false
       matrix:
         include:   # pages: <recorder page id>:<clip>
-          - {shard: 1, pages: "use-interrupt:AGENTSPEC-rn-16-PausingTheAgentForInput governed-actions:AGENTSPEC-rn-18-GovernedActionApprovalUi"}
+          - {shard: 1, pages: "shared-state-rendering:AGENTSPEC-rn-12-RenderAgentStateInYourApp agent-readonly:AGENTSPEC-rn-14-AgentReadOnlyContext"}
+          - {shard: 2, pages: "frontend-tools:AGENTSPEC-rn-06-FrontendTools tool-based:AGENTSPEC-rn-08-ComponentsAsTools"}
     env:
       PAGES: ${{ matrix.pages }}
     steps:

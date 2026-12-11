@@ -1,50 +1,24 @@
 {
  "clip": "AGENTSPEC-rn-08-ComponentsAsTools",
  "page": "tool-based",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the components as tools page, Agent Spec on React Native, where a component is registered as a tool for the agent, and there's a problem here I want to show."
+   "text": "I'm on the Components as Tools page, Agent Spec on React Native, and I'm reporting an issue."
   },
   {
-   "at": "ide",
-   "text": "Here's my project, the app file is the quickstart provider with this page's chat, umm, since the page doesn't show one."
+   "at": "evidence",
+   "text": "So registering a component like this is supposed to let the agent show it in the chat."
   },
   {
-   "at": "+",
-   "text": "Then the bar chart component and the chat screen that registers it as a tool, uh, both straight from the page, and the runtime file from the quickstart."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today."
-  },
-  {
-   "at": "demo",
-   "text": "Ok, let's try it."
-  },
-  {
-   "at": "action",
-   "text": "So the app's open on the chat screen, umm, the one from the page where the chart should render."
-  },
-  {
-   "at": "action#2",
-   "text": "I'm asking for a bar chart of quarterly sales, so, uh, the agent should call the chart tool and the chart should show in the chat."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, sent."
-  },
-  {
-   "at": "waiting",
-   "text": "Uh, give it a sec."
-  },
-  {
-   "at": "result",
-   "text": "And no chart shows up, and once the reply comes in the chat crashes with a red error box, uh, a worklets error from the chat component."
+   "at": "also",
+   "text": "But the Human in the Loop page says, uh, an Agent Spec agent has to declare it as a client tool. The other page never mentions that."
   },
   {
    "at": "+",
-   "text": "So yeah, that's the issue on this page, please have a look."
+   "text": "So please add that to the Components as Tools page. Thank you."
   }
  ]
 }
