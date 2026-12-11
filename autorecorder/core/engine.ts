@@ -38,13 +38,13 @@ import { between, jitter, pause, seedTake } from './overlays/human';
 import { carryCursorToNextPage, clickTaskbarApp, ensureOverlays, IDE_ROUTE_PATH, installOverlayInitScript, TERMINAL_ROUTE_PATH } from './overlays/taskbar';
 import { timeoutsFor } from './timeouts';
 import { docEvidenceFor, dragSelect, highlightDocEvidence, highlightDocEvidenceV2, selectDocTitle, travelTo, type DocEvidenceItem } from './doc-evidence';
-import { showAlsoPages } from './also-pages';
+import { showAlsoPages, showDocsAfterDemo } from './also-pages';
 import { armBeforeNotepad, beforeNotepad, beforeNotepadRan, isFlowV2, setFindingFlow, setV2TailCut, SERVER_ERROR_MARK, v2TailCut, setFindingShape, setV2LoadError, isV2BuildLoadError } from './finding-flow';
 import { type ActionContext, type PageRecordConfig, type RecorderTimeouts } from './types';
 import { isLookB, setLook } from './look';
 import { emulatorDemo, prepareEmulatorWindow, showEmulatorWindow } from './overlays/emulator-window';
 import { clickFrameTab, frameShown, installLookB } from './overlays/look-b';
-import { demoHoldMotion, holdWithMotion, setDemoFocus } from './overlays/hold-motion';
+import { demoHoldMotion, holdWithMotion, pointAtDemoFocus, setDemoFocus } from './overlays/hold-motion';
 import { waitForPageReady } from './page-ready';
 import { idleDrift } from './overlays/cursor';
 import { copilotkitLines, frontendDirFor, frontendLogLines, siblingTabs, treeExtras } from './ide/look-b';
@@ -845,7 +845,7 @@ export class RecordingEngine {
       }
 
       // v2: the doc line covers the settle; the first evidence line starts when it ends, not after a full 6 s wait.
-      if (isLookB()) await selectDocTitle(page); // look B: the title under the doc line, then on to the spot
+      if (isLookB()) await selectDocTitle(page, evidence[0]); // look B: the title under the doc line, then on to the spot
       else if (isFlowV2()) await Promise.race([hydration, sleep(Math.max(800, voiceHoldMs('doc')))]);
       else if (!(await hydration)) {
         console.warn(`   ⚠️ Doc page height still changing after 6s; scrolling anyway.`);
@@ -855,7 +855,7 @@ export class RecordingEngine {
       // the hand travels straight to its spot; with no evidence (level 2), straight to the first code block.
       if (isFlowV2()) {
         if (evidence.length) {
-          await highlightDocEvidenceV2(page, evidence);
+          await highlightDocEvidenceV2(page, evidence, undefined, isLookB() && !!afterEvidence);
         } else if (await scrollDocCodeBlockIntoView(page, { scroll: false })) {
           await travelTo(page, page.locator('[data-autorecord-doc-code]').first());
           const box = await scrollDocCodeBlockIntoView(page, { scroll: false });
@@ -1074,6 +1074,7 @@ export class RecordingEngine {
         // Never switch to VERSIONS.md while the `ide` line ("this is my app, the doc's code
         // copied in") is still being spoken: the page's code stays on screen until it ends
         // (2026-12-04: tabs flashed by in ~2 s and VERSIONS.md sat under the whole line).
+        if (isLookB() && versionsTab) await holdWithMotion(page, Date.now() + voiceHoldMs('ide')); // the hand on the selected code
         if (versionsTab) await voiceGate('versions');
         // v2: the versions file opens under the tail of the `ide` line (its last ~4 s: switch, scroll,
         // a short look and the taskbar click all happen while it is still spoken), not after it.
@@ -1982,7 +1983,7 @@ export class RecordingEngine {
     // Look B (core/look.ts, owner 2026-12-10): opt-in desktop style; always on the v2 flow. doc-terminal stays on the old flow, so no look B there.
     setLook(config.look === 'b' && shape !== 'doc-terminal' ? 'b' : undefined, config.id);
     // Look B: the page's own target region(s), for the hand during the result / closing lines.
-    setDemoFocus([config.demo?.render?.selector ?? '', ...(config.expectUi ?? []).map((e) => e.selector ?? '')]);
+    setDemoFocus([config.demoFocus ?? '', config.demo?.render?.selector ?? '', ...(config.expectUi ?? []).map((e) => e.selector ?? '')], !!config.demoFocus);
     if (config.look === 'b' && shape === 'doc-terminal') console.warn(`   ⚠️ ${config.id}: look 'b' is not available on shape doc-terminal (old flow), recorded with the default look`);
     // `build` (compile/build-error, v2) records on the full path; only `doc` / `doc-terminal` are short shapes.
     const shaped = shape === 'doc' || shape === 'doc-terminal';
@@ -2001,6 +2002,8 @@ export class RecordingEngine {
     const timeouts = timeoutsFor(config);
     /** Look B: when the server-error terminal (before the would-be note) ended; the tail cut never lands before it. */
     let preNoteEnd: number | null = null;
+    /** Look B: when the docs shown after the demo ended; the tail cut never lands before it. */
+    let docsEnd: number | null = null;
     let recordSuccess = false;
     let recordError: string | undefined;
     let finalSavedFilename = '';
@@ -2139,6 +2142,11 @@ export class RecordingEngine {
       ]);
       let ideUrl: string | undefined;
       let ideOpened = false;
+      // A combined failure video highlights its own evidence on level 2 too (AUTORECORDER §2a).
+      const docsAfter = isLookB() && config.docsAfterDemo === true;
+      const evidence = (isFlowV2() && covered.length) || docsAfter
+        ? config.findingEvidence ?? all.FINDING_EVIDENCE[config.id] ?? []
+        : docEvidenceFor(config.id, config.findingEvidence);
       try {
         ideUrl = await this.prepareIde(page, ideTabs, config.demoUrl, isLookB() ? this.lookBIde(config, ideTabs) : undefined);
       } catch (e) {
@@ -2149,15 +2157,14 @@ export class RecordingEngine {
         config.docUrl,
         'vscode',
         timeouts,
-        // A combined failure video highlights its own evidence on level 2 too (AUTORECORDER §2a).
-        isFlowV2() && covered.length ? config.findingEvidence ?? all.FINDING_EVIDENCE[config.id] ?? [] : docEvidenceFor(config.id, config.findingEvidence),
+        docsAfter ? evidence.filter((e: DocEvidenceItem) => e.after !== 'demo') : evidence,
         ideUrl
           ? async () => {
               await page.goto(ideUrl!, { waitUntil: 'commit', timeout: 20000 });
               ideOpened = true;
             }
           : undefined,
-        isFlowV2() && covered.length
+        isFlowV2() && covered.length && !docsAfter
           ? () =>
               showAlsoPages(page, covered, timeouts.docNavMs, (m) => {
                 warnings.push(m);
@@ -2321,7 +2328,8 @@ export class RecordingEngine {
             state: 'visible',
             timeout: timeouts.chatReadyMs,
           });
-          await sleep(1000);
+          await pointAtDemoFocus(page, Date.now() + 1800); // look B, page with `demoFocus`: the area the demo line names
+          await sleep(config.demoFocus ? 200 : 1000);
           await dismissNextIssues(page);
         }
 
@@ -2364,6 +2372,7 @@ export class RecordingEngine {
             await sleep(200);
           }
           await readyWait;
+          await pointAtDemoFocus(page, Date.now() + voiceHoldMs('demo'));
         }
         await voiceGate('action');
         mark('action');
@@ -2386,6 +2395,21 @@ export class RecordingEngine {
         console.error(`\n❌ [Demo Failure on ${config.id}]:\n${msg}\n`);
         if (isLookB() && !all.KNOWN_ISSUE.has(config.id)) await beforeNotepad(page).catch(() => {}); // look B level 1: the server-error terminal (no-op when shown)
         await sleep(isFlowV2() ? 300 : 1000); // v2: no dead second after the Notepad close
+      }
+
+      // ----------------------------------------------------
+      // STEP 4 (look B, `docsAfterDemo`): BACK TO THE DOCS: WHY IT BREAKS, AND THE COVERED PAGES
+      // ----------------------------------------------------
+      if (docsAfter && !page.isClosed()) {
+        console_?.stop(); // the docs site's own errors are not this app's
+        await showDocsAfterDemo(page, {
+          docUrl: config.docUrl,
+          evidence: evidence.filter((e: DocEvidenceItem) => e.after === 'demo'),
+          covered,
+          docNavMs: timeouts.docNavMs,
+          warn: ctx.warn,
+        });
+        docsEnd = timelineNow();
       }
 
       recordSuccess = !recordError;
@@ -2433,6 +2457,7 @@ export class RecordingEngine {
         let cut = ve;
         // Look B: never inside the server-error terminal's hold either.
         if (isLookB() && preNoteEnd != null && cut != null) cut = Math.max(cut, preNoteEnd);
+        if (docsEnd != null && cut != null) cut = Math.max(cut, docsEnd); // nor inside the docs shown after the demo
         setV2TailCut(cut != null ? cut + 0.8 : null);
       } else setV2TailCut(null);
       if (recordError) {
