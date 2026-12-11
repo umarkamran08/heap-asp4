@@ -10,11 +10,19 @@
   },
   {
    "at": "evidence",
-   "text": "The problem is this snippet, uh, it's a LangGraph Python agent, not an Agent Spec one."
+   "text": "So an action with side effects is supposed to wait until the user approves it."
+  },
+  {
+   "at": "evidence#2",
+   "text": "But the agent code for that is, uh, a LangGraph interrupt, and Agent Spec agents don't emit interrupts."
+  },
+  {
+   "at": "evidence#3",
+   "text": "And for the tool version, your agent has to declare this as a client tool, but the page doesn't show that."
   },
   {
    "at": "+",
-   "text": "So please add the Agent Spec agent for this approval. Thank you."
+   "text": "So please add the Agent Spec code for that. Thank you."
   }
  ]
 }

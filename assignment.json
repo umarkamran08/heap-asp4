@@ -738,8 +738,13 @@
     "level": 2,
     "evidence": [
      {
-      "text": "import { MeetingChat } from \"./src/MeetingChat\";",
-      "caption": "MeetingChat is never shown"
+      "text": "Some agent steps need a person's answer before the run can continue, such as approving a payment",
+      "select": "Some agent steps need a person's answer before the run can continue, such as approving a payment"
+     },
+     {
+      "text": "const element = useInterrupt({",
+      "caption": "MeetingChat is never shown",
+      "select": "const element = useInterrupt({"
      }
     ],
     "note": [
@@ -807,8 +812,17 @@
     "level": 2,
     "evidence": [
      {
-      "text": "from langchain_core.tools import tool\nfrom langgraph.types import interrupt",
+      "text": "paused for the user's approval, before they create side effects",
+      "select": "paused for the user's approval"
+     },
+     {
+      "text": "from langgraph.types import interrupt",
+      "select": "from langgraph.types import interrupt",
       "caption": "The only agent snippet is LangGraph Python, not Agent Spec"
+     },
+     {
+      "text": "name: \"approve_governed_action\"",
+      "select": "name: \"approve_governed_action\""
      }
     ],
     "note": [
