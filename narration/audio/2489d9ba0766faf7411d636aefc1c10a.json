@@ -1,0 +1,11 @@
+{
+ "text": "For the chat's libraries it just says to follow each library's own setup guide, with no versions. And, uh, with the versions I got, the chat crashes.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.599,
+ "file": "2489d9ba0766faf7411d636aefc1c10a.mp3",
+ "clip": "AGENTSPEC-rn-02-PrebuiltComponents",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

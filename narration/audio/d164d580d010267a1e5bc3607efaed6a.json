@@ -1,0 +1,11 @@
+{
+ "text": "This is the Multimodal Attachments page, Agent Spec on React Native, and I'm reporting an issue. The agent is supposed to see the files I attach.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.36,
+ "file": "d164d580d010267a1e5bc3607efaed6a.mp3",
+ "clip": "AGENTSPEC-rn-05-MultimodalAttachments",
+ "at": "doc",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

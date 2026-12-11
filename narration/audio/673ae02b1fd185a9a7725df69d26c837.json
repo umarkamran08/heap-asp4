@@ -1,0 +1,11 @@
+{
+ "text": "So now I'm asking what's in the image,",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 3.104,
+ "file": "673ae02b1fd185a9a7725df69d26c837.mp3",
+ "clip": "AGENTSPEC-rn-05-MultimodalAttachments",
+ "at": "action#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

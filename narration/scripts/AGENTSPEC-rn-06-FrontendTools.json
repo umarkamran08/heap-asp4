@@ -1,54 +1,48 @@
 {
  "clip": "AGENTSPEC-rn-06-FrontendTools",
  "page": "frontend-tools",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the frontend tools page for Agent Spec on React Native, the one where the app registers a tool the agent can call, and umm, I've got a problem to report on this one."
+   "text": "This is the Frontend Tools page, Agent Spec on React Native, and I'm reporting an issue."
   },
   {
-   "at": "ide",
-   "text": "So here's my project, the app file with the provider and the prebuilt chat, umm, the code is from the page."
-  },
-  {
-   "at": "+",
-   "text": "Then the task screen with the filter tool, copied as is, and uh, the runtime file, that's just the quickstart one with my port."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today."
-  },
-  {
-   "at": "demo",
-   "text": "Ok, let's run it."
-  },
-  {
-   "at": "action",
-   "text": "So the app's open with the task list on top, umm, the filter says all, and the chat from the page underneath."
-  },
-  {
-   "at": "action#2",
-   "text": "I'm asking it to show only open tasks, so, uh, the agent should call the filter tool and the filter should switch to open."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's thinking."
-  },
-  {
-   "at": "waiting",
-   "text": "Umm, still going."
-  },
-  {
-   "at": "result",
-   "text": "And yeah, the filter never changes, and once the reply comes in the chat crashes with a red error box, uh, a worklets error from the chat component."
+   "at": "evidence",
+   "text": "It says the agent can call this tool like any other, but, uh, the page never shows how to add it to an Agent Spec agent, so the agent doesn't know about it."
   },
   {
    "at": "also",
-   "text": "And the components as tools page has this same issue, uh, same missing client tool setup and the same crash when the reply comes in."
+   "text": "Same issue on Components as Tools, the agent never gets the component."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, so this file has the code from the page,"
+  },
+  {
+   "at": "versions",
+   "text": "and these are the CopilotKit versions I'm on."
+  },
+  {
+   "at": "demo",
+   "text": "So moving to the demo,"
+  },
+  {
+   "at": "action",
+   "text": "here's the app, and the filter at the top says all."
+  },
+  {
+   "at": "action#2",
+   "text": "So I'm asking it to show only open tasks,"
+  },
+  {
+   "at": "result",
+   "text": "and, uh, the filter never changes, and once the reply comes in, the chat crashes with a red error. Components as Tools fails the same way."
   },
   {
    "at": "+",
-   "text": "So those two are broken right now, could you take a look?"
+   "text": "So please look into this one. Thank you."
   }
  ]
 }

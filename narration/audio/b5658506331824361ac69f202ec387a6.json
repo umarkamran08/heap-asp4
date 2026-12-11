@@ -1,0 +1,11 @@
+{
+ "text": "Same issue on Components as Tools, the agent never gets the component.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.2,
+ "file": "b5658506331824361ac69f202ec387a6.mp3",
+ "clip": "AGENTSPEC-rn-06-FrontendTools",
+ "at": "also",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

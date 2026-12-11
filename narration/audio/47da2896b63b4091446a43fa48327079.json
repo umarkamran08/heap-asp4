@@ -1,0 +1,11 @@
+{
+ "text": "So I'm attaching a file, and my files should open up here in a second,",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.458,
+ "file": "47da2896b63b4091446a43fa48327079.mp3",
+ "clip": "AGENTSPEC-rn-05-MultimodalAttachments",
+ "at": "click",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

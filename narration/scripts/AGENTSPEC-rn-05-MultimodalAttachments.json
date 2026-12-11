@@ -1,42 +1,48 @@
 {
  "clip": "AGENTSPEC-rn-05-MultimodalAttachments",
  "page": "multimodal-attachments",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the multimodal attachments page, Agent Spec on React Native, and there's a problem here I want to show."
+   "text": "This is the Multimodal Attachments page, Agent Spec on React Native, and I'm reporting an issue. The agent is supposed to see the files I attach."
   },
   {
    "at": "ide",
-   "text": "So here's my project, umm, the code's straight from the page."
+   "text": "This is my project, so this file has the code from the page,"
+  },
+  {
+   "at": "versions",
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Ok, let's try it out."
+   "text": "So moving to the demo,"
+  },
+  {
+   "at": "action",
+   "text": "here's the chat from the page, with the attach button."
   },
   {
    "at": "click",
-   "text": "I'll put a sample picture in the chat first."
+   "text": "So I'm attaching a file, and my files should open up here in a second,"
+  },
+  {
+   "at": "click",
+   "text": "and I'm picking this picture of a red circle."
   },
   {
    "at": "action#2",
-   "text": "And I'm asking it what's in the image."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's working on it."
-  },
-  {
-   "at": "waiting",
-   "text": "Uh, taking a sec."
+   "text": "So now I'm asking what's in the image,"
   },
   {
    "at": "result",
-   "text": "And yeah, it says it can't see any image, so the picture never actually gets to the agent."
+   "text": "but, uh, it says there's no image attached. So the picture never gets to the agent."
   },
   {
    "at": "+",
-   "text": "So, umm, that one needs looking at, please."
+   "text": "So please look into this one. Thank you."
   }
  ]
 }

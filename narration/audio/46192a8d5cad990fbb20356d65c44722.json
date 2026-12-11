@@ -1,0 +1,11 @@
+{
+ "text": "here's the app, and the filter at the top says all.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 4.549,
+ "file": "46192a8d5cad990fbb20356d65c44722.mp3",
+ "clip": "AGENTSPEC-rn-06-FrontendTools",
+ "at": "action",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
