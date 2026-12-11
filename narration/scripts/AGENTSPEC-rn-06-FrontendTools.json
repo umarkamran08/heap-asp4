@@ -6,43 +6,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "This is the Frontend Tools page, Agent Spec on React Native, and I'm reporting an issue."
+   "text": "I'm on the Frontend Tools page, Agent Spec on React Native, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "It says the agent can call this tool like any other, but, uh, the page never shows how to add it to an Agent Spec agent, so the agent doesn't know about it."
+   "text": "So this says the agent finds your tool on its own, through the runtime."
   },
   {
    "at": "also",
-   "text": "Same issue on Components as Tools, the agent never gets the component."
-  },
-  {
-   "at": "ide",
-   "text": "This is my project, so this file has the code from the page,"
-  },
-  {
-   "at": "versions",
-   "text": "and these are the CopilotKit versions I'm on."
-  },
-  {
-   "at": "demo",
-   "text": "So moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "here's the app, and the filter at the top says all."
-  },
-  {
-   "at": "action#2",
-   "text": "So I'm asking it to show only open tasks,"
-  },
-  {
-   "at": "result",
-   "text": "and, uh, the filter never changes, and once the reply comes in, the chat crashes with a red error. Components as Tools fails the same way."
+   "text": "But the Human in the Loop page says, uh, an Agent Spec agent has to declare it as a client tool. The other page never mentions that."
   },
   {
    "at": "+",
-   "text": "So please look into this one. Thank you."
+   "text": "So please add that to the Frontend Tools page. Thank you."
   }
  ]
 }

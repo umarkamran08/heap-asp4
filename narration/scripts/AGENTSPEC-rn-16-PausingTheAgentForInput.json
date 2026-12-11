@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "This snippet imports a meeting chat file, and, uh, the page never shows that file."
+   "text": "So the run should pause and wait for the user's answer, like before approving a payment."
+  },
+  {
+   "at": "evidence#2",
+   "text": "Use interrupt renders that prompt in the app. But, uh, Agent Spec agents don't emit interrupts, so it'd never show up."
   },
   {
    "at": "+",
-   "text": "So please add the code for it. Thank you."
+   "text": "So please mention that it isn't supported here. Thank you."
   }
  ]
 }

@@ -6,35 +6,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "I'm on the Agent Read-Only Context page, Agent Spec on React Native, and I wanted to report an issue. The code here is supposed to share the user's name with the agent."
+   "text": "I'm on the Agent Read-Only Context page, Agent Spec on React Native, and I wanted to report an issue."
   },
   {
-   "at": "ide",
-   "text": "This is my project, with the code from the page in it,"
+   "at": "evidence",
+   "text": "So this is supposed to let the agent see things from your app, like who's signed in."
   },
   {
-   "at": "versions",
-   "text": "and these are the CopilotKit versions I'm on."
-  },
-  {
-   "at": "demo",
-   "text": "So moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "this is the app, I'm signed in as Ada, so the agent should know that."
-  },
-  {
-   "at": "action#2",
-   "text": "If I ask it what my name is,"
-  },
-  {
-   "at": "result",
-   "text": "uh, it replies, but it says it doesn't know my name."
+   "at": "evidence#2",
+   "text": "And it says the setup above has the code for your framework. But, uh, there's no setup above."
   },
   {
    "at": "+",
-   "text": "The page doesn't show how to set this up for Agent Spec. So please add that. Thank you."
+   "text": "So please add the Agent Spec setup. Thank you."
   }
  ]
 }

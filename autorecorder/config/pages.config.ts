@@ -106,6 +106,7 @@ export const PAGES = definePages([
   },
   {
     id: 'frontend-tools', look: 'b',
+    shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     name: "Frontend Tools",
     videoName: 'FrontendTools',
     // AUTORECORDER §2c: v2 finding flow (2026-12-09).
@@ -134,7 +135,8 @@ export const PAGES = definePages([
     prompt: "Say hello in one short sentence",
   },
   {
-    id: 'tool-based',
+    id: 'tool-based', look: 'b',
+    shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     name: "Components as Tools",
     videoName: 'ComponentsAsTools',
     // AUTORECORDER §2c: v2 finding flow (2026-12-09).
@@ -202,6 +204,7 @@ export const PAGES = definePages([
   },
   {
     id: 'shared-state-rendering', look: 'b',
+    shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     name: "Render agent state in your app",
     videoName: 'RenderAgentStateInYourApp',
     // AUTORECORDER §2c: v2 finding flow (2026-12-09).
@@ -232,6 +235,7 @@ export const PAGES = definePages([
   },
   {
     id: 'agent-readonly', look: 'b',
+    shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only
     name: "Agent Read-Only Context",
     videoName: 'AgentReadOnlyContext',
     // AUTORECORDER §2c: v2 finding flow (2026-12-07 rollout).

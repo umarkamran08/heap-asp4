@@ -78,6 +78,9 @@ export interface ProjectConfig {
    * 405); compiling it is the whole point. Set to '' to skip.
    */
   runtimeWarmPath: string;
+
+  /** Look B: the demo opens as the Android emulator's window over VS Code, not in the browser (core/overlays/emulator-window.ts). */
+  demoWindow?: 'android-emulator';
 }
 
 export const PROJECT: ProjectConfig = {
@@ -101,6 +104,8 @@ export const PROJECT: ProjectConfig = {
 
   // The runtimes are separate servers the app calls from the device; nothing to warm in the browser.
   runtimeWarmPath: '',
+
+  demoWindow: 'android-emulator',
 
   // HARNESS: docs.copilotkit.ai answers in 20-40 s from this network (2026-11-18); 25 s cut the doc segment.
   timeouts: { docNavMs: 90_000 },

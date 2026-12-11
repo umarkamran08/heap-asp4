@@ -1,0 +1,11 @@
+{
+ "text": "But the Human in the Loop page says, uh, an Agent Spec agent has to declare it as a client tool. The other page never mentions that.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.741,
+ "file": "e0d91e0da68aa0bbae600ac479416f16.mp3",
+ "clip": "AGENTSPEC-rn-06-FrontendTools",
+ "at": "also",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

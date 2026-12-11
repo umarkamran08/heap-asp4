@@ -6,39 +6,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "This is the Render Agent State page, Agent Spec on React Native, and I'm reporting an issue. The agent is supposed to share the same state that the app shows."
+   "text": "I'm on the Render Agent State in Your App page, Agent Spec on React Native, and I'm reporting an issue."
   },
   {
-   "at": "ide",
-   "text": "This is my project, so this file has the code from the page,"
+   "at": "evidence",
+   "text": "So if you change something in the app, the agent's supposed to read it on its next turn."
   },
   {
-   "at": "versions",
-   "text": "and these are the CopilotKit versions I'm on."
-  },
-  {
-   "at": "demo",
-   "text": "So moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "here's the app, and the task board from the page comes up fine."
-  },
-  {
-   "at": "click",
-   "text": "So I'm opening the chat with this button. The page says the board and the chat use the same agent, so whatever is on the board, the agent should know about it. It has a title and two tasks in it right now, and if I ask for one more, it should go in the list with them. That's the whole point of this page."
-  },
-  {
-   "at": "action#2",
-   "text": "So I'm asking it to add a task called write the launch post,"
-  },
-  {
-   "at": "result",
-   "text": "but, uh, the task never shows up, and once the reply comes in, the chat crashes with a red error."
+   "at": "also",
+   "text": "But the Shared State page says, uh, Agent Spec doesn't have shared state. And the other page never mentions it."
   },
   {
    "at": "+",
-   "text": "So please look into this one. Thank you."
+   "text": "So please say that on the Render Agent State page too. Thank you."
   }
  ]
 }
