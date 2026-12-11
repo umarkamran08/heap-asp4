@@ -212,7 +212,13 @@ async function runStep(page: Page, step: ThenStep, ctx: ActionContext, pageId = 
   }
   if (step.tap) {
     const n = await waitForText(step.tap, step.timeout ?? 10);
-    if (n) { const d = deviceSize(dump().nodes); await tapNode(page, n, step.tap, d.w, d.h); }
+    if (n) {
+      // HARNESS (recorder): the Attach button sits under the LogBox toast's box too (run 48270669438: both Attach taps were
+      // swallowed, so the system picker never opened); tap the strip the toast doesn't cover, as for Send.
+      const nodes = dump().nodes, d = deviceSize(nodes), clear = tapPointClearOfLogBox(nodes, n);
+      if (clear) logAction('check', `LogBox toast container over "${step.tap}"`, 'tap outside it', { box: clear.box, button: n.bounds, at: clear.at });
+      await tapNode(page, n, step.tap, d.w, d.h, clear?.at);
+    }
     else ctx.warn(`No "${step.tap}" on screen to tap`);
     await sleep(1500);
   }
