@@ -1041,7 +1041,7 @@ export class RecordingEngine {
     const taken = tabs.map((t) => t.filePath);
     const room = Math.max(0, 6 - tabs.length);
     return {
-      panel: { prompt, command, lines: command ? frontendLogLines(this.rootDir, port) : [] },
+      panel: config.ideTerminal ? { prompt, command, lines: command ? frontendLogLines(this.rootDir, port) : [] } : undefined,
       openTabs: siblingTabs(this.rootDir, fe, taken).slice(0, Math.min(room, Math.max(1, 5 - tabs.length))),
       tree: treeExtras(this.rootDir, fe),
     };
