@@ -42,6 +42,7 @@ import { showAlsoPages } from './also-pages';
 import { armBeforeNotepad, beforeNotepad, beforeNotepadRan, isFlowV2, setFindingFlow, setV2TailCut, SERVER_ERROR_MARK, v2TailCut, setFindingShape, setV2LoadError, isV2BuildLoadError } from './finding-flow';
 import { type ActionContext, type PageRecordConfig, type RecorderTimeouts } from './types';
 import { isLookB, setLook } from './look';
+import { emulatorDemo, prepareEmulatorWindow, showEmulatorWindow } from './overlays/emulator-window';
 import { clickFrameTab, frameShown, installLookB } from './overlays/look-b';
 import { demoHoldMotion, holdWithMotion, setDemoFocus } from './overlays/hold-motion';
 import { waitForPageReady } from './page-ready';
@@ -2171,6 +2172,7 @@ export class RecordingEngine {
       // ----------------------------------------------------
       await voiceGate('ide');
       mark('ide');
+      let emulator = false;
       const hasExtraTabs = Boolean(config.extraTabs && config.extraTabs.length > 0);
       console.log(
         `\n💻 Step 2: Displaying Project Code in VS Code IDE (${config.ideFile}: lines ${config.startLine}-${config.endLine})...`,
@@ -2183,11 +2185,15 @@ export class RecordingEngine {
           alreadyOpen: ideOpened,
         });
 
+        // Emulator window (overlays/emulator-window.ts): VS Code stays up until the demo opens over it.
+        emulator = emulatorDemo() && !service;
         // Straight to the terminal when this page has a server to show starting;
         // otherwise back to the browser for the demo.
         const nextApp = service ? 'terminal' : 'chrome';
-        console.log(`   🖱️ Switching to ${nextApp} via Windows 11 Taskbar...`);
-        await clickTaskbarApp(page, nextApp);
+        if (!emulator) {
+          console.log(`   🖱️ Switching to ${nextApp} via Windows 11 Taskbar...`);
+          await clickTaskbarApp(page, nextApp);
+        }
       } catch (e) {
         const msg = `IDE view failed: ${diagnoseError(e, 'ide-simulation')}`;
         fail(msg);
@@ -2227,48 +2233,53 @@ export class RecordingEngine {
       // STEP 3: FRONTEND DEMO PAGE & TAILORED ACTION EXECUTION
       // ----------------------------------------------------
       if (demoReady) await demoReady;
+      if (emulator && !(await prepareEmulatorWindow(page))) console.warn('   ⚠️ emulator window: no frame from the device mirror yet');
       await voiceGate('demo');
       mark('demo');
       console.log(`\n🚀 Step 3: Opening Demo (${config.demoUrl})...`);
       console_ = captureConsole(page);
       try {
-        // Belt-and-braces: paint the outgoing document dark so that even a slow
-        // demo compile holds on a dark frame rather than anything bright.
-        await page.evaluate(`
-          (function() {
-            document.body.style.backgroundColor = '#0f172a';
-            document.body.style.transition = 'none';
-          })()
-        `).catch(() => {});
+        if (emulator) {
+          await clickTaskbarApp(page, 'emulator', () => showEmulatorWindow(page));
+        } else {
+          // Belt-and-braces: paint the outgoing document dark so that even a slow
+          // demo compile holds on a dark frame rather than anything bright.
+          await page.evaluate(`
+            (function() {
+              document.body.style.backgroundColor = '#0f172a';
+              document.body.style.transition = 'none';
+            })()
+          `).catch(() => {});
 
-        // The demo origin is filmed in DEMO_COLOR_SCHEME (light by default); see there for why.
-        // Applied on the navigation request, not now: the outgoing window keeps its own look.
-        followDemoColorScheme(page, config.demoUrl);
+          // The demo origin is filmed in DEMO_COLOR_SCHEME (light by default); see there for why.
+          // Applied on the navigation request, not now: the outgoing window keeps its own look.
+          followDemoColorScheme(page, config.demoUrl);
 
-        // Look B: already in the browser (a doc page in the frame): the hand clicks the localhost tab.
-        if (isLookB() && (await frameShown(page))) await clickFrameTab(page, 'demo');
-        const response = await page.goto(config.demoUrl, {
-          waitUntil: 'domcontentloaded',
-          timeout: timeouts.demoNavMs,
-        });
+          // Look B: already in the browser (a doc page in the frame): the hand clicks the localhost tab.
+          if (isLookB() && (await frameShown(page))) await clickFrameTab(page, 'demo');
+          const response = await page.goto(config.demoUrl, {
+            waitUntil: 'domcontentloaded',
+            timeout: timeouts.demoNavMs,
+          });
 
-        // A 404/500 used to sail through as a PASS -- the route simply did not exist.
-        const status = response?.status() ?? 0;
-        if (status >= 400 && config.demoMayError) {
-          // Expected: the doc's code errors on this route. Film it; the page action continues.
-          console.warn(`   ⚠️ Demo route returned HTTP ${status} (expected for this page: demoMayError).`);
-          setV2LoadError(true);
-        } else if (status >= 400) {
-          throw new Error(
-            `Demo route returned HTTP ${status} (${config.demoUrl})`,
-          );
+          // A 404/500 used to sail through as a PASS -- the route simply did not exist.
+          const status = response?.status() ?? 0;
+          if (status >= 400 && config.demoMayError) {
+            // Expected: the doc's code errors on this route. Film it; the page action continues.
+            console.warn(`   ⚠️ Demo route returned HTTP ${status} (expected for this page: demoMayError).`);
+            setV2LoadError(true);
+          } else if (status >= 400) {
+            throw new Error(
+              `Demo route returned HTTP ${status} (${config.demoUrl})`,
+            );
+          }
         }
 
         // Our demo pages are App Router too, so React will delete the overlays
         // when it hydrates -- but the guard inside ensureOverlays re-attaches
         // them. No wait here: nothing scrolls this page, and if hydration has
         // already finished the probe would never fire and just burn its timeout.
-        await ensureOverlays(page, 'chrome');
+        await ensureOverlays(page, emulator ? 'emulator' : 'chrome');
 
         // Wait for page body and chat element readiness
         console.log(`   ⏳ Waiting for Next.js compilation & React hydration to settle...`);
