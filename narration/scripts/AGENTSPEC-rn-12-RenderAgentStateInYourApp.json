@@ -1,54 +1,44 @@
 {
  "clip": "AGENTSPEC-rn-12-RenderAgentStateInYourApp",
  "page": "shared-state-rendering",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the render agent state in your app page, Agent Spec on React Native, and umm, I'm reporting a problem on this page."
+   "text": "This is the Render Agent State page, Agent Spec on React Native, and I'm reporting an issue. The agent is supposed to share the same state that the app shows."
   },
   {
    "at": "ide",
-   "text": "So this is my project, the app file with the provider, uh, pointed at my local runtime."
-  },
-  {
-   "at": "+",
-   "text": "Then the task board from the page, umm, the state, the hooks and the list, copied as is, and the runtime file, that's the quickstart one."
+   "text": "This is my project, so this file has the code from the page,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Ok, let's run it."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "So the task board renders fine, umm, and I'm opening the assistant from the button at the bottom so I can talk to the agent."
+   "text": "here's the app, and the task board from the page comes up fine."
   },
   {
    "at": "click",
-   "text": "So I'm tapping ask the assistant to open the chat, umm, it comes up as a sheet from the bottom, and uh, it takes a bit to load and show the composer, so I'm just waiting for it to slide up. Then it should say how can I help, and the text box shows up at the bottom, umm, so I can type the request for the agent in there. It's the same chat as the other pages, uh, just inside a sheet, so umm, it needs a moment before I can type, and then I'll paste the request."
+   "text": "So I'm opening the chat with this button. The page says the board and the chat use the same agent, so whatever is on the board, the agent should know about it. It has a title and two tasks in it right now, and if I ask for one more, it should go in the list with them. That's the whole point of this page."
   },
   {
    "at": "action#2",
-   "text": "I'm asking it to add a task called write the launch post, so the agent should update the board's state, uh, and the new task should show up."
-  },
-  {
-   "at": "sent",
-   "text": "Alright, waiting on it."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, still going."
+   "text": "So I'm asking it to add a task called write the launch post,"
   },
   {
    "at": "result",
-   "text": "And no new task on the board, and once the reply comes in the chat crashes with a red error box, uh, a worklets error from the chat component."
+   "text": "but, uh, the task never shows up, and once the reply comes in, the chat crashes with a red error."
   },
   {
    "at": "+",
-   "text": "So that's what's happening here, could you look into it?"
+   "text": "So please look into this one. Thank you."
   }
  ]
 }

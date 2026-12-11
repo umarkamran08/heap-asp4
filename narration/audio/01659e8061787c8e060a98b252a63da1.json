@@ -1,0 +1,11 @@
+{
+ "text": "I used the agent from the Tool Call Rendering page, and OpenAI rejects every tool call with that model. So please add a working agent. Thank you.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.793,
+ "file": "01659e8061787c8e060a98b252a63da1.mp3",
+ "clip": "AGENTSPEC-rn-15-HitlOverview",
+ "at": "+",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

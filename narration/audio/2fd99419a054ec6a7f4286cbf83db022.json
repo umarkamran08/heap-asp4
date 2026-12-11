@@ -1,0 +1,11 @@
+{
+ "text": "If I ask it what my name is,",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 2.382,
+ "file": "2fd99419a054ec6a7f4286cbf83db022.mp3",
+ "clip": "AGENTSPEC-rn-14-AgentReadOnlyContext",
+ "at": "action#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

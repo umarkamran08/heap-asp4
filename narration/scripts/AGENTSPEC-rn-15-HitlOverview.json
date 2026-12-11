@@ -1,74 +1,44 @@
 {
  "clip": "AGENTSPEC-rn-15-HitlOverview",
  "page": "hitl",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so I'm on the human in the loop overview, Agent Spec on React Native, and umm, this one's broken."
+   "text": "This is the Human in the Loop overview, Agent Spec on React Native, and I wanted to report an issue."
   },
   {
    "at": "evidence",
-   "text": "It says add the tool to your agent, but, umm, the page never shows an agent, so you're left with the one from the tool rendering page, same model config."
-  },
-  {
-   "at": "+",
-   "text": "So, uh, that's the part to remember."
+   "text": "It says to add this tool to your agent, but, uh, the page never shows an agent."
   },
   {
    "at": "ide",
-   "text": "So this is my app, the meeting card and the client tool are from the page."
-  },
-  {
-   "at": "+",
-   "text": "Plus the web version of the card, umm, and the runtime file from the quickstart."
-  },
-  {
-   "at": "added",
-   "text": "And this agent part I had to put in myself, since the page doesn't give one, umm, same setup as the tool rendering page, plus the schedule meeting tool, because the React Native snippet registers it in the app and the agent needs it on its side too."
-  },
-  {
-   "at": "added",
-   "text": "And the server bit at the bottom, uh, the FastAPI app and the endpoint, that's mine as well, the page never shows how the agent gets served, so I copied it from the tool rendering page, umm, same as before, and uh, nothing else changed in there, it's just the plain setup."
+   "text": "So this is my project, and I have the page's code in here,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Alright, let's try it."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "So the app's open on the human in the loop screen, umm, the chat where the meeting card should pop up."
+   "text": "here's the app, and this chat should give me a card to pick a time."
   },
   {
    "at": "action#2",
-   "text": "I'm asking it to book a meeting with Alex, so, uh, the card should come up and let me pick a slot."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's thinking."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a while."
+   "text": "If I ask it to book a meeting with Alex about the launch,"
   },
   {
    "at": "result",
-   "text": "Yeah, no meeting card shows up, and the agent never answers."
-  },
-  {
-   "at": "server-error",
-   "text": "And the server shows why, umm, a 400 from OpenAI, function tools with reasoning effort aren't supported for this model."
-  },
-  {
-   "at": "notepad",
-   "text": "Basically the card should come up so I can pick a slot, but every tool call gets rejected by OpenAI with that model config, and here the whole thing is a tool call, so it fails every time."
+   "text": "as you can see there's no card, and it never replies."
   },
   {
    "at": "+",
-   "text": "So, umm, worth a look when you get the chance."
+   "text": "I used the agent from the Tool Call Rendering page, and OpenAI rejects every tool call with that model. So please add a working agent. Thank you."
   }
  ]
 }

@@ -1,0 +1,11 @@
+{
+ "text": "uh, it replies, but it says it doesn't know my name.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 4.91,
+ "file": "2094a025e95c9df5ba726f3cf6c03579.mp3",
+ "clip": "AGENTSPEC-rn-14-AgentReadOnlyContext",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

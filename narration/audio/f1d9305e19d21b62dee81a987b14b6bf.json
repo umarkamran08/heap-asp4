@@ -1,0 +1,11 @@
+{
+ "text": "It says to add this tool to your agent, but, uh, the page never shows an agent.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.006,
+ "file": "f1d9305e19d21b62dee81a987b14b6bf.mp3",
+ "clip": "AGENTSPEC-rn-15-HitlOverview",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

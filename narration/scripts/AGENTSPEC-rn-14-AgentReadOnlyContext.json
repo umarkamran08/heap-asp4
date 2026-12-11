@@ -1,54 +1,40 @@
 {
  "clip": "AGENTSPEC-rn-14-AgentReadOnlyContext",
  "page": "agent-readonly",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the agent read only context page for Agent Spec on React Native, the one where the app shares values the agent can read, and umm, I'm reporting a problem on this one."
+   "text": "I'm on the Agent Read-Only Context page, Agent Spec on React Native, and I wanted to report an issue. The code here is supposed to share the user's name with the agent."
   },
   {
    "at": "ide",
-   "text": "This is my project, the app and the profile screen are the exact code from the doc."
-  },
-  {
-   "at": "+",
-   "text": "And the runtime file, umm, that's the quickstart one."
+   "text": "This is my project, with the code from the page in it,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "So the app's open on the profile screen, umm, with the user's details from the page that the agent should get as context."
+   "text": "this is the app, I'm signed in as Ada, so the agent should know that."
   },
   {
    "at": "action#2",
-   "text": "I'm asking what my name is, so, uh, the agent should know it from the context."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, waiting on it."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, just a sec."
+   "text": "If I ask it what my name is,"
   },
   {
    "at": "result",
-   "text": "And yeah, it says it doesn't know my name, so the context never reached the agent."
+   "text": "uh, it replies, but it says it doesn't know my name."
   },
   {
    "at": "+",
-   "text": "So umm, the profile is right there on the screen, signed in as Ada, but the agent just never gets it, the page doesn't show how to wire it into an Agent Spec agent."
-  },
-  {
-   "at": "+",
-   "text": "Yeah, so this one needs fixing, please look into it when you get a chance."
+   "text": "The page doesn't show how to set this up for Agent Spec. So please add that. Thank you."
   }
  ]
 }

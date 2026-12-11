@@ -1,0 +1,11 @@
+{
+ "text": "So I'm opening the chat with this button. The page says the board and the chat use the same agent, so whatever is on the board, the agent should know about it. It has a title and two tasks in it right now, and if I ask for one more, it should go in the list with them. That's the whole point of this page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 20.368,
+ "file": "90007529b79f2832f98a04c11b0f6b03.mp3",
+ "clip": "AGENTSPEC-rn-12-RenderAgentStateInYourApp",
+ "at": "click",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

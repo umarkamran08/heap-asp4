@@ -1,0 +1,11 @@
+{
+ "text": "If I ask it to book a meeting with Alex about the launch,",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 4.24,
+ "file": "56c93d0bfe8b504fc8112ee00af2c76b.mp3",
+ "clip": "AGENTSPEC-rn-15-HitlOverview",
+ "at": "action#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

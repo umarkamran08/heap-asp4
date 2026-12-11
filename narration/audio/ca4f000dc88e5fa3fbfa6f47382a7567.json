@@ -1,0 +1,11 @@
+{
+ "text": "So this is the model that the page sets up for the weather agent.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.426,
+ "file": "ca4f000dc88e5fa3fbfa6f47382a7567.mp3",
+ "clip": "AGENTSPEC-rn-09-ToolCallRendering",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

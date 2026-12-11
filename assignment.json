@@ -475,7 +475,7 @@
     "evidence": [
      {
       "text": "model_id=\"gpt-6-luna\",",
-      "caption": "The doc's LLM config: gpt-6-luna on /v1/chat/completions rejects function tools (FINDINGS.md #10)"
+      "caption": "OpenAI rejects tool calls with this model setup"
      }
     ],
     "note": [
@@ -690,7 +690,7 @@
     "evidence": [
      {
       "text": "Add offer_options_tool to the tools list of your Agent.",
-      "caption": "The page shows no Agent; the one it relies on is the Tool Call Rendering page's gpt-6-luna agent (FINDINGS.md #11)"
+      "caption": "The page never shows this Agent"
      }
     ],
     "note": [
@@ -729,9 +729,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-16-PausingTheAgentForInput",
-     "loom": "https://www.loom.com/share/45229489c2bc48cc84cc89a0b1bb33a6",
+     "loom": "https://www.loom.com/share/9602b3a2c19544c7a9d2001373236a61",
      "narration": "narration/scripts/AGENTSPEC-rn-16-PausingTheAgentForInput.json",
-     "filmed": "2026-12-09"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {

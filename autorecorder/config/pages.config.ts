@@ -165,7 +165,7 @@ export const PAGES = definePages([
     prompt: "show me a bar chart of quarterly sales",
   },
   {
-    id: 'tool-rendering',
+    id: 'tool-rendering', look: 'b',
     name: "Tool Call Rendering",
     videoName: 'ToolCallRendering',
     // AUTORECORDER §2c: v2 finding flow (2026-12-07 rollout).
@@ -175,12 +175,7 @@ export const PAGES = definePages([
     ideFile: 'MyCopilotApp/pages/tool-rendering/App.tsx',
     startLine: 1,
     endLine: 25,
-    extraTabs: [
-      { filePath: 'MyCopilotApp/pages/tool-rendering/src/ToolCallCard.tsx', startLine: 1, endLine: 20 },
-      { filePath: 'MyCopilotApp/pages/tool-rendering/src/WeatherCard.tsx', startLine: 1, endLine: 34 },
-      { filePath: 'backend/page_tool_rendering/agent.py', startLine: 1, endLine: 57 },
-      { filePath: 'MyCopilotApp/pages/tool-rendering/runtime.ts', startLine: 1, endLine: 13 },
-    ],
+    extraTabs: [{ filePath: 'backend/page_tool_rendering/agent.py', startLine: 15, endLine: 34 }],
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "what is the weather in San Francisco",
   },
@@ -218,7 +213,7 @@ export const PAGES = definePages([
     prompt: "Remember that I love hiking",
   },
   {
-    id: 'shared-state-rendering',
+    id: 'shared-state-rendering', look: 'b',
     name: "Render agent state in your app",
     videoName: 'RenderAgentStateInYourApp',
     // AUTORECORDER §2c: v2 finding flow (2026-12-09).
@@ -228,10 +223,6 @@ export const PAGES = definePages([
     ideFile: 'MyCopilotApp/pages/shared-state-rendering/App.tsx',
     startLine: 1,
     endLine: 26,
-    extraTabs: [
-      { filePath: 'MyCopilotApp/pages/shared-state-rendering/src/TaskBoard.tsx', startLine: 1, endLine: 60 },
-      { filePath: 'MyCopilotApp/pages/shared-state-rendering/runtime.ts', startLine: 1, endLine: 13 },
-    ],
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Add a task called Write the launch post",
   },
@@ -252,7 +243,7 @@ export const PAGES = definePages([
     prompt: "Write a short poem",
   },
   {
-    id: 'agent-readonly',
+    id: 'agent-readonly', look: 'b',
     name: "Agent Read-Only Context",
     videoName: 'AgentReadOnlyContext',
     // AUTORECORDER §2c: v2 finding flow (2026-12-07 rollout).
@@ -262,15 +253,11 @@ export const PAGES = definePages([
     ideFile: 'MyCopilotApp/pages/agent-readonly/App.tsx',
     startLine: 1,
     endLine: 32,
-    extraTabs: [
-      { filePath: 'MyCopilotApp/pages/agent-readonly/src/ProfileScreen.tsx', startLine: 1, endLine: 29 },
-      { filePath: 'MyCopilotApp/pages/agent-readonly/runtime.ts', startLine: 1, endLine: 13 },
-    ],
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "What is my name?",
   },
   {
-    id: 'hitl',
+    id: 'hitl', look: 'b',
     name: "HITL Overview",
     videoName: 'HitlOverview',
     // AUTORECORDER §2c: v2 finding flow (2026-12-08 run 2).
@@ -280,12 +267,6 @@ export const PAGES = definePages([
     ideFile: 'MyCopilotApp/pages/hitl/App.tsx',
     startLine: 1,
     endLine: 23,
-    extraTabs: [
-      { filePath: 'MyCopilotApp/pages/hitl/src/MeetingApproval.tsx', startLine: 1, endLine: 44 },
-      { filePath: 'MyCopilotApp/pages/hitl/web/page.tsx', startLine: 1, endLine: 31 },
-      { filePath: 'backend/page_hitl/agent.py', startLine: 1, endLine: 41 },
-      { filePath: 'MyCopilotApp/pages/hitl/runtime.ts', startLine: 1, endLine: 13 },
-    ],
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Book a meeting with Alex about the launch.",
   },
