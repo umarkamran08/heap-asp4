@@ -1,6 +1,6 @@
 {
  "root": "react-native/agent-spec",
- "savedAt": "2026-12-01",
+ "savedAt": "2026-12-13",
  "pages": [
   {
    "url": "/react-native/agent-spec",
@@ -26,11 +26,6 @@
    "url": "/react-native/agent-spec/generative-ui",
    "name": "Overview",
    "group": "Generative UI"
-  },
-  {
-   "url": "/react-native/agent-spec/webmcp",
-   "name": "WebMCP",
-   "group": "Interactivity > Human-in-the-loop"
   },
   {
    "url": "/react-native/agent-spec/multi-agent/subagents",
@@ -131,11 +126,6 @@
    "url": "/react-native/agent-spec/wayflow",
    "name": "Agent Spec WayFlow Integration with AG-UI",
    "group": "Agent capabilities > Agent Spec"
-  },
-  {
-   "url": "/react-native/agent-spec/inspector",
-   "name": "Inspector",
-   "group": "Backend > Debugging"
   },
   {
    "url": "/react-native/agent-spec/vs-code-extension",

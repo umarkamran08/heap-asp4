@@ -1,6 +1,6 @@
 {
  "root": "react-native/agent-spec",
- "savedAt": "2026-12-09",
+ "savedAt": "2026-12-13",
  "pages": {
   "/react-native/agent-spec/generative-ui": [
    "/react-native/agent-spec/custom-look-and-feel/headless-ui",
@@ -26,8 +26,7 @@
   "/react-native/agent-spec": [
    "/react-native/agent-spec/backend/copilot-runtime",
    "/react-native/agent-spec/build-with-agents",
-   "/react-native/agent-spec/cli",
-   "/react-native/agent-spec/inspector"
+   "/react-native/agent-spec/cli"
   ],
   "/react-native/agent-spec/community-frameworks": [],
   "/react-native/agent-spec/custom-look-and-feel/markdown": [

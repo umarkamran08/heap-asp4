@@ -13,7 +13,7 @@
    "text": "So registering a component like this is supposed to let the agent show it in the chat."
   },
   {
-   "at": "also",
+   "at": "+",
    "text": "But the Human in the Loop page says, uh, an Agent Spec agent has to declare it as a client tool. The other page never mentions that."
   },
   {

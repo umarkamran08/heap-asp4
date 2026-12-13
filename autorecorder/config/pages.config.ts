@@ -15,7 +15,7 @@ import { definePages } from '../core/types';
 export const SKIP_RECORDING: Record<string, string> = {
   "generative-ui": "overview page, no code to run.",
   "hitl-headless": "the page has no code for Agent Spec (and Agent Spec has no interrupts).",
-  "webmcp": "WebMCP is a browser feature; a no-op on React Native.",
+  "webmcp": "doc page gone 2026-12-13 (308 to the React Native root), reachable none (DRIFT section 3).",
   "subagents": "page says \"Not available for agent-spec yet\".",
   "state-rendering": "page says shared state is not available for Agent Spec.",
   "shared-state": "page says shared state is not available for Agent Spec.",

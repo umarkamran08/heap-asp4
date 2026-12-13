@@ -13,7 +13,7 @@
    "text": "So this says the agent finds your tool on its own, through the runtime."
   },
   {
-   "at": "also",
+   "at": "+",
    "text": "But the Human in the Loop page says, uh, an Agent Spec agent has to declare it as a client tool. The other page never mentions that."
   },
   {
