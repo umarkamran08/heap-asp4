@@ -19,6 +19,17 @@ const attachments = {
 
 // HARNESS: the page says "Your message list goes here" and shows none; this is the quickstart's
 // FlatList (src/ChatScreen.tsx) message rendering, reused as is.
+// HARNESS: a user message with an attachment has an array of parts (text + image), not a string, so the
+// quickstart list dropped it and the clip never showed the sent photo (owner 2026-12-14: the LogBox toast covers
+// the composer chip). Text and image parts are drawn too, so the clip shows the image left the app in the message.
+type Part = { type?: string; text?: string; source?: { type?: string; value?: string; mimeType?: string }; data?: string; mimeType?: string; url?: string };
+function partImageUri(p: Part): string | null {
+  if (p.type !== "image" && p.type !== "binary") return null;
+  if (p.source?.type === "data" && p.source.value) return `data:${p.source.mimeType ?? "image/png"};base64,${p.source.value}`;
+  if (p.source?.type === "url" && p.source.value) return p.source.value;
+  if (p.data) return `data:${p.mimeType ?? "image/png"};base64,${p.data}`;
+  return p.url ?? null;
+}
 function MessageList() {
   const { agent } = useAgent({ agentId: "default" });
   const messages = agent?.messages ?? [];
@@ -28,7 +39,13 @@ function MessageList() {
       typeof message.content === "string" &&
       message.content.length > 0
     ) {
-      return [{ id: message.id, content: message.content }];
+      return [{ id: message.id, content: message.content, images: [] as string[] }];
+    }
+    if (message.role === "user" && Array.isArray(message.content)) { // HARNESS: multipart user message (see above)
+      const parts = message.content as unknown as Part[];
+      const content = parts.map((p) => (p.type === "text" ? p.text ?? "" : "")).join(" ").trim();
+      const images = parts.map(partImageUri).filter((u): u is string => !!u);
+      return content || images.length ? [{ id: message.id, content, images }] : [];
     }
     return [];
   });
@@ -38,7 +55,10 @@ function MessageList() {
       data={chatMessages}
       renderItem={({ item }) => (
         <View style={{ padding: 12, maxWidth: "80%" }}>
-          <Text>{item.content}</Text>
+          {item.images.map((uri, i) => (
+            <Image key={i} source={{ uri }} style={{ width: 96, height: 96, borderRadius: 8, marginBottom: 4 }} />
+          ))}
+          {item.content ? <Text>{item.content}</Text> : null}
         </View>
       )}
       keyExtractor={(item, i) => item.id ?? String(i)}
