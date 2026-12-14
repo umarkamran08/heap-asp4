@@ -131,8 +131,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-01-Quickstart",
-     "loom": "https://www.loom.com/share/aa942030f03e492ea1ee414edc733fca",
-     "filmed": "2026-12-09"
+     "loom": "https://www.loom.com/share/8f6d2de581a740549fbafd972b210f2a",
+     "filmed": "2026-12-14"
     }
    ]
   },
@@ -163,8 +163,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-02-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/ffdfc1c0c7ef45d6ae461eb5f6593aa8",
-     "filmed": "2026-12-09",
+     "loom": "https://www.loom.com/share/9eefa3523a34455eb020d128ed95467c",
+     "filmed": "2026-12-14",
      "narration": "narration/scripts/AGENTSPEC-rn-02-PrebuiltComponents.json"
     }
    ],
@@ -258,8 +258,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-04-HeadlessUi",
-     "loom": "https://www.loom.com/share/f204f118c6b04128b8a5ea7757822d87",
-     "filmed": "2026-12-09"
+     "loom": "https://www.loom.com/share/8137fd5f529b44c88123ec65b2a33ec8",
+     "filmed": "2026-12-14"
     }
    ]
   },
@@ -342,9 +342,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/6d6a58a292c143489c280b3fd5f94152",
+     "loom": "https://www.loom.com/share/bfa8f4b0cd53430ea1f7498e4ee825ab",
      "narration": "narration/scripts/AGENTSPEC-rn-06-FrontendTools.json",
-     "filmed": "2026-12-09"
+     "filmed": "2026-12-14"
     }
    ],
    "finding": {
@@ -417,9 +417,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-08-ComponentsAsTools",
-     "loom": "https://www.loom.com/share/07d3553f638b480a9b3427dcb6f8deae",
+     "loom": "https://www.loom.com/share/be7196579b254920aaaf3a41d7a7c4e8",
      "narration": "narration/scripts/AGENTSPEC-rn-08-ComponentsAsTools.json",
-     "filmed": "2026-12-09"
+     "filmed": "2026-12-14"
     }
    ],
    "finding": {
@@ -466,9 +466,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-09-ToolCallRendering",
-     "loom": "https://www.loom.com/share/f94df812ee004e44af234cadcd5a4c78",
+     "loom": "https://www.loom.com/share/a895dd67c8a845adac8e61cb34dec302",
      "narration": "narration/scripts/AGENTSPEC-rn-09-ToolCallRendering.json",
-     "filmed": "2026-12-09"
+     "filmed": "2026-12-14"
     }
    ],
    "finding": {
@@ -564,9 +564,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-12-RenderAgentStateInYourApp",
-     "loom": "https://www.loom.com/share/5c9c64418a38409c95258e81d95c689b",
+     "loom": "https://www.loom.com/share/2d665ed4e712448782bfc8b041527f10",
      "narration": "narration/scripts/AGENTSPEC-rn-12-RenderAgentStateInYourApp.json",
-     "filmed": "2026-12-09"
+     "filmed": "2026-12-14"
     }
    ],
    "finding": {
@@ -634,9 +634,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-14-AgentReadOnlyContext",
-     "loom": "https://www.loom.com/share/43248f27c2434e5f8b879b2b915d03f4",
+     "loom": "https://www.loom.com/share/916603a6f55e4c2b9d48a1d1938f3ffd",
      "narration": "narration/scripts/AGENTSPEC-rn-14-AgentReadOnlyContext.json",
-     "filmed": "2026-12-09"
+     "filmed": "2026-12-14"
     }
    ],
    "finding": {
@@ -687,9 +687,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-15-HitlOverview",
-     "loom": "https://www.loom.com/share/6644743880ba4534aa1b2d1c30e45967",
+     "loom": "https://www.loom.com/share/a41b5a739e194673a0ed38fb0f0a3e7a",
      "narration": "narration/scripts/AGENTSPEC-rn-15-HitlOverview.json",
-     "filmed": "2026-12-09"
+     "filmed": "2026-12-14"
     }
    ],
    "finding": {
@@ -736,9 +736,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-16-PausingTheAgentForInput",
-     "loom": "https://www.loom.com/share/fddd965f888146e7924d9daf308a5f9c",
+     "loom": "https://www.loom.com/share/0e6ffb6bd3484475be7ef11881be8be4",
      "narration": "narration/scripts/AGENTSPEC-rn-16-PausingTheAgentForInput.json",
-     "filmed": "2026-12-11"
+     "filmed": "2026-12-14"
     }
    ],
    "finding": {
@@ -810,9 +810,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-18-GovernedActionApprovalUi",
-     "loom": "https://www.loom.com/share/b9087f3cfe6849d1a52761efd9d172a9",
+     "loom": "https://www.loom.com/share/fbbb1f8d4f894fff92d77f243a321eab",
      "narration": "narration/scripts/AGENTSPEC-rn-18-GovernedActionApprovalUi.json",
-     "filmed": "2026-12-11"
+     "filmed": "2026-12-14"
     }
    ],
    "finding": {
