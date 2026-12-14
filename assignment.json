@@ -157,7 +157,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: on CopilotKit 1.92.0 the prebuilt CopilotChat crashes with a Worklets red box on the first agent reply (FINDINGS.md #12; runs 48254024346, 48270669438)."
+    "Issue: the prebuilt CopilotChat crashes with a Worklets red box on the first agent reply."
    ],
    "links": [
     {
@@ -207,7 +207,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: on CopilotKit 1.92.0 the chat crashes with a Worklets red box as soon as the markdown reply renders (FINDINGS.md #12; runs 48254024346, 48270669438)."
+    "Issue: the chat crashes with a Worklets red box as soon as the markdown reply renders."
    ],
    "links": [
     {
@@ -284,9 +284,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: the attached image never reaches the Agent Spec agent; it answers without seeing it.",
-    "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06).",
-    "Note: 2026-12-09 v2 takes (runs 48254024346, 48270669438): the harness sample photo never showed in the system picker, so the page stays on the old flow."
+    "Issue: the attached image never reaches the Agent Spec agent; it answers without seeing it."
    ],
    "links": [
     {
@@ -334,9 +332,8 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: agent never calls filter_tasks; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400.",
-    "Issue: on CopilotKit 1.91.0 and 1.92.0 every agent reply in the chat crashes with a Worklets red box (FINDINGS.md #12).",
-    "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06); on 1.91 the page crashes (#12)."
+    "Issue: every agent reply in the chat crashes with a Worklets red box.",
+    "Issue: agent never calls filter_tasks; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400."
    ],
    "links": [
     {
@@ -409,9 +406,8 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: bar chart never renders; the agent never calls render_bar_chart. The Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400.",
-    "Issue: on CopilotKit 1.91.0 and 1.92.0 every agent reply in the chat crashes with a Worklets red box (FINDINGS.md #12).",
-    "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06); on 1.91 the page crashes (#12)."
+    "Issue: every agent reply in the chat crashes with a Worklets red box.",
+    "Issue: bar chart never renders; the agent never calls render_bar_chart. The Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400."
    ],
    "links": [
     {
@@ -556,9 +552,8 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: the task board renders, but the agent does not act on the app's state.",
-    "Issue: on CopilotKit 1.91.0 and 1.92.0 every agent reply in the chat crashes with a Worklets red box (FINDINGS.md #12).",
-    "Note: own finding shown on CopilotKit 1.89 (clip 2026-12-06); on 1.91 the page crashes (#12)."
+    "Issue: every agent reply in the chat crashes with a Worklets red box.",
+    "Issue: the task board renders, but the agent does not act on the app's state."
    ],
    "links": [
     {
