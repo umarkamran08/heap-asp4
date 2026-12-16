@@ -4,8 +4,8 @@
  "repo": "heap-asp4",
  "docBase": "https://docs.copilotkit.ai/react-native/agent-spec/",
  "versions": {
-  "@copilotkit/react-native": "1.92.0",
-  "@copilotkit/runtime": "1.92.0",
+  "@copilotkit/react-native": "1.93.0",
+  "@copilotkit/runtime": "1.93.0",
   "react-native": "0.88.1",
   "zod": "3.25.76",
   "ag-ui-agent-spec": "0.2.0",
@@ -131,8 +131,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-01-Quickstart",
-     "loom": "https://www.loom.com/share/8f6d2de581a740549fbafd972b210f2a",
-     "filmed": "2026-12-14"
+     "loom": "https://www.loom.com/share/6c67426817334dbcbda5cd59f7cf7276",
+     "filmed": "2026-12-16"
     }
    ]
   },
@@ -258,8 +258,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-04-HeadlessUi",
-     "loom": "https://www.loom.com/share/8137fd5f529b44c88123ec65b2a33ec8",
-     "filmed": "2026-12-14"
+     "loom": "https://www.loom.com/share/054b90c1ed2a47579fb320c269043005",
+     "filmed": "2026-12-16"
     }
    ]
   },
@@ -339,9 +339,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/bfa8f4b0cd53430ea1f7498e4ee825ab",
+     "loom": "https://www.loom.com/share/0209fe4056bf400d9e8146efa5731028",
      "narration": "narration/scripts/AGENTSPEC-rn-06-FrontendTools.json",
-     "filmed": "2026-12-14"
+     "filmed": "2026-12-16"
     }
    ],
    "finding": {
@@ -413,9 +413,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-08-ComponentsAsTools",
-     "loom": "https://www.loom.com/share/be7196579b254920aaaf3a41d7a7c4e8",
+     "loom": "https://www.loom.com/share/fcd44c633c3f421fab997f57a5f99214",
      "narration": "narration/scripts/AGENTSPEC-rn-08-ComponentsAsTools.json",
-     "filmed": "2026-12-14"
+     "filmed": "2026-12-16"
     }
    ],
    "finding": {
@@ -559,9 +559,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-12-RenderAgentStateInYourApp",
-     "loom": "https://www.loom.com/share/2d665ed4e712448782bfc8b041527f10",
+     "loom": "https://www.loom.com/share/b90ce23ddc494c048b54d9539f41c0a6",
      "narration": "narration/scripts/AGENTSPEC-rn-12-RenderAgentStateInYourApp.json",
-     "filmed": "2026-12-14"
+     "filmed": "2026-12-16"
     }
    ],
    "finding": {
@@ -629,9 +629,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-14-AgentReadOnlyContext",
-     "loom": "https://www.loom.com/share/916603a6f55e4c2b9d48a1d1938f3ffd",
+     "loom": "https://www.loom.com/share/8525afd80c554f5db3b5bce9351516e8",
      "narration": "narration/scripts/AGENTSPEC-rn-14-AgentReadOnlyContext.json",
-     "filmed": "2026-12-14"
+     "filmed": "2026-12-16"
     }
    ],
    "finding": {
@@ -682,9 +682,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-15-HitlOverview",
-     "loom": "https://www.loom.com/share/a41b5a739e194673a0ed38fb0f0a3e7a",
+     "loom": "https://www.loom.com/share/0a61f82335b14d439d6d709141053ae2",
      "narration": "narration/scripts/AGENTSPEC-rn-15-HitlOverview.json",
-     "filmed": "2026-12-14"
+     "filmed": "2026-12-16"
     }
    ],
    "finding": {
