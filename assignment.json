@@ -163,8 +163,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-02-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/9eefa3523a34455eb020d128ed95467c",
-     "filmed": "2026-12-14",
+     "loom": "https://www.loom.com/share/fec3b30e0e9449f9bf8768f387c08324",
+     "filmed": "2026-12-16",
      "narration": "narration/scripts/AGENTSPEC-rn-02-PrebuiltComponents.json"
     }
    ],
@@ -290,9 +290,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-05-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/c08a92c6104a40afa3f2fb89ba1d306c",
+     "loom": "https://www.loom.com/share/ae1a3c86d3084e6cb6b8ce1712c9574d",
      "narration": "narration/scripts/AGENTSPEC-rn-05-MultimodalAttachments.json",
-     "filmed": "2026-12-14"
+     "filmed": "2026-12-16"
     }
    ],
    "finding": {
@@ -462,9 +462,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-09-ToolCallRendering",
-     "loom": "https://www.loom.com/share/a895dd67c8a845adac8e61cb34dec302",
+     "loom": "https://www.loom.com/share/6723bcf50d1c433cb0947dd39b121fb9",
      "narration": "narration/scripts/AGENTSPEC-rn-09-ToolCallRendering.json",
-     "filmed": "2026-12-14"
+     "filmed": "2026-12-16"
     }
    ],
    "finding": {
@@ -731,9 +731,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-16-PausingTheAgentForInput",
-     "loom": "https://www.loom.com/share/0e6ffb6bd3484475be7ef11881be8be4",
+     "loom": "https://www.loom.com/share/5f2f46ef95c4454480605a848deb2945",
      "narration": "narration/scripts/AGENTSPEC-rn-16-PausingTheAgentForInput.json",
-     "filmed": "2026-12-14"
+     "filmed": "2026-12-16"
     }
    ],
    "finding": {
@@ -805,9 +805,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-18-GovernedActionApprovalUi",
-     "loom": "https://www.loom.com/share/fbbb1f8d4f894fff92d77f243a321eab",
+     "loom": "https://www.loom.com/share/66a7f478794c4c4cbb5824fa49711c72",
      "narration": "narration/scripts/AGENTSPEC-rn-18-GovernedActionApprovalUi.json",
-     "filmed": "2026-12-14"
+     "filmed": "2026-12-16"
     }
    ],
    "finding": {
