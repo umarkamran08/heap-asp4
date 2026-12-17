@@ -163,8 +163,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-02-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/fec3b30e0e9449f9bf8768f387c08324",
-     "filmed": "2026-12-16",
+     "loom": "https://www.loom.com/share/5d14364eea124209a0603669113fcc23",
+     "filmed": "2026-12-17",
      "narration": "narration/scripts/AGENTSPEC-rn-02-PrebuiltComponents.json"
     }
    ],
@@ -290,9 +290,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-05-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/ae1a3c86d3084e6cb6b8ce1712c9574d",
+     "loom": "https://www.loom.com/share/426c1b09faca4c1eb499a38ca4f063d9",
      "narration": "narration/scripts/AGENTSPEC-rn-05-MultimodalAttachments.json",
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-17"
     }
    ],
    "finding": {
@@ -339,9 +339,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-06-FrontendTools",
-     "loom": "https://www.loom.com/share/0209fe4056bf400d9e8146efa5731028",
+     "loom": "https://www.loom.com/share/6e4da0def6174f6c98e60951b971e8e8",
      "narration": "narration/scripts/AGENTSPEC-rn-06-FrontendTools.json",
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-17"
     }
    ],
    "finding": {
@@ -413,9 +413,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-08-ComponentsAsTools",
-     "loom": "https://www.loom.com/share/fcd44c633c3f421fab997f57a5f99214",
+     "loom": "https://www.loom.com/share/9318e136db994b13aa8f2c3e2c0b3405",
      "narration": "narration/scripts/AGENTSPEC-rn-08-ComponentsAsTools.json",
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-17"
     }
    ],
    "finding": {
@@ -462,9 +462,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-09-ToolCallRendering",
-     "loom": "https://www.loom.com/share/6723bcf50d1c433cb0947dd39b121fb9",
+     "loom": "https://www.loom.com/share/673435368bbf4f7f9da9eeaa1f0d1f43",
      "narration": "narration/scripts/AGENTSPEC-rn-09-ToolCallRendering.json",
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-17"
     }
    ],
    "finding": {
@@ -559,9 +559,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-12-RenderAgentStateInYourApp",
-     "loom": "https://www.loom.com/share/b90ce23ddc494c048b54d9539f41c0a6",
+     "loom": "https://www.loom.com/share/3355f73efe1b49fa80a121a369da6f8e",
      "narration": "narration/scripts/AGENTSPEC-rn-12-RenderAgentStateInYourApp.json",
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-17"
     }
    ],
    "finding": {
@@ -629,9 +629,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-14-AgentReadOnlyContext",
-     "loom": "https://www.loom.com/share/8525afd80c554f5db3b5bce9351516e8",
+     "loom": "https://www.loom.com/share/e6a3889d88514e8d9e4718c538e0532b",
      "narration": "narration/scripts/AGENTSPEC-rn-14-AgentReadOnlyContext.json",
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-17"
     }
    ],
    "finding": {
@@ -682,9 +682,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-15-HitlOverview",
-     "loom": "https://www.loom.com/share/0a61f82335b14d439d6d709141053ae2",
+     "loom": "https://www.loom.com/share/388de970909a4eaf86921b58bb2c89c3",
      "narration": "narration/scripts/AGENTSPEC-rn-15-HitlOverview.json",
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-17"
     }
    ],
    "finding": {
@@ -731,9 +731,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-16-PausingTheAgentForInput",
-     "loom": "https://www.loom.com/share/5f2f46ef95c4454480605a848deb2945",
+     "loom": "https://www.loom.com/share/f4aec6fd99474ffc94a6cf4bb7ec2b82",
      "narration": "narration/scripts/AGENTSPEC-rn-16-PausingTheAgentForInput.json",
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-17"
     }
    ],
    "finding": {
@@ -805,9 +805,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-18-GovernedActionApprovalUi",
-     "loom": "https://www.loom.com/share/66a7f478794c4c4cbb5824fa49711c72",
+     "loom": "https://www.loom.com/share/5cc4340470184c28a8b049bbe6bed81d",
      "narration": "narration/scripts/AGENTSPEC-rn-18-GovernedActionApprovalUi.json",
-     "filmed": "2026-12-16"
+     "filmed": "2026-12-17"
     }
    ],
    "finding": {
