@@ -26,9 +26,9 @@ fi
 # CHANGED: the doc's `uvicorn backend.app:app --reload --port 8000`; every page agent in one process on :8333.
 (cd backend && $PTYRUN ../logs/backend-8333.log --name "uv run uvicorn main:app --port 8333" -- uv run --env-file .env uvicorn main:app --port 8333) &
 # Doc: `export OPENAI_API_KEY=sk-...` then `npx tsx server.ts`; the key comes from runtime.env (gitignored).
-(cd MyCopilotApp && set -a && . ../runtime.env && set +a && PORT=8331 $PTYRUN ../logs/runtime-8331.log --name "npx tsx server.ts" -- npx tsx server.ts) &
+(cd MyCopilotApp && set -a && . ../runtime.env && set +a && $PTYRUN ../logs/runtime-8331.log --name "npx tsx server.ts" -- PORT=8331 npx tsx server.ts) &
 # HARNESS: per-page runtimes on :8332, at /api/<page-id>/copilotkit
-(cd MyCopilotApp && set -a && . ../runtime.env && set +a && PORT=8332 $PTYRUN ../logs/runtimes-8332.log --name "npx tsx runtime/pages-server.ts" -- npx tsx runtime/pages-server.ts) &
+(cd MyCopilotApp && set -a && . ../runtime.env && set +a && $PTYRUN ../logs/runtimes-8332.log --name "npx tsx runtime/pages-server.ts" -- PORT=8332 npx tsx runtime/pages-server.ts) &
 (cd MyCopilotApp && $PTYRUN ../logs/metro-8330.log --name "npx react-native start --port 8330" -- npx react-native start --port 8330) &
 
 if [ -z "$NO_EMU" ]; then

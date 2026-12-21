@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this is the model that the page sets up for the weather agent."
+   "text": "So the page sets up the weather agent with this model. But, uh, OpenAI rejects every tool call with this setup, and there's no setting here to fix it."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And this weather card only renders from that tool call, so it can't show up."
   },
   {
    "at": "ide",
-   "text": "This is my project, so this file has the code from the page, and this one is the agent,"
+   "text": "This is my project, so this file has the code from the page, and this is the agent, with that same model,"
   },
   {
    "at": "versions",
@@ -34,11 +38,11 @@
   },
   {
    "at": "result",
-   "text": "but, uh, nothing comes back, there's no card and no reply."
+   "text": "but, uh, nothing comes back. The tool call got rejected, so there's no card and no reply."
   },
   {
    "at": "+",
-   "text": "OpenAI rejects every tool call with this model setup. So please look into this one. Thank you."
+   "text": "So please change the model setup on this page. Thank you."
   }
  ]
 }

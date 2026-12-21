@@ -1,0 +1,11 @@
+{
+ "text": "So the page sets up the weather agent with this model. But, uh, OpenAI rejects every tool call with this setup, and there's no setting here to fix it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.083,
+ "file": "c35dd809e949f28b8179612002f8cd33.mp3",
+ "clip": "AGENTSPEC-rn-09-ToolCallRendering",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

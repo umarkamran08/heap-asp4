@@ -299,8 +299,14 @@
     "level": 2,
     "evidence": [
      {
-      "text": "You have a working chat and want users to attach files (images, PDFs, audio, video) that the agent can see and respond to.",
-      "caption": "Agent Spec drops image parts (FINDINGS.md #2)"
+      "text": "that the agent can see and respond to",
+      "select": "that the agent can see and respond to",
+      "caption": "The promise"
+     },
+     {
+      "text": "the agent answers about the photo",
+      "select": "the agent answers about the photo",
+      "caption": "Agent Spec drops the image; the page never says so"
      }
     ],
     "note": [
@@ -472,7 +478,13 @@
     "evidence": [
      {
       "text": "model_id=\"gpt-6-luna\",",
+      "select": "model_id=\"gpt-6-luna\",",
       "caption": "OpenAI rejects tool calls with this model setup"
+     },
+     {
+      "text": "Your card renders with the temperature from result.",
+      "select": "Your card renders with the temperature from result.",
+      "caption": "The promise; it needs the tool call that gets rejected"
      }
     ],
     "note": [

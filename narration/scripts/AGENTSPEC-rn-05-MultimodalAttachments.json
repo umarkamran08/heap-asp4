@@ -6,11 +6,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "This is the Multimodal Attachments page, Agent Spec on React Native, and I'm reporting an issue. The agent is supposed to see the files I attach."
+   "text": "This is the Multimodal Attachments page, Agent Spec on React Native, and I'm reporting an issue."
+  },
+  {
+   "at": "evidence",
+   "text": "So the agent is supposed to see the files I attach."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And then it should answer about my photo. But, uh, Agent Spec only gives the agent the text, the photo gets dropped, and the page doesn't tell you."
   },
   {
    "at": "ide",
-   "text": "This is my project, so this file has the code from the page,"
+   "text": "This is my project, so this is the attachments setup from the page,"
   },
   {
    "at": "versions",
@@ -38,11 +46,11 @@
   },
   {
    "at": "result",
-   "text": "but, uh, it says there's no image attached. So the picture never gets to the agent."
+   "text": "but, uh, it says there's no image attached. So the picture did get dropped."
   },
   {
    "at": "+",
-   "text": "So please look into this one. Thank you."
+   "text": "So please say here that Agent Spec can't take images. Thank you."
   }
  ]
 }

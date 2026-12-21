@@ -1,0 +1,11 @@
+{
+ "text": "So please change the model setup on this page. Thank you.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 4.291,
+ "file": "008d56935f69e7bc81d259be8b7bda80.mp3",
+ "clip": "AGENTSPEC-rn-09-ToolCallRendering",
+ "at": "+",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

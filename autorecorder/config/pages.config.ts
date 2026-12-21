@@ -10,6 +10,7 @@
  * IDE tabs: VERSIONS.md first, then the page's files (MyCopilotApp/pages/<id>/, its backend agent).
  */
 import { definePages } from '../core/types';
+import { loadFindings } from '../core/findings';
 
 /** Registered but not recorded, with the reason printed on every run. */
 export const SKIP_RECORDING: Record<string, string> = {
@@ -97,9 +98,10 @@ export const PAGES = definePages([
     findingFlow: 'v2',
     docPath: 'multimodal-attachments',
     route: '?page=multimodal-attachments',
+    findingEvidence: loadFindings().FINDING_EVIDENCE['multimodal-attachments'], // level 2: the actions skip evidence, AUTORECORDER §2
     ideFile: 'MyCopilotApp/pages/multimodal-attachments/src/ChatScreen.tsx',
-    startLine: 1,
-    endLine: 30,
+    startLine: 9,
+    endLine: 18,
     extraTabs: [],
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "what is in this image?",
@@ -165,7 +167,7 @@ export const PAGES = definePages([
     ideFile: 'MyCopilotApp/pages/tool-rendering/App.tsx',
     startLine: 1,
     endLine: 25,
-    extraTabs: [{ filePath: 'backend/page_tool_rendering/agent.py', startLine: 15, endLine: 34 }],
+    extraTabs: [{ filePath: 'backend/page_tool_rendering/agent.py', startLine: 11, endLine: 15 }],
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "what is the weather in San Francisco",
   },
