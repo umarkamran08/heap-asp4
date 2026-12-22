@@ -104,13 +104,20 @@
         "waitfor": "Tue 9 AM"
       },
       {
-        "wait": 8
+        "wait": 4
       },
       {
-        "tap": "Tue 9 AM"
+        "hideKeyboard": true
       },
       {
-        "wait": 30
+        "wait": 1
+      },
+      {
+        "tap": "Tue 9 AM",
+        "confirm": 45
+      },
+      {
+        "wait": 6
       }
     ]
   },

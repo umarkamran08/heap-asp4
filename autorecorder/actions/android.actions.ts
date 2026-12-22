@@ -19,6 +19,7 @@ import { voiceGate, voiceHoldMs } from '../core/voice';
 import { beforeNotepad, isFlowV2, V2_TIMING } from '../core/finding-flow';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { loadFindings } from '../core/findings';
+import { PLAIN_CHECK } from '../config/pages.config';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
 import { humanizeNote } from '../core/overlays/note-style';
 import { typedPrompt } from '../core/prompt-style';
@@ -33,6 +34,8 @@ import {
  * page's `finding` record in assignment.json (core/findings.ts).
  */
 export const { FINDING_NOTES, FINDING_EVIDENCE, KNOWN_ISSUE } = loadFindings();
+// Plain working clips for now (config PLAIN_CHECK): no doc highlight, no Notepad.
+for (const id of PLAIN_CHECK) { delete FINDING_NOTES[id]; delete FINDING_EVIDENCE[id]; }
 registerDocEvidence(FINDING_EVIDENCE, { skip: KNOWN_ISSUE });
 
 /** Pages whose composer is the doc's own ChatScreen with a "Send" button; the rest use CopilotChat's "↑". */
@@ -41,7 +44,7 @@ const SEND_LABEL: Record<string, string> = {
 };
 
 /** Steps after the reply settles: tap a node by its text, wait N seconds, or wait until a text shows up. */
-type ThenStep = { tap?: string; wait?: number; waitfor?: string; timeout?: number; /** device px: x1,y1,x2,y2 */ swipe?: [number, number, number, number];
+type ThenStep = { tap?: string; /** with `tap`: wait up to N s for a new agent text after it, and log it */ confirm?: number; wait?: number; waitfor?: string; timeout?: number; /** device px: x1,y1,x2,y2 */ swipe?: [number, number, number, number];
   /** HARNESS: press Back only while the soft keyboard is up (it covered the swipe area) */ hideKeyboard?: boolean;
   /** HARNESS: swipe the sheet up (up to N times) until a text field shows; CI's emulator is slower and smaller than the local one */ revealInput?: number;
   /** HARNESS: tap `open`, pick `pick` in the system picker, wait up to `settle` s for the chip; no chip -> reopen the page and pick again (`retries`) */
@@ -203,6 +206,28 @@ async function waitForText(label: string, timeoutS: number): Promise<UiNode | un
     await sleep(1500);
   }
 }
+/**
+ * After a tap that answers the agent (HITL card): the card's own "Done: ..." line, then the agent's next message.
+ * Both are logged as checkpoints with the text seen, so the take shows whether the choice reached the agent.
+ */
+async function confirmAfterTap(label: string, before: string[], timeoutS: number, ctx: ActionContext): Promise<void> {
+  const isDone = (t: string) => /^Done:/.test(t.trim());
+  const end = Date.now() + timeoutS * 1000;
+  let done = '', said = '', prev = '';
+  for (;;) {
+    const fresh = replyTexts(dump().nodes).filter((t) => !before.includes(t));
+    done = fresh.find(isDone) ?? done;
+    said = fresh.filter((t) => !isDone(t)).join(' | ');
+    // Stop once the message is there and stopped growing (streaming).
+    if ((done && said && said === prev) || Date.now() > end) break;
+    prev = said;
+    await sleep(2000);
+  }
+  await checkpoint('hitl-done', `the card shows "Done: ..." after tapping "${label}"`, () => done || null);
+  await checkpoint('hitl-confirmation', `a new agent message after tapping "${label}"`, () => (done && said ? said.slice(0, 300) : null));
+  if (!done) ctx.warn(`The card never showed "Done: ..." after tapping "${label}"`);
+  else if (!said) ctx.warn(`No agent message after "${label}" was picked`);
+}
 /** One before/then step: wait for a text, tap a node by its text (glide-click on the mirror), or wait. */
 async function runStep(page: Page, step: ThenStep, ctx: ActionContext, pageId = ''): Promise<void> {
   if (step.attach) await attachFile(page, step.attach, ctx, pageId);
@@ -219,6 +244,7 @@ async function runStep(page: Page, step: ThenStep, ctx: ActionContext, pageId = 
       const nodes = dump().nodes, d = deviceSize(nodes), clear = tapPointClearOfLogBox(nodes, n);
       if (clear) logAction('check', `LogBox toast container over "${step.tap}"`, 'tap outside it', { box: clear.box, button: n.bounds, at: clear.at });
       await tapNode(page, n, step.tap, d.w, d.h, clear?.at);
+      if (step.confirm) await confirmAfterTap(step.tap, replyTexts(nodes), step.confirm, ctx);
     }
     else ctx.warn(`No "${step.tap}" on screen to tap`);
     await sleep(1500);

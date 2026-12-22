@@ -435,7 +435,7 @@
      "text": null,
      "clip": "AGENTSPEC-rn-09-ToolCallRendering",
      "loom": "https://www.loom.com/share/a8a4a431cf4f4d33a7697e803c433b04",
-     "narration": "narration/scripts/AGENTSPEC-rn-09-ToolCallRendering.json",
+     "narration": "narration/scripts/parked/AGENTSPEC-rn-09-ToolCallRendering.json",
      "filmed": "2026-12-21"
     }
    ],
@@ -661,7 +661,7 @@
      "text": null,
      "clip": "AGENTSPEC-rn-15-HitlOverview",
      "loom": "https://www.loom.com/share/500e49146bf74a85be0e03bce601f148",
-     "narration": "narration/scripts/AGENTSPEC-rn-15-HitlOverview.json",
+     "narration": "narration/scripts/parked/AGENTSPEC-rn-15-HitlOverview.json",
      "filmed": "2026-12-21"
     }
    ],
