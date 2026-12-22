@@ -11,7 +11,8 @@
   "ag-ui-agent-spec": "0.2.0",
   "pyagentspec": "26.3.1",
   "langgraph": "1.2.25",
-  "wayflowcore": "26.1.2"
+  "wayflowcore": "26.1.2",
+  "@babel/core": "7.29.13"
  },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
@@ -338,8 +339,8 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: every agent reply in the chat crashes with a Worklets red box.",
-    "Issue: agent never calls filter_tasks; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400."
+    "Issue: agent never calls filter_tasks; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400.",
+    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
     {
@@ -412,8 +413,8 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: every agent reply in the chat crashes with a Worklets red box.",
-    "Issue: bar chart never renders; the agent never calls render_bar_chart. The Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400."
+    "Issue: bar chart never renders; the agent never calls render_bar_chart. The Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400.",
+    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
     {
@@ -564,8 +565,8 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: every agent reply in the chat crashes with a Worklets red box.",
-    "Issue: the task board renders, but the agent does not act on the app's state."
+    "Issue: the task board renders, but the agent does not act on the app's state.",
+    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
     {
