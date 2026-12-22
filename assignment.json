@@ -339,7 +339,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: agent never calls filter_tasks; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400.",
+    "Issue: agent never calls filter_tasks; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and the only agent in the docs (Tool Call Rendering page) gets a 400 on every tool call.",
     "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
@@ -364,7 +364,7 @@
      "page says the agent can call the registered tool and the app runs it",
      "asked it to show only open tasks",
      "filter stays on all, agent just replies in text",
-     "the clienttool pattern is only on the linked hitl page, and that agent gets the gpt-6-luna 400"
+     "the clienttool pattern is only on the linked hitl page, and the only agent in the docs is on the tool call rendering page, that one gets a 400 on tool calls"
     ]
    }
   },
@@ -413,7 +413,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: bar chart never renders; the agent never calls render_bar_chart. The Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and following it hits the gpt-6-luna 400.",
+    "Issue: bar chart never renders, the agent never calls render_bar_chart; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and the only agent in the docs (Tool Call Rendering page) gets a 400 on every tool call.",
     "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
@@ -438,7 +438,7 @@
      "page says the agent calls the component tool and the chart renders in the chat",
      "asked for a bar chart of quarterly sales",
      "no chart, only a text reply",
-     "the clienttool pattern is only on the linked hitl page, and that agent gets the gpt-6-luna 400"
+     "the clienttool pattern is only on the linked hitl page, and the only agent in the docs is on the tool call rendering page, that one gets a 400 on tool calls"
     ]
    }
   },
@@ -492,7 +492,7 @@
      "page says ask for the weather and the agent calls get_weather, card shows the result",
      "asked whats the weather in san francisco,nothing comes back, no card no reply",
      "server log has a 400 from openai on every call,function tools with reasoning_effort not supported for gpt-6-luna in chat completions",
-     "the doc config is just OpenAiCompatibleConfig with model_id and url,theres no way to set reasoning effort there",
+     "the page only shows OpenAiCompatibleConfig with name, model_id and url, no other setup for this model",
      "so the agent cant run any tool as written"
     ]
    }
@@ -689,7 +689,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: the agent (gpt-6-luna config) gets a 400 on every tool call; the meeting card never shows."
+    "Issue: the page gives no agent; with the one from the Tool Call Rendering page (gpt-6-luna) every tool call gets a 400 and the meeting card never shows."
    ],
    "links": [
     {
@@ -713,7 +713,7 @@
      "it shows no agent itself so i used the agent from the tool call rendering page,same gpt-6-luna config",
      "asked to book a meeting with alex,no card no reply",
      "server log has a 400 from openai,function tools with reasoning_effort not supported for gpt-6-luna in chat completions",
-     "any hitl tool is a tool call so it fails every time,and that config has no reasoning effort setting"
+     "any hitl tool is a tool call so it fails every time with that model setup"
     ]
    }
   },
@@ -787,7 +787,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Note: not available, the page has no code for Agent Spec (it has no interrupts)."
+    "Note: not available, the page has no code; the HITL Overview says Agent Spec has no interrupts."
    ],
    "links": []
   },
@@ -812,7 +812,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: backend code is LangChain Python only; the tool-call path needs the Agent Spec `ClientTool` pattern from the linked HITL Overview, and following it hits the gpt-6-luna 400."
+    "Issue: backend code is LangChain Python only; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and the only agent in the docs (Tool Call Rendering page) gets a 400 on every tool call."
    ],
    "links": [
     {
@@ -842,7 +842,7 @@
     ],
     "note": [
      "page gives a langchain python agent for the approval",
-     "for the tool-call path the clienttool pattern is only on the linked hitl page, and that agent gets the gpt-6-luna 400"
+     "for the tool-call path the clienttool pattern is only on the linked hitl page, and the only agent in the docs is on the tool call rendering page, that one gets a 400 on tool calls"
     ]
    }
   },

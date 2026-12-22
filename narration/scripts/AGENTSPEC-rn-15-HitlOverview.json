@@ -38,7 +38,7 @@
   },
   {
    "at": "+",
-   "text": "I used the agent from the Tool Call Rendering page, and OpenAI rejects every tool call with that model. So please add a working agent. Thank you."
+   "text": "I used the agent from the Tool Call Rendering page, and OpenAI rejects every tool call with that model setup. So please add a working agent. Thank you."
   }
  ]
 }

@@ -33,7 +33,7 @@ Stack: @copilotkit/react-native 1.93.1, @copilotkit/runtime 1.93.1, react-native
 
 **#3 Tools registered in the app never reach the Agent Spec agent.**
 - **Doc:** "The agent can then call it like any other tool, and your app runs it on the device." / "When the agent calls the tool, CopilotKit renders your component in the chat ..."
-- **Result (expected):** the agent replies in text; `filter_tasks` / `render_bar_chart` are never called. These pages give no Agent Spec agent or `ClientTool` for their tools. The `ClientTool` pattern is only on the HITL Overview, which both pages link ("Human-in-the-loop" / "useHumanInTheLoop"), and following it hits the gpt-6-luna 400 (#10, #11): the only `Agent` the docs give is the Tool Call Rendering page's. With today's Babel both pages crash first (#12).
+- **Result (expected):** the agent replies in text; `filter_tasks` / `render_bar_chart` are never called. These pages give no Agent Spec agent or `ClientTool` for their tools. The `ClientTool` pattern is only on the HITL Overview, which both pages link ("Human-in-the-loop" / "useHumanInTheLoop"), and that page gives no `Agent`: the only one in the docs is the Tool Call Rendering page's, which gets the gpt-6-luna 400 (#10). With today's Babel both pages crash first (#12).
 
 ### [Tool Call Rendering](https://docs.copilotkit.ai/react-native/agent-spec/generative-ui/tool-rendering)
 
@@ -42,7 +42,7 @@ Stack: @copilotkit/react-native 1.93.1, @copilotkit/runtime 1.93.1, react-native
 **#10 The doc's agent (`gpt-6-luna` over `/v1/chat/completions`) gets a 400 on every tool call; the agent never replies.**
 - **Doc:** `llm = OpenAiCompatibleConfig(name="my_llm", model_id="gpt-6-luna", url="https://api.openai.com/v1")` with `tools=[weather_tool]` (agent.py, "Give your Agent Spec agent a tool to call"); "ask the agent for the weather in San Francisco. Your card renders with the temperature from result."
 - **Error:** backend log (:8333), every run: "LangGraph agent crashed with error: BadRequestError(...)" / `openai.BadRequestError: Error code: 400 - {'error': {'message': "Function tools with reasoning_effort are not supported for gpt-6-luna in /v1/chat/completions. To use function tools, use /v1/responses or set reasoning_effort to 'none'.", 'type': 'invalid_request_error', 'param': 'reasoning_effort', 'code': None}}`. The app gets `RUN_ERROR`; no card, no reply.
-- pyagentspec's LangGraph adapter builds `ChatOpenAI` from the config with no reasoning setting, and `OpenAiCompatibleConfig` gives the reader no field to set `reasoning_effort` or use the Responses API. Confirmed in CI runs 47338802464 and 47351624680 (2026-12-04).
+- pyagentspec's LangGraph adapter passes only temperature, max_tokens and top_p to `ChatOpenAI`, so a `reasoning_effort` never reaches it. `OpenAiCompatibleConfig` does have an `api_type` field that switches to the Responses API, but the page doesn't show it (not tested whether it cures the 400). Confirmed in CI runs 47338802464 and 47351624680 (2026-12-04).
 - **Harness since 2026-12-22 (owner):** the agents of this page and HITL Overview run `gpt-4o-mini` instead of the doc's model (marked `FIX` in `backend/page_tool_rendering/agent.py` and `backend/page_hitl/agent.py`, as on React and Vue), so what comes after the 400 can be tested. The doc's `gpt-6-luna` still gets the 400. Not run yet with the new model: the page keeps its status until the next normal run.
 
 ### [State Rendering](https://docs.copilotkit.ai/react-native/agent-spec/generative-ui/state-rendering) · [Shared State](https://docs.copilotkit.ai/react-native/agent-spec/shared-state) · [Render agent state in your app](https://docs.copilotkit.ai/react-native/agent-spec/shared-state/rendering-in-app) · [State Streaming](https://docs.copilotkit.ai/react-native/agent-spec/shared-state/streaming)
@@ -85,7 +85,7 @@ Stack: @copilotkit/react-native 1.93.1, @copilotkit/runtime 1.93.1, react-native
 **Dev blockers**
 
 **#8 Only LangChain Python backend code for the approval.**
-- **Doc:** "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:" (said "LangGraph" until the 2026-12-04 doc rename) followed by a `langchain_core.tools` agent. No Agent Spec agent and no `ClientTool` for `approve_governed_action`. The page's tool-call path ("Tool-call approval with useHumanInTheLoop") needs the `ClientTool` pattern from the linked HITL Overview, and following it hits the gpt-6-luna 400 (#10, #11).
+- **Doc:** "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:" (said "LangGraph" until the 2026-12-04 doc rename) followed by a `langchain_core.tools` agent. No Agent Spec agent and no `ClientTool` for `approve_governed_action`. The page's tool-call path ("Tool-call approval with useHumanInTheLoop") needs the `ClientTool` pattern from the linked HITL Overview; that page gives no `Agent`, and the only one in the docs (Tool Call Rendering page) gets the gpt-6-luna 400 (#10).
 - **Result (expected):** no approval card shows on Agent Spec.
 
 ### [Agent Spec LangGraph Integration with AG-UI](https://docs.copilotkit.ai/react-native/agent-spec/langgraph) · [Agent Spec WayFlow Integration with AG-UI](https://docs.copilotkit.ai/react-native/agent-spec/wayflow)

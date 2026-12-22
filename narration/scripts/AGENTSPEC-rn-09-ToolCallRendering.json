@@ -10,7 +10,7 @@
   },
   {
    "at": "evidence",
-   "text": "So the page sets up the weather agent with this model. But, uh, OpenAI rejects every tool call with this setup, and there's no setting here to fix it."
+   "text": "So the page sets up the weather agent with this model. But, uh, OpenAI rejects every tool call with this setup, and the page doesn't show another one."
   },
   {
    "at": "evidence#2",

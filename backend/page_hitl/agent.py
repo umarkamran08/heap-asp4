@@ -25,7 +25,10 @@ from ag_ui_agentspec.endpoint import add_agentspec_fastapi_endpoint  # ADDED: se
 schedule_meeting_tool = ClientTool(  # ADDED: see above
     name="schedule_meeting",
     description="Ask the user to pick a meeting time.",
-    inputs=[Property(title="topic", json_schema={"title": "topic", "type": "string"})],
+    inputs=[
+        Property(title="topic", json_schema={"title": "topic", "type": "string"}),
+        Property(title="attendee", json_schema={"title": "attendee", "type": "string"}),
+    ],
 )
 agent = Agent(  # ADDED: see above
     name="my_agent",
