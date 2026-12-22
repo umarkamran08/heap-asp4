@@ -6,7 +6,7 @@
  "segments": [
   {
    "at": "doc",
-   "text": "I'm on the Frontend Tools page, Agent Spec on React Native, and I'm reporting an issue."
+   "text": "I'm on the Front End Tools page, Agent Spec on React Native, and I'm reporting an issue."
   },
   {
    "at": "evidence",
@@ -18,7 +18,7 @@
   },
   {
    "at": "+",
-   "text": "So please add that to the Frontend Tools page. Thank you."
+   "text": "So please add that to the Front End Tools page. Thank you."
   }
  ]
 }
