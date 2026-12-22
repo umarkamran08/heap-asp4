@@ -304,7 +304,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: agent never calls filter_tasks; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and the only agent in the docs (Tool Call Rendering page) gets a 400 on every tool call.",
+    "Issue: agent never calls filter_tasks; the page has no Agent Spec `ClientTool` code for it (that pattern is only on the linked HITL Overview).",
     "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
@@ -329,7 +329,7 @@
      "page says the agent can call the registered tool and the app runs it",
      "asked it to show only open tasks",
      "filter stays on all, agent just replies in text",
-     "the clienttool pattern is only on the linked hitl page, and the only agent in the docs is on the tool call rendering page, that one gets a 400 on tool calls"
+     "the page has no agent spec clienttool code for filter_tasks, that pattern is only on the linked hitl page"
     ]
    }
   },
@@ -378,7 +378,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: bar chart never renders, the agent never calls render_bar_chart; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and the only agent in the docs (Tool Call Rendering page) gets a 400 on every tool call.",
+    "Issue: bar chart never renders, the agent never calls render_bar_chart; the page has no Agent Spec `ClientTool` code for it (that pattern is only on the linked HITL Overview).",
     "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
@@ -403,7 +403,7 @@
      "page says the agent calls the component tool and the chart renders in the chat",
      "asked for a bar chart of quarterly sales",
      "no chart, only a text reply",
-     "the clienttool pattern is only on the linked hitl page, and the only agent in the docs is on the tool call rendering page, that one gets a 400 on tool calls"
+     "the page has no agent spec clienttool code for the chart, that pattern is only on the linked hitl page"
     ]
    }
   },
@@ -777,7 +777,7 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: backend code is LangChain Python only; the Agent Spec `ClientTool` pattern is only on the linked HITL Overview, and the only agent in the docs (Tool Call Rendering page) gets a 400 on every tool call."
+    "Issue: backend code is LangChain Python only; the page has no Agent Spec `ClientTool` code for the approval tool (that pattern is only on the linked HITL Overview)."
    ],
    "links": [
     {
@@ -807,7 +807,7 @@
     ],
     "note": [
      "page gives a langchain python agent for the approval",
-     "for the tool-call path the clienttool pattern is only on the linked hitl page, and the only agent in the docs is on the tool call rendering page, that one gets a 400 on tool calls"
+     "for the tool-call path it has no agent spec clienttool code, that pattern is only on the linked hitl page"
     ]
    }
   },

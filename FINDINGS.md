@@ -33,7 +33,7 @@ Stack: @copilotkit/react-native 1.93.1, @copilotkit/runtime 1.93.1, react-native
 
 **#3 Tools registered in the app never reach the Agent Spec agent.**
 - **Doc:** "The agent can then call it like any other tool, and your app runs it on the device." / "When the agent calls the tool, CopilotKit renders your component in the chat ..."
-- **Result (expected):** the agent replies in text; `filter_tasks` / `render_bar_chart` are never called. These pages give no Agent Spec agent or `ClientTool` for their tools. The `ClientTool` pattern is only on the HITL Overview, which both pages link ("Human-in-the-loop" / "useHumanInTheLoop"), and that page gives no `Agent`: the only one in the docs is the Tool Call Rendering page's, which gets the gpt-6-luna 400 (#10). With today's Babel both pages crash first (#12).
+- **Result (expected):** the agent replies in text; `filter_tasks` / `render_bar_chart` are never called. These pages give no Agent Spec agent or `ClientTool` for their tools. The `ClientTool` pattern is only on the HITL Overview, which both pages link ("Human-in-the-loop" / "useHumanInTheLoop"); that page gives no `Agent` to add it to. With today's Babel both pages crash first (#12).
 
 ### [Tool Call Rendering](https://docs.copilotkit.ai/react-native/agent-spec/generative-ui/tool-rendering)
 
@@ -85,7 +85,7 @@ Stack: @copilotkit/react-native 1.93.1, @copilotkit/runtime 1.93.1, react-native
 **Dev blockers**
 
 **#8 Only LangChain Python backend code for the approval.**
-- **Doc:** "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:" (said "LangGraph" until the 2026-12-04 doc rename) followed by a `langchain_core.tools` agent. No Agent Spec agent and no `ClientTool` for `approve_governed_action`. The page's tool-call path ("Tool-call approval with useHumanInTheLoop") needs the `ClientTool` pattern from the linked HITL Overview; that page gives no `Agent`, and the only one in the docs (Tool Call Rendering page) gets the gpt-6-luna 400 (#10).
+- **Doc:** "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:" (said "LangGraph" until the 2026-12-04 doc rename) followed by a `langchain_core.tools` agent. No Agent Spec agent and no `ClientTool` for `approve_governed_action`. The page's tool-call path ("Tool-call approval with useHumanInTheLoop") needs the `ClientTool` pattern from the linked HITL Overview; that page gives no `Agent` to add it to.
 - **Result (expected):** no approval card shows on Agent Spec.
 
 ### [Agent Spec LangGraph Integration with AG-UI](https://docs.copilotkit.ai/react-native/agent-spec/langgraph) · [Agent Spec WayFlow Integration with AG-UI](https://docs.copilotkit.ai/react-native/agent-spec/wayflow)
