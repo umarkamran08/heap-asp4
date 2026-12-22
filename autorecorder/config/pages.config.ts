@@ -42,11 +42,9 @@ export const PAGES = definePages([
     prompt: "Say hello in one short sentence",
   },
   {
-    id: 'prebuilt-components', look: 'b',
+    id: 'prebuilt-components',
     name: "Prebuilt Components",
     videoName: 'PrebuiltComponents',
-    // AUTORECORDER §2c: v2 finding flow (2026-12-09).
-    findingFlow: 'v2',
     docPath: 'prebuilt-components',
     route: '?page=prebuilt-components',
     ideFile: 'MyCopilotApp/pages/prebuilt-components/DropInApp.tsx',
@@ -60,8 +58,6 @@ export const PAGES = definePages([
     id: 'markdown',
     name: "Markdown Rendering",
     videoName: 'MarkdownRendering',
-    // AUTORECORDER §2c: v2 finding flow (2026-12-09).
-    findingFlow: 'v2',
     docPath: 'custom-look-and-feel/markdown',
     route: '?page=markdown',
     ideFile: 'MyCopilotApp/pages/markdown/App.tsx',

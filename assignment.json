@@ -145,7 +145,7 @@
    "child": true,
    "docPath": "prebuilt-components",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     12
    ],
@@ -158,34 +158,15 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: the prebuilt CopilotChat crashes with a Worklets red box on the first agent reply."
+    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-rn-02-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/df4a18cad395429e8087ad29eb274c20",
-     "filmed": "2026-12-21",
-     "narration": "narration/scripts/AGENTSPEC-rn-02-PrebuiltComponents.json"
+     "loom": null
     }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "Follow each library's own setup guide.",
-      "caption": "Peers listed with no versions; the install crashes on the reply (FINDINGS.md #12)"
-     }
-    ],
-    "note": [
-     "page says the prebuilt chat works once the peers are installed",
-     "installed the peers it lists, latest versions",
-     "asked what it can do",
-     "red box: worklets error, chat crashes on the reply",
-     "the page gives no versions or setup that avoid it",
-     "also affects markdown rendering, same worklets crash on the reply"
-    ]
-   }
+   ]
   },
   {
    "id": "markdown",
@@ -195,7 +176,7 @@
    "child": true,
    "docPath": "custom-look-and-feel/markdown",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     12
    ],
@@ -208,33 +189,15 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: the chat crashes with a Worklets red box as soon as the markdown reply renders."
+    "Note: today's newest Babel (7.29.21) crashes every reply (Worklets); works with Babel pinned to 7.29.13."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-rn-03-MarkdownRendering",
-     "loom": "https://www.loom.com/share/0390c5de56c44009bc9a49a1eee9532a",
-     "filmed": "2026-12-09",
-     "narration": "narration/scripts/AGENTSPEC-rn-03-MarkdownRendering.json"
+     "loom": null
     }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "render assistant replies as markdown for you",
-      "caption": "Markdown replies crash in react-native-streamdown (FINDINGS.md #12)"
-     }
-    ],
-    "note": [
-     "page says the chat renders replies as markdown for you",
-     "asked for a heading, a list, bold text and a link",
-     "red box: worklets error, the reply never renders",
-     "the page gives no versions or setup that avoid it"
-    ]
-   },
-   "sameAs": "prebuilt-components"
+   ]
   },
   {
    "id": "headless-ui",

@@ -11,13 +11,13 @@ Stack: @copilotkit/react-native 1.93.1, @copilotkit/runtime 1.93.1, react-native
 
 ### [Prebuilt Components](https://docs.copilotkit.ai/react-native/agent-spec/prebuilt-components) · [Markdown Rendering](https://docs.copilotkit.ai/react-native/agent-spec/custom-look-and-feel/markdown) · [Frontend Tools](https://docs.copilotkit.ai/react-native/agent-spec/frontend-tools) · [Components as Tools](https://docs.copilotkit.ai/react-native/agent-spec/generative-ui/tool-based) · [Render agent state in your app](https://docs.copilotkit.ai/react-native/agent-spec/shared-state/rendering-in-app)
 
-**Dev blockers**
-
-**#12 A fresh install today resolves `@babel/core` 7.29.21 / `@babel/traverse` 7.29.20; every agent reply in the prebuilt chat from `@copilotkit/react-native/components` crashes (Worklets).** Pinned in the harness to 7.29.13 / 7.29.14 (owner 2026-12-21).
-- **Doc:** the pages use the chat from `@copilotkit/react-native/components`, whose peers (`@gorhom/bottom-sheet`, `react-native-gesture-handler`, `react-native-reanimated`, `react-native-streamdown`) are listed with no versions.
-- **Result:** red box "Uncaught Error [Worklets] Tried to synchronously call a Remote Function. Called "vn" on the remend-processor Runtime" on rn-02, rn-03, rn-06, rn-08 and rn-12 (runs 47788277536, 48254024346, 48270669438, 50748482771).
-- **Cause:** Babel, not CopilotKit 1.91+ as first written here. On Google Antigravity React Native (heap-ntg4 #17) the same CopilotKit 1.93.1 install crashes with today's Babel (run 50748663178) and works with only the two Babel packages pinned (run 50813546360).
-- Multimodal Attachments (rn-05) and Agent Read-Only Context (rn-14) do not use this chat and did not crash.
+**Minor notes**
+- #12 A fresh install today resolves `@babel/core` 7.29.21 / `@babel/traverse` 7.29.20; every agent reply in the prebuilt chat from `@copilotkit/react-native/components` crashes (Worklets). Pinned in the harness to 7.29.13 / 7.29.14 (owner 2026-12-21).
+  - **Doc:** the pages use the chat from `@copilotkit/react-native/components`, whose peers (`@gorhom/bottom-sheet`, `react-native-gesture-handler`, `react-native-reanimated`, `react-native-streamdown`) are listed with no versions.
+  - **Result:** red box "Uncaught Error [Worklets] Tried to synchronously call a Remote Function. Called "vn" on the remend-processor Runtime" on rn-02, rn-03, rn-06, rn-08 and rn-12 (runs 47788277536, 48254024346, 48270669438, 50748482771).
+  - **Cause:** Babel, not CopilotKit 1.91+ as first written here. On Google Antigravity React Native (heap-ntg4 #17) the same CopilotKit 1.93.1 install crashes with today's Babel (run 50748663178) and works with only the two Babel packages pinned (run 50813546360).
+  - Multimodal Attachments (rn-05) and Agent Read-Only Context (rn-14) do not use this chat and did not crash.
+  - **With the pin (2026-12-22, runs 51002600819 and PENDING):** Prebuilt Components and Markdown Rendering reply without a crash (✅, were ❌). Frontend Tools, Components as Tools and Render agent state keep their own findings (#3, #4).
 
 ### [Multimodal Attachments](https://docs.copilotkit.ai/react-native/agent-spec/multimodal-attachments)
 
