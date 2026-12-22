@@ -23,13 +23,6 @@ export const SKIP_RECORDING: Record<string, string> = {
   "state-streaming": "page says \"Not available for agent-spec yet\"."
 };
 
-/**
- * TEMPORARY (2026-12-22): pages filmed as plain working clips (no look B, no highlight, no Notepad, no voice) while
- * a second run with gpt-4o-mini decides their status. Statuses, `finding` records and scripts are kept; the two
- * scripts sit in narration/scripts/parked/ so nothing paces to them or mixes them in. Undo: revert this commit.
- */
-export const PLAIN_CHECK = new Set(['tool-rendering', 'hitl']);
-
 export const PAGES = definePages([
   {
     id: 'quickstart',
@@ -254,11 +247,9 @@ export const PAGES = definePages([
     prompt: "What is my name?",
   },
   {
-    id: 'hitl', look: 'b',
+    id: 'hitl',
     name: "HITL Overview",
     videoName: 'HitlOverview',
-    // AUTORECORDER §2c: v2 finding flow (2026-12-08 run 2).
-    findingFlow: 'v2',
     docPath: 'human-in-the-loop',
     route: '?page=hitl',
     ideFile: 'MyCopilotApp/pages/hitl/App.tsx',
@@ -382,4 +373,4 @@ export const PAGES = definePages([
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "Say hello in one short sentence",
   },
-]).map((p) => (PLAIN_CHECK.has(p.id) ? { ...p, look: undefined, findingFlow: undefined, findingEvidence: undefined } : p));
+]);

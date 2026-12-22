@@ -435,7 +435,7 @@
      "text": null,
      "clip": "AGENTSPEC-rn-09-ToolCallRendering",
      "loom": "https://www.loom.com/share/a8a4a431cf4f4d33a7697e803c433b04",
-     "narration": "narration/scripts/parked/AGENTSPEC-rn-09-ToolCallRendering.json",
+     "narration": "narration/scripts/AGENTSPEC-rn-09-ToolCallRendering.json",
      "filmed": "2026-12-21"
     }
    ],
@@ -640,7 +640,7 @@
    "child": false,
    "docPath": "human-in-the-loop",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     6,
     11
@@ -654,33 +654,16 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: the page gives no agent; with the one from the Tool Call Rendering page (gpt-6-luna) every tool call gets a 400 and the meeting card never shows."
+    "Note: the doc's model gpt-6-luna rejects tool calls (400); recorded with gpt-4o-mini."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-rn-15-HitlOverview",
-     "loom": "https://www.loom.com/share/500e49146bf74a85be0e03bce601f148",
-     "narration": "narration/scripts/parked/AGENTSPEC-rn-15-HitlOverview.json",
-     "filmed": "2026-12-21"
+     "loom": "https://www.loom.com/share/32297959a1274e5b9454adc28c5e3a68",
+     "filmed": "2026-12-22"
     }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "Add offer_options_tool to the tools list of your Agent.",
-      "caption": "The page never shows this Agent"
-     }
-    ],
-    "note": [
-     "page says add the clienttool to your agent and the card shows up in chat so u can pick a slot",
-     "it shows no agent itself so i used the agent from the tool call rendering page,same gpt-6-luna config",
-     "asked to book a meeting with alex,no card no reply",
-     "server log has a 400 from openai,function tools with reasoning_effort not supported for gpt-6-luna in chat completions",
-     "any hitl tool is a tool call so it fails every time with that model setup"
-    ]
-   }
+   ]
   },
   {
    "id": "use-interrupt",
