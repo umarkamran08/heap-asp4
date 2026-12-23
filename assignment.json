@@ -256,7 +256,7 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-05-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/e47c2b4c8fba49dbabb7ba4ee902d42a",
+     "loom": "https://www.loom.com/share/d58daaeeef0e4f9ebb03494a43136bb9",
      "narration": "narration/scripts/AGENTSPEC-rn-05-MultimodalAttachments.json",
      "filmed": "2026-12-23"
     }
@@ -435,9 +435,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-rn-09-ToolCallRendering",
-     "loom": "https://www.loom.com/share/a8a4a431cf4f4d33a7697e803c433b04",
+     "loom": "https://www.loom.com/share/86d8b5bbc56b44639769ee830f1655e8",
      "narration": "narration/scripts/AGENTSPEC-rn-09-ToolCallRendering.json",
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-23"
     }
    ],
    "finding": {
