@@ -1,0 +1,11 @@
+{
+ "text": "This is my project, with the code from the page, and this is the agent. I only switched the model so the tool call goes through,",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.07,
+ "file": "d6cc9f9678bdc28374ff89c0368d6214.mp3",
+ "clip": "AGENTSPEC-rn-09-ToolCallRendering",
+ "at": "ide",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

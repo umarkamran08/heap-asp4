@@ -1,0 +1,11 @@
+{
+ "text": "Please fix the model, and return the temperature from the tool. Thank you.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.839,
+ "file": "9c16d5d5d8fd4f3e24ea8a7ec59b0ffe.mp3",
+ "clip": "AGENTSPEC-rn-09-ToolCallRendering",
+ "at": "+",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

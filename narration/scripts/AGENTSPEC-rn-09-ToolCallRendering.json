@@ -14,11 +14,11 @@
   },
   {
    "at": "evidence#2",
-   "text": "And this weather card only renders from that tool call, so it can't show up."
+   "text": "And the card is supposed to show the temperature from the result."
   },
   {
    "at": "ide",
-   "text": "This is my project, so this file has the code from the page, and this is the agent, with that same model,"
+   "text": "This is my project, with the code from the page, and this is the agent. I only switched the model so the tool call goes through,"
   },
   {
    "at": "versions",
@@ -38,11 +38,11 @@
   },
   {
    "at": "result",
-   "text": "but, uh, nothing comes back. The tool call got rejected, so there's no card and no reply."
+   "text": "and the card shows up, but, uh, there's no temperature on it, just a sentence."
   },
   {
    "at": "+",
-   "text": "So please change the model setup on this page. Thank you."
+   "text": "Please fix the model, and return the temperature from the tool. Thank you."
   }
  ]
 }

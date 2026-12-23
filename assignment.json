@@ -428,7 +428,8 @@
    "added": "2026-12-01",
    "probed": false,
    "notes": [
-    "Issue: the doc's gpt-6-luna config now gets a 400 on every tool call; the agent never replies."
+    "Issue: the card shows only a sentence, no temperature; `get_weather` returns plain text.",
+    "Note: the doc's model gpt-6-luna rejects tool calls (400); recorded with gpt-4o-mini."
    ],
    "links": [
     {
@@ -450,15 +451,15 @@
      {
       "text": "Your card renders with the temperature from result.",
       "select": "Your card renders with the temperature from result.",
-      "caption": "The promise; it needs the tool call that gets rejected"
+      "caption": "The promise: a temperature on the card"
      }
     ],
     "note": [
-     "page says ask for the weather and the agent calls get_weather, card shows the result",
-     "asked whats the weather in san francisco,nothing comes back, no card no reply",
-     "server log has a 400 from openai on every call,function tools with reasoning_effort not supported for gpt-6-luna in chat completions",
-     "the page only shows OpenAiCompatibleConfig with name, model_id and url, no other setup for this model",
-     "so the agent cant run any tool as written"
+     "page says ask for the weather and the card renders with the temperature from the result",
+     "asked whats the weather in san francisco,the card shows up but only with a sentence, no temperature",
+     "get_weather on the page returns a plain sentence, there is no temperature in it",
+     "also the page's model gpt-6-luna gets a 400 from openai on every tool call and the page shows no other setup",
+     "so i switched the model to gpt-4o-mini to get the tool call through"
     ]
    }
   },

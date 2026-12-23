@@ -1,0 +1,11 @@
+{
+ "text": "And the card is supposed to show the temperature from the result.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 4.343,
+ "file": "315225b9bf32a30b888062817501ba75.mp3",
+ "clip": "AGENTSPEC-rn-09-ToolCallRendering",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
