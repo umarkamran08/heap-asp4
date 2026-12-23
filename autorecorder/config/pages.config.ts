@@ -79,10 +79,11 @@ export const PAGES = definePages([
     route: '?page=headless-ui',
     ideFile: 'MyCopilotApp/pages/headless-ui/App.tsx',
     startLine: 1,
-    endLine: 26,
+    endLine: 34,
+    ideAddedText: ['// HARNESS: weather card', '<WeatherCard />'],
     extraTabs: [
       { filePath: 'MyCopilotApp/pages/headless-ui/src/ChatScreen.tsx', startLine: 1, endLine: 130 },
-      { filePath: 'MyCopilotApp/pages/headless-ui/runtime.ts', startLine: 1, endLine: 13 },
+      { filePath: 'MyCopilotApp/pages/headless-ui/runtime.ts', startLine: 1, endLine: 14 },
     ],
     // Overridden per take by tools/probe-prompts.json when it has this page.
     prompt: "What can you help me with? Answer in two sentences.",

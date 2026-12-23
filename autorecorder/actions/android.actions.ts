@@ -41,7 +41,10 @@ const SEND_LABEL: Record<string, string> = {
 };
 
 /** Steps after the reply settles: tap a node by its text, wait N seconds, or wait until a text shows up. */
-type ThenStep = { tap?: string; /** with `tap`: wait up to N s for a new agent text after it, and log it */ confirm?: number; wait?: number; waitfor?: string; timeout?: number; /** device px: x1,y1,x2,y2 */ swipe?: [number, number, number, number];
+type ThenStep = {
+  /** wait (up to `timeout` s) for a screen text matching this regex; a warning when it never shows, a failure with `required` */ waitMatch?: string;
+  /** with waitMatch: the take fails when the text never shows */ required?: boolean;
+  tap?: string; /** with `tap`: wait up to N s for a new agent text after it, and log it */ confirm?: number; wait?: number; waitfor?: string; timeout?: number; /** device px: x1,y1,x2,y2 */ swipe?: [number, number, number, number];
   /** HARNESS: press Back only while the soft keyboard is up (it covered the swipe area) */ hideKeyboard?: boolean;
   /** HARNESS: swipe the sheet up (up to N times) until a text field shows; CI's emulator is slower and smaller than the local one */ revealInput?: number;
   /** HARNESS: tap `open`, pick `pick` in the system picker, wait up to `settle` s for the chip; no chip -> reopen the page and pick again (`retries`) */
@@ -248,6 +251,14 @@ async function runStep(page: Page, step: ThenStep, ctx: ActionContext, pageId = 
       const [a, b, c, d] = toDevicePx([0.5, 0.8, 0.5, 0.15]);
       sh(`input swipe ${a} ${b} ${c} ${d} 600`); logAction('swipe', `reveal input ${i + 1}`); await sleep(2500);
     }
+  }
+  if (step.waitMatch) {
+    const re = new RegExp(step.waitMatch, 'i'), end = Date.now() + (step.timeout ?? 60) * 1000;
+    let hit: string | undefined;
+    while (!(hit = replyTexts(dump().nodes).find((t) => re.test(t.trim()))) && Date.now() < end) await sleep(1500);
+    logAction('waitfor', `/${step.waitMatch}/`, hit ? 'ok' : 'timeout', { text: hit?.slice(0, 200) });
+    void checkpoint('screen-text', `a screen text matching /${step.waitMatch}/`, () => hit ?? null);
+    if (!hit) (step.required ? ctx.fail : ctx.warn)(`No text matching /${step.waitMatch}/ showed up on screen`);
   }
   if (step.wait) await sleep(step.wait * 1000);
 }

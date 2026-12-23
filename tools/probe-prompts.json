@@ -8,8 +8,21 @@
     "tap": "Send"
   },
   "headless-ui": {
-    "prompt": "What can you help me with? Answer in two sentences.",
-    "tap": "Send"
+    "prompt": "What is the weather in San Francisco?",
+    "tap": "Send",
+    "then": [
+      {
+        "hideKeyboard": true
+      },
+      {
+        "waitMatch": "^San Francisco(, [A-Za-z. ]{2,12})?$",
+        "timeout": 45,
+        "required": true
+      },
+      {
+        "wait": 5
+      }
+    ]
   },
   "prebuilt-components": {
     "prompt": "What can you do?",
