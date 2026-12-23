@@ -219,7 +219,9 @@
    },
    "added": "2026-12-01",
    "probed": false,
-   "notes": [],
+   "notes": [
+    "Note: The page gives no agent with a tool; we used the one from Tool Call Rendering, with gpt-4o-mini."
+   ],
    "links": [
     {
      "text": null,
