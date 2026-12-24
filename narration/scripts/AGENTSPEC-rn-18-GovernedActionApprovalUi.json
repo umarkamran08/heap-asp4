@@ -10,19 +10,23 @@
   },
   {
    "at": "evidence",
-   "text": "So an action with side effects is supposed to wait until the user approves it."
+   "text": "So a risky action is supposed to wait until the user approves it."
   },
   {
    "at": "evidence#2",
-   "text": "But the agent code for that is, uh, a LangGraph interrupt, and Agent Spec agents don't emit interrupts."
+   "text": "But the only agent code here does that with, uh, a LangGraph interrupt."
   },
   {
    "at": "evidence#3",
-   "text": "And for the tool version, your agent has to declare this as a client tool, but the page doesn't show that."
+   "text": "And the Human in the Loop page says Agent Spec agents have no interrupts."
+  },
+  {
+   "at": "evidence#4",
+   "text": "So you need this tool version, and there's no agent code for it, just the app side."
   },
   {
    "at": "+",
-   "text": "So please add the Agent Spec code for that. Thank you."
+   "text": "Please add the Agent Spec client tool for it here. Thank you."
   }
  ]
 }

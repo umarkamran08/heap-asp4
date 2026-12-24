@@ -1,0 +1,11 @@
+{
+ "text": "So you need this tool version, and there's no agent code for it, just the app side.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.871,
+ "file": "39a1972580f66c08cdd23c8f1891a42e.mp3",
+ "clip": "AGENTSPEC-rn-18-GovernedActionApprovalUi",
+ "at": "evidence#4",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

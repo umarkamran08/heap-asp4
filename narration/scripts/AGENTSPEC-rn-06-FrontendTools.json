@@ -13,12 +13,16 @@
    "text": "So this says the agent finds your tool on its own, through the runtime."
   },
   {
-   "at": "+",
-   "text": "But the Human in the Loop page says, uh, an Agent Spec agent has to declare it as a client tool. The other page never mentions that."
+   "at": "evidence#2",
+   "text": "But on the Human in the Loop page, uh, the tool is a frontend tool too, and there the agent declares it as a client tool."
+  },
+  {
+   "at": "evidence#3",
+   "text": "This page skips that step. So I asked for only the open tasks, and the filter never changed."
   },
   {
    "at": "+",
-   "text": "So please add that to the Front End Tools page. Thank you."
+   "text": "Please add the client tool code for filter tasks to this page. Thank you."
   }
  ]
 }

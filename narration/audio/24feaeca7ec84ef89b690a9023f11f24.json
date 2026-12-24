@@ -1,0 +1,11 @@
+{
+ "text": "This page skips that step. So I asked for only the open tasks, and the filter never changed.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.078,
+ "file": "24feaeca7ec84ef89b690a9023f11f24.mp3",
+ "clip": "AGENTSPEC-rn-06-FrontendTools",
+ "at": "evidence#3",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

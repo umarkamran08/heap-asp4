@@ -10,15 +10,19 @@
   },
   {
    "at": "evidence",
-   "text": "So registering a component like this is supposed to let the agent show it in the chat."
+   "text": "So you ask for a bar chart of quarterly sales, and it's supposed to show up in the chat."
+  },
+  {
+   "at": "evidence#2",
+   "text": "Now on the Human in the Loop page, uh, you also get the agent code. It declares the tool as a client tool."
+  },
+  {
+   "at": "evidence#3",
+   "text": "But this page only registers the chart in the app. So when I asked for it, I got text and no chart."
   },
   {
    "at": "+",
-   "text": "But the Human in the Loop page says, uh, an Agent Spec agent has to declare it as a client tool. The other page never mentions that."
-  },
-  {
-   "at": "+",
-   "text": "So please add that to the Components as Tools page. Thank you."
+   "text": "Please add the client tool code for the chart right below this. Thank you."
   }
  ]
 }

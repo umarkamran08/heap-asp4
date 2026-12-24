@@ -324,7 +324,22 @@
      {
       "text": "Your agent discovers the name, description, and parameter schema through the runtime connection.",
       "select": "Your agent discovers the name, description, and parameter schema through the runtime connection.",
-      "caption": "No Agent Spec ClientTool for the frontend tool (FINDINGS.md #3)"
+      "caption": "The page says the agent finds the tool by itself (FINDINGS.md #3)"
+     },
+     {
+      "text": "the agent declares it as a ClientTool",
+      "select": "the agent declares it as a ClientTool",
+      "page": "human-in-the-loop",
+      "caption": "The HITL page: the agent declares the frontend tool"
+     },
+     {
+      "text": "Your agent discovers the name, description, and parameter schema through the runtime connection.",
+      "select": "Your agent discovers the name, description, and parameter schema through the runtime connection.",
+      "caption": "Back: this page has no such step",
+      "endAt": {
+       "text": "Your agent discovers the name, description, and parameter schema through the runtime connection.",
+       "pointBelow": true
+      }
      }
     ],
     "note": [
@@ -396,9 +411,24 @@
     "level": 2,
     "evidence": [
      {
+      "text": "The chart renders in the chat with the data from the agent.",
+      "select": "The chart renders in the chat with the data from the agent.",
+      "caption": "What the page promises (FINDINGS.md #3)"
+     },
+     {
+      "text": "offer_options_tool = ClientTool(",
+      "select": "offer_options_tool = ClientTool(",
+      "page": "human-in-the-loop",
+      "caption": "The HITL page has the agent code for its tool"
+     },
+     {
       "text": "useComponent({ name: \"render_bar_chart\", description: \"Show numeric data as a bar chart.\", parameters: barChartPropsSchema, render: BarChart, });",
       "select": "useComponent({ name: \"render_bar_chart\", description: \"Show numeric data as a bar chart.\", parameters: barChartPropsSchema, render: BarChart, });",
-      "caption": "Component tool never reaches the Agent Spec agent (FINDINGS.md #3)"
+      "caption": "Back: only the app side is here",
+      "endAt": {
+       "text": "return <CopilotChat />;",
+       "pointBelow": true
+      }
      }
     ],
     "note": [
@@ -802,8 +832,19 @@
       "caption": "The only agent snippet is LangGraph Python, not Agent Spec"
      },
      {
+      "text": "Agent Spec agents have no interrupts",
+      "select": "Agent Spec agents have no interrupts",
+      "page": "human-in-the-loop",
+      "caption": "The HITL page: no interrupts on Agent Spec"
+     },
+     {
       "text": "name: \"approve_governed_action\"",
-      "select": "name: \"approve_governed_action\""
+      "select": "name: \"approve_governed_action\"",
+      "caption": "Back: the tool version has no agent code",
+      "endAt": {
+       "text": "register the approval checkpoint as a human-in-the-loop",
+       "pointBelow": true
+      }
      }
     ],
     "note": [
