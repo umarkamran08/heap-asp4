@@ -6,19 +6,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "I'm on the Render Agent State in Your App page, Agent Spec on React Native, and I'm reporting an issue."
+   "text": "I'm on the Render Agent State page, Agent Spec on React Native, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So if you change something in the app, the agent's supposed to read it on its next turn."
+   "text": "It says that when your screen changes the state, the agent reads it on its next turn."
+  },
+  {
+   "at": "evidence#2",
+   "text": "But, uh, here's the Shared State page, and it says Agent Spec has no shared-state sync, so this isn't available."
+  },
+  {
+   "at": "evidence#3",
+   "text": "This page doesn't warn you, so you change a task and the agent never knows about it."
   },
   {
    "at": "+",
-   "text": "But the Shared State page says, uh, Agent Spec doesn't have shared state. And the other page never mentions it."
-  },
-  {
-   "at": "+",
-   "text": "So please say that on the Render Agent State page too. Thank you."
+   "text": "So please put that same warning on this page. Thank you."
   }
  ]
 }

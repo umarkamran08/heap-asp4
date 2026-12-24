@@ -551,7 +551,22 @@
      {
       "text": "the agent reads it on its next turn",
       "select": "the agent reads it on its next turn",
-      "caption": "Agent Spec agent never sees the app state (FINDINGS.md #4)"
+      "caption": "The page promises that the agent reads the app's state (FINDINGS.md #4)"
+     },
+     {
+      "text": "It has no shared-state sync",
+      "select": "It has no shared-state sync",
+      "page": "shared-state",
+      "caption": "The Shared State page says Agent Spec has none"
+     },
+     {
+      "text": "the agent reads it on its next turn",
+      "select": "the agent reads it on its next turn",
+      "caption": "Back: this page has no such warning",
+      "endAt": {
+       "text": "the agent reads it on its next turn",
+       "pointBelow": true
+      }
      }
     ],
     "note": [
